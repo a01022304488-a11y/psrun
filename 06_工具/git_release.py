@@ -133,11 +133,11 @@ def main():
             print('处理后重试；确认无误可加 --force')
             raise SystemExit(2)
 
+    n = len(staged_files())
     git(['commit', '-m', args.message])
     commit = git(['rev-parse', '--short', 'HEAD'])
     ver = next_version()
     git(['tag', ver])
-    n = len(staged_files())
     print(f'已提交 {commit}（{n} 个文件）')
     print(f'已打标签 {ver}')
 
