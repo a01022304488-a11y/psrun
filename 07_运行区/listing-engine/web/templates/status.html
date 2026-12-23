@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}系统状态 · 上架工作台{% endblock %}
+
+{% block content %}
+<div class="stats" style="grid-template-columns:repeat(4,1fr)">
+  <div class="stat" style="cursor:default">
+    <div class="stat-k"><span class="tag ok">服务</span></div>
+    <div class="stat-v" style="color:var(--ok)">运行中</div>
+    <div class="dim" style="font-size:11px;margin-top:2px">127.0.0.1:{{ port }}</div>
+  </div>
+  <div class="stat" style="cursor:default">
+    <div class="stat-k"><span class="tag blue">数据库</span></div>
+    <div class="stat-v">{{ db.projects }}<span class="u">个项目</span></div>
+    <div class="dim" style="font-size:11px;margin-top:2px">{{ db.size_kb }} KB · hub.db</div>
+  </div>
+  <div class="stat" style="cursor:default">
+    <div class="stat-k"><span class="tag {% if llm.ok %}ok{% else %}warn{% endif %}">大模型</span></div>
+    <div class="stat-v" style="font-size:15px">{{ llm.model or '未配置' }}</div>
+    <div class="dim" style="font-size:11px;margin-top:2px">{{ llm.base or '—' }}</div>
+  </div>
+  <div class="stat" style="cursor:default">
+    <div class="stat-k"><span class="tag">启动方式</span></div>
+    <div class="stat-v" style="font-size:15px">纯手动</div>
+    <div class="dim" style="font-size:11px;margin-top:2px">本目录 start.bat · Codex 独立版</div>
+  </div>
+</div>
+
+<div class="panel">
+  <div class="toolbar"><b style="font-size:12px">项目概况</b><div class="grow"></div>
+    <a class="btn ghost" href="/settings" onclick="return openInTab('/settings','设置',event)">⚙ 设置</a>
+  </div>
+  <div class="tbl-wrap" style="max-height:none">
+  <table class="tbl">
+    <thead><tr>
+      <th style="width:90px">需求编号</th><th style="width:90px">档口</th><th style="width:90px">款号</th>
+      <th class="mid" style="width:80px">SKU</th><th class="mid" style="width:92px">信息表</th><th class="mid" style="width:92px">上架状态</th>
+      <th style="width:180px">商品 ID</th><th style="width:170px">创建</th><th style="width:170px">更新</th>
+    </tr></thead>
+    <tbody>
+    {% for p in projects %}
+      <tr>
+        <td class="mono">{{ p.id }}</td>
+        <td>{{ p.stall }}</td>
+        <td class="mono">{{ p.style_no }}</td>
+        <td class="mid">{{ p.sku }}</td>
+        <td class="mid"><span class="tag {% if p.gen_status=='已生成' %}ok{% elif p.gen_status=='生成中' %}blue{% else %}warn{% endif %}">{{ p.gen_status }}</span></td>
+        <td class="mid"><span class="tag {% if p.status=='已上架' %}ok{% elif p.status=='上架中' %}blue{% else %}warn{% endif %}">{{ p.status }}</span></td>
+        <td class="mono dim">{{ p.product_id or '—' }}</td>
+        <td class="dim nowrap">{{ p.created_at or '' }}</td>
+        <td class="dim nowrap">{{ p.updated_at or '' }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</div>
+
+<div class="panel" style="margin-top:12px">
+  <div class="toolbar"><b style="font-size:12px">运行环境</b></div>
+  <div style="padding:10px 12px;font-size:12px;color:var(--t2);line-height:2">
+    <div>Python <span class="mono">{{ env.python }}</span> · 监听 <span class="mono">{{ env.host }}</span></div>
+    <div>工作目录 <span class="mono">{{ env.cwd }}</span></div>
+    <div>数据目录 <span class="mono">{{ env.data }}</span></div>
+  </div>
+</div>
+{% endblock %}

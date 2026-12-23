@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+{% block title %}设置 · 抖店上架登记{% endblock %}
+
+{% block content %}
+<h1 class="text-xl font-bold text-slate-800 mb-5">设置</h1>
+
+<form method="post" action="/settings" class="space-y-4 max-w-3xl">
+
+  <div class="card p-5">
+    <div class="flex items-center gap-2 mb-1">
+      <div class="text-sm font-semibold text-slate-700">大模型 API</div>
+      <span id="testBadge" class="text-xs"></span>
+    </div>
+    <div class="text-xs text-slate-400 mb-4">
+      填 Base URL + API Key + 模型名，保存后即可在详情页「生成基础信息表」。
+      任何 OpenAI 兼容服务都行：<code class="text-slate-600">https://api.openai.com/v1</code> ·
+      <code class="text-slate-600">https://dashscope.aliyuncs.com/compatible-mode/v1</code> ·
+      <code class="text-slate-600">https://open.bigmodel.cn/api/paas/v4</code>
+    </div>
+    <div class="grid grid-cols-2 gap-3">
+      <div class="col-span-2">
+        <label class="text-xs text-slate-500">Base URL</label>
+        <input name="llm_base" value="{{ s.llm_base }}" placeholder="https://api.openai.com/v1"
+               class="w-full border border-slate-300 rounded px-3 py-2 text-sm font-mono">
+      </div>
+      <div>
+        <label class="text-xs text-slate-500">API Key</label>
+        <input name="llm_key" value="{{ s.llm_key }}" type="password" placeholder="sk-..."
+               class="w-full border border-slate-300 rounded px-3 py-2 text-sm font-mono">
+      </div>
+      <div>
+        <label class="text-xs text-slate-500">模型（需支持看图）</label>
+        <input name="llm_model" value="{{ s.llm_model }}" placeholder="gpt-4o"
+               class="w-full border border-slate-300 rounded px-3 py-2 text-sm font-mono">
+        <div class="text-xs text-slate-400 mt-1">gpt-4o / qwen-vl-max / glm-4v-plus / claude-3-5-sonnet</div>
+      </div>
+    </div>
+    <div class="flex gap-2 mt-3">
+      <button type="button" onclick="testLLM()" class="text-xs border border-slate-300 px-3 py-1.5 rounded hover:bg-slate-100">测试连接</button>
+      <span class="text-xs text-slate-400 self-center">先保存再测</span>
+    </div>
+    <div id="testMsg" class="text-xs mt-2"></div>
+  </div>
+
+  <div class="card p-5">
+    <div class="text-sm font-semibold text-slate-700 mb-3">默认值</div>
+    <div class="grid grid-cols-2 gap-3">
+      <div>
+        <label class="text-xs text-slate-500">每行库存</label>
+        <input name="stock" value="{{ s.stock }}" class="w-full border border-slate-300 rounded px-3 py-2 text-sm">
+      </div>
+      <div>
+        <label class="text-xs text-slate-500">上架用浏览器 Profile</label>
+        <input name="browser_profile" value="{{ s.browser_profile or 'Profile 1' }}"
+               placeholder="Profile 1"
+               class="w-full border border-slate-300 rounded px-3 py-2 text-sm font-mono">
+        <div class="text-[11px] text-slate-400 mt-1">雅派=Profile 1　班尼路=Profile 7　实利=Profile 6</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card p-5">
+    <div class="text-sm font-semibold text-slate-700 mb-1">档口 → 编码前缀</div>
+    <div class="text-xs text-slate-400 mb-3">JSON 格式。解析素材路径时自动带出前缀，编辑页仍可手改。</div>
+    <textarea name="stall_prefix_json" rows="8"
+              class="w-full border border-slate-300 rounded px-3 py-2 text-sm font-mono">{{ s.stall_prefix_json }}</textarea>
+  </div>
+
+  <div class="flex gap-3">
+    <button class="bg-blue-600 text-white px-6 py-2.5 rounded hover:bg-blue-500 font-medium">保存设置</button>
+    <a href="/" class="px-5 py-2.5 rounded border border-slate-300 text-sm text-slate-600 hover:bg-slate-100">返回</a>
+  </div>
+</form>
+{% endblock %}
+
+{% block script %}
+<script>
+async function testLLM(){
+  const msg = document.getElementById('testMsg');
+  msg.className = 'text-xs mt-2 text-slate-500'; msg.textContent = '测试中…';
+  try{
+    const r = await fetch('/api/llm-test', {method:'POST'});
+    const d = await r.json();
+    if(d.ok){
+      msg.className='text-xs mt-2 text-emerald-600';
+      msg.textContent = `连接成功｜当前模型 ${d.current}${d.in_list?'（在列表里）':'（列表里没看到，可能仍可用）'}`;
+      document.getElementById('testBadge').innerHTML = '<span class="px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-700">已连接</span>';
+    } else {
+      msg.className='text-xs mt-2 text-rose-600'; msg.textContent = d.msg;
+      document.getElementById('testBadge').innerHTML = '<span class="px-1.5 py-0.5 rounded bg-rose-100 text-rose-700">连接失败</span>';
+    }
+  }catch(e){ msg.className='text-xs mt-2 text-rose-600'; msg.textContent='请求失败 ' + e; }
+}
+</script>
+{% endblock %}

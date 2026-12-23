@@ -1,0 +1,772 @@
+{
+ "canvas": [
+  1200,
+  1200
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "99_制作规范与参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    25.0,
+    33.0,
+    520.0,
+    145.0
+   ]
+  },
+  {
+   "path": "98_原始参考（隐藏_不参与成品）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    800.0,
+    800.0
+   ]
+  },
+  {
+   "path": "04_文案（全部原生可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    734.0,
+    188.0,
+    1053.0,
+    698.0
+   ]
+  },
+  {
+   "path": "03_黑色边框与斜线（独立可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    723.0,
+    170.0,
+    1080.0,
+    1002.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    725.0,
+    721.0,
+    1079.0,
+    1002.0
+   ]
+  },
+  {
+   "path": "01_主摄影场景（完整嵌入_双击可替换）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "00_不透明画布底色",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "99_制作规范与参数（隐藏）/使用说明",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    25.0,
+    33.0,
+    520.0,
+    145.0
+   ],
+   "text": "原图800×800。仅清理左上标识、左下火焰及文字，并分层重建右侧图文。\n服装印花、裤身和鞋子保持原图像素，三比例主摄影场景等比缩放。\n主照片建议右键替换内容；在其内嵌清理PSD中更换原图时须关闭旧局部修补组。\n小图仅替换或变换外层固定窗口内的独立智能对象；边框、斜线及文字分别保留。\n图片来自给定参考可见画幅，未恢复相机原始画面。文字按参考原文保留。",
+   "font": "MicrosoftYaHei",
+   "size": "14",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "98_原始参考（隐藏_不参与成品）/原始PNG_仅作对照",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    800.0,
+    800.0
+   ],
+   "soCanvas": "800x800",
+   "corners": "0,0,800,0,800,800,0,800"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/副标题拼音（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    754.0,
+    683.0,
+    1032.0,
+    698.0
+   ],
+   "text": "LI ZHI NIAN QIAN REN REB KM",
+   "font": "Arial-BoldMT",
+   "size": "18.74",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/副标题_显高舒适耐磨（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    741.0,
+    630.0,
+    1036.0,
+    674.0
+   ],
+   "text": "显高 舒适 耐磨",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "44.9",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/竖排英文（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    734.0,
+    195.0,
+    760.0,
+    440.0
+   ],
+   "text": "TREND AND FASHIONABLE OVERALLS\nLOOSE AND COMFORTABLE",
+   "font": "ArialMT",
+   "size": "13.18",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/右列拼音（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    937.0,
+    588.0,
+    1048.0,
+    605.0
+   ],
+   "text": "YOU XING",
+   "font": "Arial-BoldMT",
+   "size": "22.82",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/左列拼音（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    797.0,
+    477.0,
+    914.0,
+    494.0
+   ],
+   "text": "TING KUO",
+   "font": "Arial-BoldMT",
+   "size": "24.07",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/主标题_型（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    929.0,
+    450.0,
+    1053.0,
+    565.0
+   ],
+   "text": "型",
+   "font": "MicrosoftYaHei",
+   "size": "128.14",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/主标题_有（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    929.0,
+    300.0,
+    1052.0,
+    421.0
+   ],
+   "text": "有",
+   "font": "MicrosoftYaHei",
+   "size": "125.51",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/主标题_括（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    794.0,
+    326.0,
+    914.0,
+    444.0
+   ],
+   "text": "括",
+   "font": "MicrosoftYaHei",
+   "size": "123.08",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/主标题_挺（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    793.0,
+    188.0,
+    913.0,
+    305.0
+   ],
+   "text": "挺",
+   "font": "MicrosoftYaHei",
+   "size": "122.03",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_黑色边框与斜线（独立可编辑）/黑色黑色圆角边框",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    912.0,
+    721.0,
+    1080.0,
+    1002.0
+   ]
+  },
+  {
+   "path": "03_黑色边框与斜线（独立可编辑）/浅灰色黑色圆角边框",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    723.0,
+    721.0,
+    891.0,
+    1002.0
+   ]
+  },
+  {
+   "path": "03_黑色边框与斜线（独立可编辑）/下部斜线装饰",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    823.0,
+    502.0,
+    890.0,
+    605.0
+   ]
+  },
+  {
+   "path": "03_黑色边框与斜线（独立可编辑）/上部斜线装饰",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    961.0,
+    170.0,
+    1030.0,
+    272.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口/黑色配色_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    913.0,
+    721.0,
+    1079.0,
+    1002.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口/浅灰色配色_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    725.0,
+    721.0,
+    890.0,
+    1002.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口/黑色配色_固定显示窗口/黑色配色_图片（独立替换内容）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    913.0,
+    721.0,
+    1079.0,
+    1002.0
+   ],
+   "soCanvas": "108x182",
+   "corners": "913,721,1079,721,1079,1002,913,1002"
+  },
+  {
+   "path": "02_独立图片固定窗口/浅灰色配色_固定显示窗口/浅灰色配色_图片（独立替换内容）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    725.0,
+    721.0,
+    890.0,
+    1002.0
+   ],
+   "soCanvas": "107x182",
+   "corners": "725,721,890,721,890,1002,725,1002"
+  },
+  {
+   "path": "01_主摄影场景（完整嵌入_双击可替换）/主照片_清理底图（可替换内容）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ],
+   "soCanvas": "800x800",
+   "corners": "0,0,1200,0,1200,1200,0,1200"
+  }
+ ],
+ "sets": [
+  {
+   "path": "99_制作规范与参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    25.0,
+    33.0,
+    520.0,
+    145.0
+   ]
+  },
+  {
+   "path": "98_原始参考（隐藏_不参与成品）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    800.0,
+    800.0
+   ]
+  },
+  {
+   "path": "04_文案（全部原生可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    734.0,
+    188.0,
+    1053.0,
+    698.0
+   ]
+  },
+  {
+   "path": "03_黑色边框与斜线（独立可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    723.0,
+    170.0,
+    1080.0,
+    1002.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    725.0,
+    721.0,
+    1079.0,
+    1002.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口/黑色配色_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    913.0,
+    721.0,
+    1079.0,
+    1002.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口/浅灰色配色_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    725.0,
+    721.0,
+    890.0,
+    1002.0
+   ]
+  },
+  {
+   "path": "01_主摄影场景（完整嵌入_双击可替换）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "99_制作规范与参数（隐藏）/使用说明",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    25.0,
+    33.0,
+    520.0,
+    145.0
+   ],
+   "text": "原图800×800。仅清理左上标识、左下火焰及文字，并分层重建右侧图文。\n服装印花、裤身和鞋子保持原图像素，三比例主摄影场景等比缩放。\n主照片建议右键替换内容；在其内嵌清理PSD中更换原图时须关闭旧局部修补组。\n小图仅替换或变换外层固定窗口内的独立智能对象；边框、斜线及文字分别保留。\n图片来自给定参考可见画幅，未恢复相机原始画面。文字按参考原文保留。",
+   "font": "MicrosoftYaHei",
+   "size": "14",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/副标题拼音（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    754.0,
+    683.0,
+    1032.0,
+    698.0
+   ],
+   "text": "LI ZHI NIAN QIAN REN REB KM",
+   "font": "Arial-BoldMT",
+   "size": "18.74",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/副标题_显高舒适耐磨（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    741.0,
+    630.0,
+    1036.0,
+    674.0
+   ],
+   "text": "显高 舒适 耐磨",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "44.9",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/竖排英文（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    734.0,
+    195.0,
+    760.0,
+    440.0
+   ],
+   "text": "TREND AND FASHIONABLE OVERALLS\nLOOSE AND COMFORTABLE",
+   "font": "ArialMT",
+   "size": "13.18",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/右列拼音（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    937.0,
+    588.0,
+    1048.0,
+    605.0
+   ],
+   "text": "YOU XING",
+   "font": "Arial-BoldMT",
+   "size": "22.82",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/左列拼音（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    797.0,
+    477.0,
+    914.0,
+    494.0
+   ],
+   "text": "TING KUO",
+   "font": "Arial-BoldMT",
+   "size": "24.07",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/主标题_型（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    929.0,
+    450.0,
+    1053.0,
+    565.0
+   ],
+   "text": "型",
+   "font": "MicrosoftYaHei",
+   "size": "128.14",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/主标题_有（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    929.0,
+    300.0,
+    1052.0,
+    421.0
+   ],
+   "text": "有",
+   "font": "MicrosoftYaHei",
+   "size": "125.51",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/主标题_括（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    794.0,
+    326.0,
+    914.0,
+    444.0
+   ],
+   "text": "括",
+   "font": "MicrosoftYaHei",
+   "size": "123.08",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/主标题_挺（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    793.0,
+    188.0,
+    913.0,
+    305.0
+   ],
+   "text": "挺",
+   "font": "MicrosoftYaHei",
+   "size": "122.03",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "98_原始参考（隐藏_不参与成品）/原始PNG_仅作对照",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    800.0,
+    800.0
+   ],
+   "soCanvas": "800x800",
+   "corners": "0,0,800,0,800,800,0,800"
+  },
+  {
+   "path": "02_独立图片固定窗口/黑色配色_固定显示窗口/黑色配色_图片（独立替换内容）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    913.0,
+    721.0,
+    1079.0,
+    1002.0
+   ],
+   "soCanvas": "108x182",
+   "corners": "913,721,1079,721,1079,1002,913,1002"
+  },
+  {
+   "path": "02_独立图片固定窗口/浅灰色配色_固定显示窗口/浅灰色配色_图片（独立替换内容）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    725.0,
+    721.0,
+    890.0,
+    1002.0
+   ],
+   "soCanvas": "107x182",
+   "corners": "725,721,890,721,890,1002,725,1002"
+  },
+  {
+   "path": "01_主摄影场景（完整嵌入_双击可替换）/主照片_清理底图（可替换内容）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ],
+   "soCanvas": "800x800",
+   "corners": "0,0,1200,0,1200,1200,0,1200"
+  }
+ ],
+ "doc_name": "M93_1比1.psd",
+ "master": "E:/ceshi/psd/psd母版/主图1/M93_1比1.psd"
+}

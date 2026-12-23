@@ -1,0 +1,123 @@
+{% set path = request.url.path %}
+{% set embed = request.query_params.get('embed') %}
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}抖店上架登记{% endblock %}</title>
+{% block utility_css %}<script src="https://cdn.tailwindcss.com"></script>{% endblock %}
+<link rel="stylesheet" href="/static/app.css">
+<style>
+  body { font-family: "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif; }
+  .card { background: #fff; border: 1px solid #e5e6eb; border-radius: 6px; }
+  .navlink { padding: 1rem 0; border-bottom: 2px solid transparent; font-size: 14px; }
+  .navlink:hover { color: #0f172a; }
+  body.embed { background: #f5f6f7; }
+</style>
+</head>
+<body class="min-h-screen {% if embed %}embed{% endif %}">
+
+{% if not embed %}
+<div class="wb-top">
+  <a href="/" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:inherit">
+    <div class="wb-logo">架</div>
+    <div class="wb-title">Codex 上架工作台</div>
+  </a>
+  <div class="wb-sep"></div>
+  <a class="btn ghost" href="/">需求清单</a>
+  <a class="btn ghost" href="/sheet">上架信息表</a>
+  <a class="btn ghost" href="/logs">操作日志</a>
+  <a class="btn ghost" href="/status">系统状态</a>
+  <div class="wb-spacer"></div>
+  <a class="btn ghost" href="/settings">设置</a>
+  <a class="btn primary" href="/new">＋ 新建需求</a>
+</div>
+{% endif %}
+
+<main class="w-full page">
+{% block content %}{% endblock %}
+</main>
+
+<script>
+function toast(msg, ok=true) {
+  const d = document.createElement('div');
+  d.className = `fixed top-4 right-4 z-50 px-4 py-2 rounded shadow text-sm text-white ${ok?'bg-emerald-600':'bg-rose-600'}`;
+  d.textContent = msg;
+  document.body.appendChild(d);
+  setTimeout(()=>d.remove(), 3200);
+}
+
+// 在站内多标签（shell iframe）里打开；不在壳里就正常跳转
+function openInTab(url, title, ev) {
+  if (window.parent !== window && window.parent.openTab) {
+    window.parent.openTab(url, title);
+    if (ev) ev.preventDefault();
+    return false;
+  }
+  return true;
+}
+
+// 关掉当前标签（保存成功后用）
+function closeCurrentTab(ev) {
+  if (window.parent !== window && window.parent.closeSelf) {
+    window.parent.closeSelf();
+    if (ev) ev.preventDefault();
+    return false;
+  }
+  if (ev) ev.preventDefault();
+  location.href = '/';
+  return false;
+}
+
+// 通知外壳改标题
+function setShellTitle(title) {
+  if (window.parent !== window && window.parent.setShellTitle) {
+    const url = location.pathname.replace(/\/$/, '') || '/';
+    window.parent.setShellTitle(
+      url.startsWith('/p/') && url.endsWith('/edit') ? 'edit:' + url.split('/')[2]
+      : url.startsWith('/p/') ? 'view:' + url.split('/')[2]
+      : url === '/new' ? 'new' : url === '/settings' ? 'settings' : 'list',
+      title
+    );
+  }
+}
+
+// 在站内 iframe 里时：所有表单 action、站内链接都补 embed=1，
+// 否则提交/跳转后会被渲染成外壳（嵌套标签页）
+(function () {
+  // URL 上没 embed 也不要紧：来源页带 embed=1 就说明还在 iframe 里
+  const isEmbed = new URLSearchParams(location.search).get('embed')
+    || (document.referrer.indexOf('embed=1') >= 0 ? '1' : '');
+  if (!isEmbed) return;
+
+  document.querySelectorAll('form').forEach(f => {
+    const isPost = (f.getAttribute('method') || 'get').toLowerCase() === 'post';
+
+    if (isPost) {
+      // POST 保留 action 上的 query，直接补
+      const action = f.getAttribute('action') || location.pathname;
+      const u = new URL(action, location.origin);
+      u.searchParams.set('embed', '1');
+      f.setAttribute('action', u.pathname + u.search);
+    } else if (!f.querySelector('input[name="embed"]')) {
+      // GET 提交会丢掉 action 上的 query → 用隐藏字段带 embed，避免 iframe 里套外壳
+      const hidden = document.createElement('input');
+      hidden.type = 'hidden';
+      hidden.name = 'embed';
+      hidden.value = '1';
+      f.appendChild(hidden);
+    }
+  });
+
+  document.querySelectorAll('a[href^="/"]').forEach(a => {
+    const u = new URL(a.getAttribute('href'), location.origin);
+    if (u.searchParams.get('embed') === '1') return;
+    u.searchParams.set('embed', '1');
+    a.setAttribute('href', u.pathname + u.search);
+  });
+})();
+</script>
+{% block script %}{% endblock %}
+</body>
+</html>

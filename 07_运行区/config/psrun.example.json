@@ -1,0 +1,79 @@
+{
+  "_说明": "复制本文件为 psrun.json 后按本机情况改。psrun.json 已在 .gitignore，绝不入库。",
+  "_必填": [
+    "feishu.base_token —— 需求清单所在的飞书多维表格 app_token（形如 QG4HbHH...）",
+    "feishu.table_id —— 需求清单 table_id（形如 tbl7tGVE...）",
+    "feishu.node —— 本机 node.exe 绝对路径（可用 `where node` 查到；也可用环境变量 PSRUN_NODE）",
+    "feishu.cli —— lark-cli 的 run.js 绝对路径（也可用环境变量 PSRUN_LARK_CLI）"
+  ],
+  "_路径必改": [
+    "paths.output —— 成品落地根目录，默认 D:/psrun/07_运行区/输出。每单几百 MB，按你自己的盘改；",
+    "                网络盘请先映射盘符（Z:/出图输出），不要直接写 \\\\server\\share；",
+    "                也可用环境变量 PSRUN_OUT_ROOT 覆盖，或后台页面「配置→路径→成品输出根」改；",
+    "                改完要重启后台服务才生效（命令行跑单每次读最新值）。"
+  ],
+  "paths": {
+    "root": "D:/psrun",
+    "run_dir": "D:/psrun/07_运行区",
+    "masters": "D:/psrun/07_运行区/masters",
+    "masters_source": "G:/3.PS模板/AI模板/psd母版",
+    "derived": "D:/psrun/07_运行区/psrun/derived",
+    "plans": "D:/psrun/07_运行区/psrun/plans",
+    "jobs": "D:/psrun/07_运行区/psrun/jobs",
+    "specs": "D:/psrun/07_运行区/psrun/specs",
+    "crop": "D:/psrun/07_运行区/psrun/crop",
+    "bbox_cache": "D:/psrun/07_运行区/psrun/bbox_cache",
+    "output": "D:/psrun/07_运行区/输出",
+    "logs": "D:/psrun/07_运行区/_日志",
+    "ps_bridge": "D:/psrun/07_运行区/ps-bridge/src",
+    "row_cache": "D:/psrun/07_运行区/psrun/feishu_rows.jsonl",
+    "aux_tmp": "D:/psrun/07_运行区/psrun/_aux",
+    "fur": "D:/psrun/07_运行区/psd/绒毛图片/各种绒毛集合",
+    "v3_text": "D:/psrun/07_运行区/psrun/v3_text.json"
+  },
+  "feishu": {
+    "base_token": "",
+    "table_id": "",
+    "node": "",
+    "cli": "",
+    "page_size": 500
+  },
+  "acceptance": {
+    "e165_gap_px": 8,
+    "e152_card_gap_px": 15,
+    "e1_title_gap_px": 8,
+    "content_full_ratio": 0.98,
+    "bg_uniform_std_max": 40,
+    "safe_edge_default_px": 30,
+    "safe_edge_by_label": {
+      "主图1": 80,
+      "视频图1": 50,
+      "长图": 20,
+      "视频图2": 50,
+      "视频图3": 50
+    },
+    "shift_min_gap_px": 10,
+    "dirty_pct_min": 80,
+    "dirty_pct_max": 105,
+    "frame_inset_tol_px": 2,
+    "max_mid_gap_px": 24,
+    "sitting_ratio_max": 0.8
+  },
+  "render": {
+    "skip_warm": false,
+    "ps_quit_wait_sec": 5,
+    "jpg_quality": 95,
+    "_说明_save_psd": "2026-12-08 厅长：作图产生的 PSD 全部要保存（默认 true）。临时关闭用 keep_psd=false / --no-all-psd，会在运行日志留痕。",
+    "save_psd": true
+  },
+  "backup": {
+    "_说明": "整套 --run 且验收通过后自动备份一版，失败不阻断出图。jpg → _成品备份/<档口>/<款号>/<时间戳>/（保留 keep 版）；PSD → _成品备份_psd/<档口>/<款号>/<时间戳>/（保留 keep_psd 版，默认 1，因为单套 ≈ 2 GB）。不含 790 详情页。",
+    "enabled": true,
+    "keep": 3,
+    "include_psd": true,
+    "keep_psd": 1
+  },
+  "preflight": {
+    "min_free_gb": 15
+  }
+}

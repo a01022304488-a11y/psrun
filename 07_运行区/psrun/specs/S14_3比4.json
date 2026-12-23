@@ -1,0 +1,515 @@
+{
+ "canvas": [
+  1200,
+  1600
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "SK",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    326.0,
+    330.0,
+    493.0,
+    532.0
+   ]
+  },
+  {
+   "path": "BO",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    325.0,
+    333.0,
+    461.0,
+    529.0
+   ]
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    19.0,
+    24.0,
+    1178.0,
+    1576.0
+   ]
+  },
+  {
+   "path": "03_底部文字_原生可编辑",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    210.0,
+    1512.0,
+    990.0,
+    1585.0
+   ]
+  },
+  {
+   "path": "02_组件_米色绒布火焰_加绒加厚",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    964.0,
+    48.0,
+    1152.0,
+    358.0
+   ]
+  },
+  {
+   "path": "01_上衣商品_双击内层图片替换",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    85.0,
+    211.0,
+    1115.0,
+    1461.0
+   ]
+  },
+  {
+   "path": "00_白色背景",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1200",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "SK/标牌层_黑",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    326.0,
+    330.0,
+    493.0,
+    532.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "408.59,290.51,562.74,369.05,456.96,576.66,302.81,498.11"
+  },
+  {
+   "path": "BO/标牌层_白",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    325.0,
+    333.0,
+    461.0,
+    529.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "378.23,302.25,531.4,358,456.84,562.85,303.67,507.1"
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）/说明与参数",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    19.0,
+    24.0,
+    1178.0,
+    1576.0
+   ],
+   "text": "上衣专用组件模板 / 米色绒布火焰_加绒加厚 / 1200×1200 /72PPI\n组件统一右上角，名称与文件名对应；仅替换主商品智能对象即可套版。\n商品带可编辑轮廓蒙版，组件外组为固定显示蒙版，组件内文字与图案独立。\n顶部版面商标和截图UI已清理，底部品牌与英文文字按源保留并为原生文字。\n底板由源组件清除旧文字/图案恢复，真实底火纹理作为背景保留。\n{\"spec\":{\"id\":6,\"name\":\"米色绒布火焰_加绒加厚\",\"box\":[980,772,1158,1065],\"radius\":89,\"texts\":[{\"type\":\"text\",\"name\":\"加绒\",\"text\":\"加绒\",\"box\":[1016,916,1127,960],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true,\"stroke\":{\"width\":3,\"color\":[192,64,39]}},{\"type\":\"text\",\"name\":\"加厚\",\"text\":\"加厚\",\"box\":[1016,974,1127,1018],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true,\"stroke\":{\"width\":3,\"color\":[192,64,39]}}],\"icons\":[{\"name\":\"橙红火焰加号\",\"box\":[1032,803,1120,904],\"mode\":\"hot\"}],\"source\":\"C:/Users/Administrator/Downloads/微信图片_20261123164826_64_2.jpg\",\"source_sha256\":\"f23c9d61f0a49172d24bc28598590d760fe71a67b02ffd9be87c22b0c0936384\",\"crop\":[0,715,1220,1935],\"mask\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/hero-mask-full.png\",\"hero_bbox\":[239,864,1047,1844],\"assets\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6\",\"elements\":[{\"type\":\"graphic\",\"name\":\"橙红火焰加号\",\"box\":[1018.68941979522,80.7986348122867,1111.795221843,187.658703071672],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/橙红火焰加号.png\",\"source_box\":[1032,803,1120,904]},{\"type\":\"text\",\"name\":\"加绒\",\"text\":\"加绒\",\"box\":[1001.76109215017,200.354948805461,1119.20136518771,246.907849829352],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true,\"stroke\":{\"width\":3.1740614334471,\"color\":[192,64,39]},\"source_box\":[1016,916,1127,960]},{\"type\":\"text\",\"name\":\"加厚\",\"text\":\"加厚\",\"box\":[1001.76109215017,261.720136518771,1119.20136518771,308.273037542662],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true,\"stroke\":{\"width\":3.1740614334471,\"color\":[192,64,39]},\"source_box\":[1016,974,1127,1018]}],\"cleanup_mask\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/component-cleanup-mask.png\",\"mask_square\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/main-mask-square.png\",\"input\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/input.jpg\",\"key\":\"tops-6\",\"stem\":\"上衣06_米色绒布火焰_加绒加厚\",\"stage_dir\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/stage\",\"component_scale\":1.0580204778157,\"component_target\":[963.672354948806,48,1152,358],\"component_radius\":94.1638225255973,\"main\":{\"scale\":1.02040816326531,\"quad\":[-86.1224489795918,-72.0408163265306,1158.77551020408,1172.85714285714],\"visible_box\":[157.755102040816,80,982.244897959184,1080],\"overlap_pixels\":0},\"ratio_main\":{\"2比3\":{\"scale\":1.32425742574257,\"quad\":[-251.497524752475,164.913366336634,1364.09653465347,1780.50742574257],\"visible_box\":[65,362.227722772277,1135,1660],\"overlap_pixels\":0},\"3比4\":{\"scale\":1.27551020408163,\"quad\":[-220.15306122449,19.9489795918367,1335.9693877551,1576.07142857143],\"visible_box\":[84.6938775510204,210,1115.30612244898,1460],\"overlap_pixels\":0}},\"cleanup_present\":true,\"background_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/component-background.png\",\"main_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/main-clean.png\",\"footer\":[{\"type\":\"text\",\"name\":\"底部品牌文字\",\"text\":\"Baleno/班尼路\",\"box\":[440,1112,760,1153],\"preferred_font\":\"MicrosoftYaHei\",\"color\":[0,0,0],\"align\":\"center\",\"match_width\":false},{\"type\":\"text\",\"name\":\"底部英文说明\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"box\":[210,1167,990,1185],\"preferred_font\":\"Arial-BoldMT\",\"color\":[0,0,0],\"align\":\"center\",\"match_width\":false}],\"spec_sha256\":\"5d56d10cad25a3f22c1a8d077da1dc2efe903831ce1c7a9644bc8f31a4c5ea9b\"},\"layers\":[{\"id\":16,\"name\":\"03_底部文字_原生可编辑\",\"visible\":true,\"bounds\":[210,1112,990,1185],\"type\":\"LayerSet\",\"layers\":[{\"id\":21,\"name\":\"底部英文说明（可编辑）\",\"visible\":true,\"bounds\":[210,1168,990,1185],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"font\":\"Arial-BoldMT\",\"size\":22.1786937713623,\"tracking\":0,\"leading\":24.8401374816895,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":19,\"name\":\"底部品牌文字（可编辑）\",\"visible\":true,\"bounds\":[465,1112,735,1153],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":40.8406219482422,\"tracking\":0,\"leading\":45.7414970397949,\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":8,\"name\":\"02_组件_米色绒布火焰_加绒加厚\",\"visible\":true,\"bounds\":[964,48,1152,358],\"type\":\"LayerSet\",\"layers\":[{\"id\":15,\"name\":\"加厚（可编辑）\",\"visible\":true,\"bounds\":[996,255,1126,314],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加厚\",\"font\":\"SimHei\",\"size\":50.7220420837402,\"tracking\":373,\"leading\":57.3542861938477,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":13,\"name\":\"加绒（可编辑）\",\"visible\":true,\"bounds\":[996,194,1125,253],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加绒\",\"font\":\"SimHei\",\"size\":49.6428489685059,\"tracking\":380,\"leading\":56.1339797973633,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":11,\"name\":\"橙红火焰加号_独立图案\",\"visible\":true,\"bounds\":[1019,84,1112,188],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":10,\"name\":\"面料与装饰底图_双击替换\",\"visible\":true,\"bounds\":[964,48,1152,358],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":4,\"name\":\"01_上衣商品_双击内层图片替换\",\"visible\":true,\"bounds\":[158,81,982,1081],\"type\":\"LayerSet\",\"layers\":[{\"id\":6,\"name\":\"主商品_双击替换\",\"visible\":true,\"bounds\":[158,81,982,1081],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":3,\"name\":\"00_白色背景\",\"visible\":true,\"bounds\":[0,0,1200,1200],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}]}\n派生比例3比4，1200×1600；由对应方版PSD直接适配，商品等比缩放与移位，组件保持右上固定坐标，底部文字整体下移。\n{\"ratio\":\"3比4\",\"hero_target\":[-220.15306122449,19.9489795918367,1335.9693877551,1576.07142857143],\"hero_quad\":[-220,20,1336,1576],\"hero_bounds\":[85,211,1115,1461],\"layers\":[{\"id\":22,\"name\":\"99_制作规范与字体参数（隐藏）\",\"visible\":false,\"bounds\":[20,24,1177,701],\"type\":\"LayerSet\",\"layers\":[{\"id\":25,\"name\":\"说明与参数\",\"visible\":false,\"bounds\":[20,24,1177,701],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"上衣专用组件模板 / 米色绒布火焰_加绒加厚 / 1200×1200 /72PPI\\r组件统一右上角，名称与文件名对应；仅替换主商品智能对象即可套版。\\r商品带可编辑轮廓蒙版，组件外组为固定显示蒙版，组件内文字与图案独立。\\r顶部版面商标和截图UI已清理，底部品牌与英文文字按源保留并为原生文字。\\r底板由源组件清除旧文字/图案恢复，真实底火纹理作为背景保留。\\r{\\\"spec\\\":{\\\"id\\\":6,\\\"name\\\":\\\"米色绒布火焰_加绒加厚\\\",\\\"box\\\":[980,772,1158,1065],\\\"radius\\\":89,\\\"texts\\\":[{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加绒\\\",\\\"text\\\":\\\"加绒\\\",\\\"box\\\":[1016,916,1127,960],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"stroke\\\":{\\\"width\\\":3,\\\"color\\\":[192,64,39]}},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加厚\\\",\\\"text\\\":\\\"加厚\\\",\\\"box\\\":[1016,974,1127,1018],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"stroke\\\":{\\\"width\\\":3,\\\"color\\\":[192,64,39]}}],\\\"icons\\\":[{\\\"name\\\":\\\"橙红火焰加号\\\",\\\"box\\\":[1032,803,1120,904],\\\"mode\\\":\\\"hot\\\"}],\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123164826_64_2.jpg\\\",\\\"source_sha256\\\":\\\"f23c9d61f0a49172d24bc28598590d760fe71a67b02ffd9be87c22b0c0936384\\\",\\\"crop\\\":[0,715,1220,1935],\\\"mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/hero-mask-full.png\\\",\\\"hero_bbox\\\":[239,864,1047,1844],\\\"assets\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6\\\",\\\"elements\\\":[{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"橙红火焰加号\\\",\\\"box\\\":[1018.68941979522,80.7986348122867,1111.795221843,187.658703071672],\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/橙红火焰加号.png\\\",\\\"source_box\\\":[1032,803,1120,904]},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加绒\\\",\\\"text\\\":\\\"加绒\\\",\\\"box\\\":[1001.76109215017,200.354948805461,1119.20136518771,246.907849829352],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"stroke\\\":{\\\"width\\\":3.1740614334471,\\\"color\\\":[192,64,39]},\\\"source_box\\\":[1016,916,1127,960]},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加厚\\\",\\\"text\\\":\\\"加厚\\\",\\\"box\\\":[1001.76109215017,261.720136518771,1119.20136518771,308.273037542662],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"stroke\\\":{\\\"width\\\":3.1740614334471,\\\"color\\\":[192,64,39]},\\\"source_box\\\":[1016,974,1127,1018]}],\\\"cleanup_mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/component-cleanup-mask.png\\\",\\\"mask_square\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/main-mask-square.png\\\",\\\"input\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/input.jpg\\\",\\\"key\\\":\\\"tops-6\\\",\\\"stem\\\":\\\"上衣06_米色绒布火焰_加绒加厚\\\",\\\"stage_dir\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/stage\\\",\\\"component_scale\\\":1.0580204778157,\\\"component_target\\\":[963.672354948806,48,1152,358],\\\"component_radius\\\":94.1638225255973,\\\"main\\\":{\\\"scale\\\":1.02040816326531,\\\"quad\\\":[-86.1224489795918,-72.0408163265306,1158.77551020408,1172.85714285714],\\\"visible_box\\\":[157.755102040816,80,982.244897959184,1080],\\\"overlap_pixels\\\":0},\\\"ratio_main\\\":{\\\"2比3\\\":{\\\"scale\\\":1.32425742574257,\\\"quad\\\":[-251.497524752475,164.913366336634,1364.09653465347,1780.50742574257],\\\"visible_box\\\":[65,362.227722772277,1135,1660],\\\"overlap_pixels\\\":0},\\\"3比4\\\":{\\\"scale\\\":1.27551020408163,\\\"quad\\\":[-220.15306122449,19.9489795918367,1335.9693877551,1576.07142857143],\\\"visible_box\\\":[84.6938775510204,210,1115.30612244898,1460],\\\"overlap_pixels\\\":0}},\\\"cleanup_present\\\":true,\\\"background_asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/component-background.png\\\",\\\"main_asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/main-clean.png\\\",\\\"footer\\\":[{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"底部品牌文字\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"box\\\":[440,1112,760,1153],\\\"preferred_font\\\":\\\"MicrosoftYaHei\\\",\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"底部英文说明\\\",\\\"text\\\":\\\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\\\",\\\"box\\\":[210,1167,990,1185],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false}],\\\"spec_sha256\\\":\\\"5d56d10cad25a3f22c1a8d077da1dc2efe903831ce1c7a9644bc8f31a4c5ea9b\\\"},\\\"layers\\\":[{\\\"id\\\":16,\\\"name\\\":\\\"03_底部文字_原生可编辑\\\",\\\"visible\\\":true,\\\"bounds\\\":[210,1112,990,1185],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":21,\\\"name\\\":\\\"底部英文说明（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[210,1168,990,1185],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":22.1786937713623,\\\"tracking\\\":0,\\\"leading\\\":24.8401374816895,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":19,\\\"name\\\":\\\"底部品牌文字（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[465,1112,735,1153],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"font\\\":\\\"MicrosoftYaHei\\\",\\\"size\\\":40.8406219482422,\\\"tracking\\\":0,\\\"leading\\\":45.7414970397949,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":8,\\\"name\\\":\\\"02_组件_米色绒布火焰_加绒加厚\\\",\\\"visible\\\":true,\\\"bounds\\\":[964,48,1152,358],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":15,\\\"name\\\":\\\"加厚（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[996,255,1126,314],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"加厚\\\",\\\"font\\\":\\\"SimHei\\\",\\\"size\\\":50.7220420837402,\\\"tracking\\\":373,\\\"leading\\\":57.3542861938477,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":13,\\\"name\\\":\\\"加绒（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[996,194,1125,253],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"加绒\\\",\\\"font\\\":\\\"SimHei\\\",\\\"size\\\":49.6428489685059,\\\"tracking\\\":380,\\\"leading\\\":56.1339797973633,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":11,\\\"name\\\":\\\"橙红火焰加号_独立图案\\\",\\\"visible\\\":true,\\\"bounds\\\":[1019,84,1112,188],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":10,\\\"name\\\":\\\"面料与装饰底图_双击替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[964,48,1152,358],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":true,\\\"maskLinked\\\":false},{\\\"id\\\":4,\\\"name\\\":\\\"01_上衣商品_双击内层图片替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[158,81,982,1081],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":6,\\\"name\\\":\\\"主商品_双击替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[158,81,982,1081],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":3,\\\"name\\\":\\\"00_白色背景\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,1200,1200],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}]}\",\"font\":\"MicrosoftYaHei\",\"size\":10,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":16,\"name\":\"03_底部文字_原生可编辑\",\"visible\":true,\"bounds\":[210,1512,990,1585],\"type\":\"LayerSet\",\"layers\":[{\"id\":21,\"name\":\"底部英文说明（可编辑）\",\"visible\":true,\"bounds\":[210,1568,990,1585],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"font\":\"Arial-BoldMT\",\"size\":22.178689956665,\"tracking\":0,\"leading\":24.8401393890381,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":19,\"name\":\"底部品牌文字（可编辑）\",\"visible\":true,\"bounds\":[465,1512,735,1553],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":40.8406219482422,\"tracking\":0,\"leading\":45.7415008544922,\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":8,\"name\":\"02_组件_米色绒布火焰_加绒加厚\",\"visible\":true,\"bounds\":[964,48,1152,358],\"type\":\"LayerSet\",\"layers\":[{\"id\":15,\"name\":\"加厚（可编辑）\",\"visible\":true,\"bounds\":[997,256,1125,313],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加厚\",\"font\":\"SimHei\",\"size\":50.722038269043,\"tracking\":373,\"leading\":57.3542900085449,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":13,\"name\":\"加绒（可编辑）\",\"visible\":true,\"bounds\":[997,195,1124,252],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加绒\",\"font\":\"SimHei\",\"size\":49.6428489685059,\"tracking\":380,\"leading\":56.1339797973633,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":11,\"name\":\"橙红火焰加号_独立图案\",\"visible\":true,\"bounds\":[1019,84,1112,188],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":10,\"name\":\"面料与装饰底图_双击替换\",\"visible\":true,\"bounds\":[964,48,1152,358],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":4,\"name\":\"01_上衣商品_双击内层图片替换\",\"visible\":true,\"bounds\":[85,211,1115,1461],\"type\":\"LayerSet\",\"layers\":[{\"id\":6,\"name\":\"主商品_双击替换\",\"visible\":true,\"bounds\":[85,211,1115,1461],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":3,\"name\":\"00_白色背景\",\"visible\":true,\"bounds\":[0,0,1200,1600],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}]}",
+   "font": "MicrosoftYaHei",
+   "size": "10",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_底部文字_原生可编辑/底部英文说明（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    210.0,
+    1568.0,
+    990.0,
+    1585.0
+   ],
+   "text": "PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING",
+   "font": "Arial-BoldMT",
+   "size": "22.18",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_底部文字_原生可编辑/底部品牌文字（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    465.0,
+    1512.0,
+    735.0,
+    1553.0
+   ],
+   "text": "Baleno/班尼路",
+   "font": "MicrosoftYaHei",
+   "size": "40.84",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_米色绒布火焰_加绒加厚/加厚（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    997.0,
+    256.0,
+    1125.0,
+    313.0
+   ],
+   "text": "加厚",
+   "font": "SimHei",
+   "size": "50.72",
+   "track": "373",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_米色绒布火焰_加绒加厚/加绒（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    997.0,
+    195.0,
+    1124.0,
+    252.0
+   ],
+   "text": "加绒",
+   "font": "SimHei",
+   "size": "49.64",
+   "track": "380",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_米色绒布火焰_加绒加厚/橙红火焰加号_独立图案",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    1019.0,
+    84.0,
+    1112.0,
+    188.0
+   ],
+   "soCanvas": "88x101",
+   "corners": "1019,81,1112,81,1112,188,1019,188"
+  },
+  {
+   "path": "02_组件_米色绒布火焰_加绒加厚/面料与装饰底图_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    964.0,
+    48.0,
+    1152.0,
+    358.0
+   ],
+   "soCanvas": "178x293",
+   "corners": "964,48,1152,48,1152,358,964,358"
+  },
+  {
+   "path": "01_上衣商品_双击内层图片替换/主商品_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    85.0,
+    211.0,
+    1115.0,
+    1461.0
+   ],
+   "soCanvas": "1220x1220",
+   "corners": "-220,20,1336,20,1336,1576,-220,1576"
+  }
+ ],
+ "sets": [
+  {
+   "path": "SK",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    326.0,
+    330.0,
+    493.0,
+    532.0
+   ]
+  },
+  {
+   "path": "BO",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    325.0,
+    333.0,
+    461.0,
+    529.0
+   ]
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    19.0,
+    24.0,
+    1178.0,
+    1576.0
+   ]
+  },
+  {
+   "path": "03_底部文字_原生可编辑",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    210.0,
+    1512.0,
+    990.0,
+    1585.0
+   ]
+  },
+  {
+   "path": "02_组件_米色绒布火焰_加绒加厚",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    964.0,
+    48.0,
+    1152.0,
+    358.0
+   ]
+  },
+  {
+   "path": "01_上衣商品_双击内层图片替换",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    85.0,
+    211.0,
+    1115.0,
+    1461.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "99_制作规范与字体参数（隐藏）/说明与参数",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    19.0,
+    24.0,
+    1178.0,
+    1576.0
+   ],
+   "text": "上衣专用组件模板 / 米色绒布火焰_加绒加厚 / 1200×1200 /72PPI\n组件统一右上角，名称与文件名对应；仅替换主商品智能对象即可套版。\n商品带可编辑轮廓蒙版，组件外组为固定显示蒙版，组件内文字与图案独立。\n顶部版面商标和截图UI已清理，底部品牌与英文文字按源保留并为原生文字。\n底板由源组件清除旧文字/图案恢复，真实底火纹理作为背景保留。\n{\"spec\":{\"id\":6,\"name\":\"米色绒布火焰_加绒加厚\",\"box\":[980,772,1158,1065],\"radius\":89,\"texts\":[{\"type\":\"text\",\"name\":\"加绒\",\"text\":\"加绒\",\"box\":[1016,916,1127,960],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true,\"stroke\":{\"width\":3,\"color\":[192,64,39]}},{\"type\":\"text\",\"name\":\"加厚\",\"text\":\"加厚\",\"box\":[1016,974,1127,1018],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true,\"stroke\":{\"width\":3,\"color\":[192,64,39]}}],\"icons\":[{\"name\":\"橙红火焰加号\",\"box\":[1032,803,1120,904],\"mode\":\"hot\"}],\"source\":\"C:/Users/Administrator/Downloads/微信图片_20261123164826_64_2.jpg\",\"source_sha256\":\"f23c9d61f0a49172d24bc28598590d760fe71a67b02ffd9be87c22b0c0936384\",\"crop\":[0,715,1220,1935],\"mask\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/hero-mask-full.png\",\"hero_bbox\":[239,864,1047,1844],\"assets\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6\",\"elements\":[{\"type\":\"graphic\",\"name\":\"橙红火焰加号\",\"box\":[1018.68941979522,80.7986348122867,1111.795221843,187.658703071672],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/橙红火焰加号.png\",\"source_box\":[1032,803,1120,904]},{\"type\":\"text\",\"name\":\"加绒\",\"text\":\"加绒\",\"box\":[1001.76109215017,200.354948805461,1119.20136518771,246.907849829352],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true,\"stroke\":{\"width\":3.1740614334471,\"color\":[192,64,39]},\"source_box\":[1016,916,1127,960]},{\"type\":\"text\",\"name\":\"加厚\",\"text\":\"加厚\",\"box\":[1001.76109215017,261.720136518771,1119.20136518771,308.273037542662],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true,\"stroke\":{\"width\":3.1740614334471,\"color\":[192,64,39]},\"source_box\":[1016,974,1127,1018]}],\"cleanup_mask\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/component-cleanup-mask.png\",\"mask_square\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/main-mask-square.png\",\"input\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/input.jpg\",\"key\":\"tops-6\",\"stem\":\"上衣06_米色绒布火焰_加绒加厚\",\"stage_dir\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/stage\",\"component_scale\":1.0580204778157,\"component_target\":[963.672354948806,48,1152,358],\"component_radius\":94.1638225255973,\"main\":{\"scale\":1.02040816326531,\"quad\":[-86.1224489795918,-72.0408163265306,1158.77551020408,1172.85714285714],\"visible_box\":[157.755102040816,80,982.244897959184,1080],\"overlap_pixels\":0},\"ratio_main\":{\"2比3\":{\"scale\":1.32425742574257,\"quad\":[-251.497524752475,164.913366336634,1364.09653465347,1780.50742574257],\"visible_box\":[65,362.227722772277,1135,1660],\"overlap_pixels\":0},\"3比4\":{\"scale\":1.27551020408163,\"quad\":[-220.15306122449,19.9489795918367,1335.9693877551,1576.07142857143],\"visible_box\":[84.6938775510204,210,1115.30612244898,1460],\"overlap_pixels\":0}},\"cleanup_present\":true,\"background_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/component-background.png\",\"main_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/main-clean.png\",\"footer\":[{\"type\":\"text\",\"name\":\"底部品牌文字\",\"text\":\"Baleno/班尼路\",\"box\":[440,1112,760,1153],\"preferred_font\":\"MicrosoftYaHei\",\"color\":[0,0,0],\"align\":\"center\",\"match_width\":false},{\"type\":\"text\",\"name\":\"底部英文说明\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"box\":[210,1167,990,1185],\"preferred_font\":\"Arial-BoldMT\",\"color\":[0,0,0],\"align\":\"center\",\"match_width\":false}],\"spec_sha256\":\"5d56d10cad25a3f22c1a8d077da1dc2efe903831ce1c7a9644bc8f31a4c5ea9b\"},\"layers\":[{\"id\":16,\"name\":\"03_底部文字_原生可编辑\",\"visible\":true,\"bounds\":[210,1112,990,1185],\"type\":\"LayerSet\",\"layers\":[{\"id\":21,\"name\":\"底部英文说明（可编辑）\",\"visible\":true,\"bounds\":[210,1168,990,1185],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"font\":\"Arial-BoldMT\",\"size\":22.1786937713623,\"tracking\":0,\"leading\":24.8401374816895,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":19,\"name\":\"底部品牌文字（可编辑）\",\"visible\":true,\"bounds\":[465,1112,735,1153],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":40.8406219482422,\"tracking\":0,\"leading\":45.7414970397949,\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":8,\"name\":\"02_组件_米色绒布火焰_加绒加厚\",\"visible\":true,\"bounds\":[964,48,1152,358],\"type\":\"LayerSet\",\"layers\":[{\"id\":15,\"name\":\"加厚（可编辑）\",\"visible\":true,\"bounds\":[996,255,1126,314],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加厚\",\"font\":\"SimHei\",\"size\":50.7220420837402,\"tracking\":373,\"leading\":57.3542861938477,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":13,\"name\":\"加绒（可编辑）\",\"visible\":true,\"bounds\":[996,194,1125,253],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加绒\",\"font\":\"SimHei\",\"size\":49.6428489685059,\"tracking\":380,\"leading\":56.1339797973633,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":11,\"name\":\"橙红火焰加号_独立图案\",\"visible\":true,\"bounds\":[1019,84,1112,188],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":10,\"name\":\"面料与装饰底图_双击替换\",\"visible\":true,\"bounds\":[964,48,1152,358],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":4,\"name\":\"01_上衣商品_双击内层图片替换\",\"visible\":true,\"bounds\":[158,81,982,1081],\"type\":\"LayerSet\",\"layers\":[{\"id\":6,\"name\":\"主商品_双击替换\",\"visible\":true,\"bounds\":[158,81,982,1081],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":3,\"name\":\"00_白色背景\",\"visible\":true,\"bounds\":[0,0,1200,1200],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}]}\n派生比例3比4，1200×1600；由对应方版PSD直接适配，商品等比缩放与移位，组件保持右上固定坐标，底部文字整体下移。\n{\"ratio\":\"3比4\",\"hero_target\":[-220.15306122449,19.9489795918367,1335.9693877551,1576.07142857143],\"hero_quad\":[-220,20,1336,1576],\"hero_bounds\":[85,211,1115,1461],\"layers\":[{\"id\":22,\"name\":\"99_制作规范与字体参数（隐藏）\",\"visible\":false,\"bounds\":[20,24,1177,701],\"type\":\"LayerSet\",\"layers\":[{\"id\":25,\"name\":\"说明与参数\",\"visible\":false,\"bounds\":[20,24,1177,701],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"上衣专用组件模板 / 米色绒布火焰_加绒加厚 / 1200×1200 /72PPI\\r组件统一右上角，名称与文件名对应；仅替换主商品智能对象即可套版。\\r商品带可编辑轮廓蒙版，组件外组为固定显示蒙版，组件内文字与图案独立。\\r顶部版面商标和截图UI已清理，底部品牌与英文文字按源保留并为原生文字。\\r底板由源组件清除旧文字/图案恢复，真实底火纹理作为背景保留。\\r{\\\"spec\\\":{\\\"id\\\":6,\\\"name\\\":\\\"米色绒布火焰_加绒加厚\\\",\\\"box\\\":[980,772,1158,1065],\\\"radius\\\":89,\\\"texts\\\":[{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加绒\\\",\\\"text\\\":\\\"加绒\\\",\\\"box\\\":[1016,916,1127,960],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"stroke\\\":{\\\"width\\\":3,\\\"color\\\":[192,64,39]}},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加厚\\\",\\\"text\\\":\\\"加厚\\\",\\\"box\\\":[1016,974,1127,1018],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"stroke\\\":{\\\"width\\\":3,\\\"color\\\":[192,64,39]}}],\\\"icons\\\":[{\\\"name\\\":\\\"橙红火焰加号\\\",\\\"box\\\":[1032,803,1120,904],\\\"mode\\\":\\\"hot\\\"}],\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123164826_64_2.jpg\\\",\\\"source_sha256\\\":\\\"f23c9d61f0a49172d24bc28598590d760fe71a67b02ffd9be87c22b0c0936384\\\",\\\"crop\\\":[0,715,1220,1935],\\\"mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/hero-mask-full.png\\\",\\\"hero_bbox\\\":[239,864,1047,1844],\\\"assets\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6\\\",\\\"elements\\\":[{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"橙红火焰加号\\\",\\\"box\\\":[1018.68941979522,80.7986348122867,1111.795221843,187.658703071672],\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/橙红火焰加号.png\\\",\\\"source_box\\\":[1032,803,1120,904]},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加绒\\\",\\\"text\\\":\\\"加绒\\\",\\\"box\\\":[1001.76109215017,200.354948805461,1119.20136518771,246.907849829352],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"stroke\\\":{\\\"width\\\":3.1740614334471,\\\"color\\\":[192,64,39]},\\\"source_box\\\":[1016,916,1127,960]},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加厚\\\",\\\"text\\\":\\\"加厚\\\",\\\"box\\\":[1001.76109215017,261.720136518771,1119.20136518771,308.273037542662],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"stroke\\\":{\\\"width\\\":3.1740614334471,\\\"color\\\":[192,64,39]},\\\"source_box\\\":[1016,974,1127,1018]}],\\\"cleanup_mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/component-cleanup-mask.png\\\",\\\"mask_square\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/main-mask-square.png\\\",\\\"input\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/input.jpg\\\",\\\"key\\\":\\\"tops-6\\\",\\\"stem\\\":\\\"上衣06_米色绒布火焰_加绒加厚\\\",\\\"stage_dir\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/stage\\\",\\\"component_scale\\\":1.0580204778157,\\\"component_target\\\":[963.672354948806,48,1152,358],\\\"component_radius\\\":94.1638225255973,\\\"main\\\":{\\\"scale\\\":1.02040816326531,\\\"quad\\\":[-86.1224489795918,-72.0408163265306,1158.77551020408,1172.85714285714],\\\"visible_box\\\":[157.755102040816,80,982.244897959184,1080],\\\"overlap_pixels\\\":0},\\\"ratio_main\\\":{\\\"2比3\\\":{\\\"scale\\\":1.32425742574257,\\\"quad\\\":[-251.497524752475,164.913366336634,1364.09653465347,1780.50742574257],\\\"visible_box\\\":[65,362.227722772277,1135,1660],\\\"overlap_pixels\\\":0},\\\"3比4\\\":{\\\"scale\\\":1.27551020408163,\\\"quad\\\":[-220.15306122449,19.9489795918367,1335.9693877551,1576.07142857143],\\\"visible_box\\\":[84.6938775510204,210,1115.30612244898,1460],\\\"overlap_pixels\\\":0}},\\\"cleanup_present\\\":true,\\\"background_asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/component-background.png\\\",\\\"main_asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/6/main-clean.png\\\",\\\"footer\\\":[{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"底部品牌文字\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"box\\\":[440,1112,760,1153],\\\"preferred_font\\\":\\\"MicrosoftYaHei\\\",\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"底部英文说明\\\",\\\"text\\\":\\\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\\\",\\\"box\\\":[210,1167,990,1185],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false}],\\\"spec_sha256\\\":\\\"5d56d10cad25a3f22c1a8d077da1dc2efe903831ce1c7a9644bc8f31a4c5ea9b\\\"},\\\"layers\\\":[{\\\"id\\\":16,\\\"name\\\":\\\"03_底部文字_原生可编辑\\\",\\\"visible\\\":true,\\\"bounds\\\":[210,1112,990,1185],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":21,\\\"name\\\":\\\"底部英文说明（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[210,1168,990,1185],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":22.1786937713623,\\\"tracking\\\":0,\\\"leading\\\":24.8401374816895,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":19,\\\"name\\\":\\\"底部品牌文字（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[465,1112,735,1153],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"font\\\":\\\"MicrosoftYaHei\\\",\\\"size\\\":40.8406219482422,\\\"tracking\\\":0,\\\"leading\\\":45.7414970397949,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":8,\\\"name\\\":\\\"02_组件_米色绒布火焰_加绒加厚\\\",\\\"visible\\\":true,\\\"bounds\\\":[964,48,1152,358],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":15,\\\"name\\\":\\\"加厚（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[996,255,1126,314],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"加厚\\\",\\\"font\\\":\\\"SimHei\\\",\\\"size\\\":50.7220420837402,\\\"tracking\\\":373,\\\"leading\\\":57.3542861938477,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":13,\\\"name\\\":\\\"加绒（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[996,194,1125,253],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"加绒\\\",\\\"font\\\":\\\"SimHei\\\",\\\"size\\\":49.6428489685059,\\\"tracking\\\":380,\\\"leading\\\":56.1339797973633,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":11,\\\"name\\\":\\\"橙红火焰加号_独立图案\\\",\\\"visible\\\":true,\\\"bounds\\\":[1019,84,1112,188],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":10,\\\"name\\\":\\\"面料与装饰底图_双击替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[964,48,1152,358],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":true,\\\"maskLinked\\\":false},{\\\"id\\\":4,\\\"name\\\":\\\"01_上衣商品_双击内层图片替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[158,81,982,1081],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":6,\\\"name\\\":\\\"主商品_双击替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[158,81,982,1081],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":3,\\\"name\\\":\\\"00_白色背景\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,1200,1200],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}]}\",\"font\":\"MicrosoftYaHei\",\"size\":10,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":16,\"name\":\"03_底部文字_原生可编辑\",\"visible\":true,\"bounds\":[210,1512,990,1585],\"type\":\"LayerSet\",\"layers\":[{\"id\":21,\"name\":\"底部英文说明（可编辑）\",\"visible\":true,\"bounds\":[210,1568,990,1585],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"font\":\"Arial-BoldMT\",\"size\":22.178689956665,\"tracking\":0,\"leading\":24.8401393890381,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":19,\"name\":\"底部品牌文字（可编辑）\",\"visible\":true,\"bounds\":[465,1512,735,1553],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":40.8406219482422,\"tracking\":0,\"leading\":45.7415008544922,\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":8,\"name\":\"02_组件_米色绒布火焰_加绒加厚\",\"visible\":true,\"bounds\":[964,48,1152,358],\"type\":\"LayerSet\",\"layers\":[{\"id\":15,\"name\":\"加厚（可编辑）\",\"visible\":true,\"bounds\":[997,256,1125,313],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加厚\",\"font\":\"SimHei\",\"size\":50.722038269043,\"tracking\":373,\"leading\":57.3542900085449,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":13,\"name\":\"加绒（可编辑）\",\"visible\":true,\"bounds\":[997,195,1124,252],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加绒\",\"font\":\"SimHei\",\"size\":49.6428489685059,\"tracking\":380,\"leading\":56.1339797973633,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":11,\"name\":\"橙红火焰加号_独立图案\",\"visible\":true,\"bounds\":[1019,84,1112,188],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":10,\"name\":\"面料与装饰底图_双击替换\",\"visible\":true,\"bounds\":[964,48,1152,358],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":4,\"name\":\"01_上衣商品_双击内层图片替换\",\"visible\":true,\"bounds\":[85,211,1115,1461],\"type\":\"LayerSet\",\"layers\":[{\"id\":6,\"name\":\"主商品_双击替换\",\"visible\":true,\"bounds\":[85,211,1115,1461],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":3,\"name\":\"00_白色背景\",\"visible\":true,\"bounds\":[0,0,1200,1600],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}]}",
+   "font": "MicrosoftYaHei",
+   "size": "10",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_底部文字_原生可编辑/底部英文说明（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    210.0,
+    1568.0,
+    990.0,
+    1585.0
+   ],
+   "text": "PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING",
+   "font": "Arial-BoldMT",
+   "size": "22.18",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_底部文字_原生可编辑/底部品牌文字（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    465.0,
+    1512.0,
+    735.0,
+    1553.0
+   ],
+   "text": "Baleno/班尼路",
+   "font": "MicrosoftYaHei",
+   "size": "40.84",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_米色绒布火焰_加绒加厚/加厚（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    997.0,
+    256.0,
+    1125.0,
+    313.0
+   ],
+   "text": "加厚",
+   "font": "SimHei",
+   "size": "50.72",
+   "track": "373",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_米色绒布火焰_加绒加厚/加绒（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    997.0,
+    195.0,
+    1124.0,
+    252.0
+   ],
+   "text": "加绒",
+   "font": "SimHei",
+   "size": "49.64",
+   "track": "380",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "00_白色背景",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1200",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "SK/标牌层_黑",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    326.0,
+    330.0,
+    493.0,
+    532.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "408.59,290.51,562.74,369.05,456.96,576.66,302.81,498.11"
+  },
+  {
+   "path": "BO/标牌层_白",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    325.0,
+    333.0,
+    461.0,
+    529.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "378.23,302.25,531.4,358,456.84,562.85,303.67,507.1"
+  },
+  {
+   "path": "02_组件_米色绒布火焰_加绒加厚/橙红火焰加号_独立图案",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    1019.0,
+    84.0,
+    1112.0,
+    188.0
+   ],
+   "soCanvas": "88x101",
+   "corners": "1019,81,1112,81,1112,188,1019,188"
+  },
+  {
+   "path": "02_组件_米色绒布火焰_加绒加厚/面料与装饰底图_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    964.0,
+    48.0,
+    1152.0,
+    358.0
+   ],
+   "soCanvas": "178x293",
+   "corners": "964,48,1152,48,1152,358,964,358"
+  },
+  {
+   "path": "01_上衣商品_双击内层图片替换/主商品_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    85.0,
+    211.0,
+    1115.0,
+    1461.0
+   ],
+   "soCanvas": "1220x1220",
+   "corners": "-220,20,1336,20,1336,1576,-220,1576"
+  }
+ ],
+ "doc_name": "S14_3比4.psd",
+ "master": "G:/3.PS模板/AI模板/psd母版/上衣模板/主图1/S14_3比4.psd"
+}

@@ -1,0 +1,21 @@
+{
+  "source_canvas": [1200, 1200],
+  "main_rect": [-150, 0, 1050, 1200],
+  "title_bounds": [771, 208, 1128, 657],
+  "component_bounds": [720, 716, 1124, 1114],
+  "component_windows": {"fleece": [792, 785, 1052, 1045]},
+  "variants": [
+    {
+      "ratio": "2:3", "canvas": [1200, 1800],
+      "scene": {"scale": 1.5, "offset": [-210, 0]},
+      "title": {"scale": 1.17, "top_left": [700, 515]},
+      "component": {"scale": 1, "top_left": [720, 1116]}
+    },
+    {
+      "ratio": "3:4", "canvas": [1200, 1600],
+      "scene": {"scale": 1.3333333333333333, "offset": [-150, 0]},
+      "title": {"scale": 1.17, "top_left": [700, 372]},
+      "component": {"scale": 1, "top_left": [720, 944]}
+    }
+  ]
+}

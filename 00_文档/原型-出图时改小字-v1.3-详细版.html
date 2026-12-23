@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>出图时改小字 · 详细原型 v1.3</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:14px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2329;background:#eef0f3}
+.wrap{max-width:1120px;margin:0 auto;padding:26px 20px 80px}
+/* 页头 */
+.hero{background:#fff;border:1px solid #e5e6eb;border-radius:12px;padding:22px 24px;margin-bottom:22px}
+.hero h1{font-size:21px;font-weight:600;margin-bottom:6px}
+.hero p{font-size:13px;color:#4e5969;line-height:1.9}
+.hero .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{font-size:12px;padding:3px 10px;border-radius:12px;background:#f2f3f5;color:#4e5969}
+.chip.b{background:#eaf1fd;color:#1a56db}
+.chip.g{background:#e8f7ee;color:#0a7d33}
+.chip.o{background:#fff4e6;color:#b25e00}
+/* 章节 */
+section{margin-bottom:30px}
+.sh{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.num{width:24px;height:24px;border-radius:7px;background:#1a56db;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;font-weight:600;flex-shrink:0}
+.sh h2{font-size:16px;font-weight:600}
+.sh .note{font-size:12px;color:#8a8f99;margin-left:auto;text-align:right;max-width:56%}
+.lead{font-size:13px;color:#4e5969;line-height:1.9;margin:-2px 0 12px 34px}
+.lead b{color:#1f2329}
+/* 设计稿框 */
+.frame{background:#fff;border:1px solid #dfe2e7;border-radius:10px;overflow:hidden;box-shadow:0 3px 12px rgba(20,30,50,.06)}
+.fbar{height:36px;background:#fafbfc;border-bottom:1px solid #eef0f3;display:flex;align-items:center;gap:7px;padding:0 12px}
+.fbar i{width:9px;height:9px;border-radius:50%;background:#e0e3e8;display:block}
+.fbar span{font-size:11px;color:#b0b4ba;margin-left:auto;font-family:ui-monospace,Consolas,monospace}
+/* 应用外壳 */
+.app{display:flex;min-height:520px}
+.aside{width:132px;background:#fff;border-right:1px solid #f0f1f2;padding:10px 7px;flex-shrink:0}
+.an{font-size:11px;padding:7px 9px;border-radius:5px;color:#4e5969;margin-bottom:2px;cursor:default}
+.an.on{background:#eaf1fd;color:#1a56db;font-weight:500}
+.acontent{flex:1;min-width:0;background:#f5f6f7;display:flex;flex-direction:column}
+.atop{height:34px;background:#fff;border-bottom:1px solid #f0f1f2;display:flex;align-items:center;gap:8px;padding:0 12px;font-size:11px;color:#8a8f99}
+.abody{flex:1;min-height:0;padding:10px 12px;display:flex;gap:10px;align-items:flex-start}
+/* 缩略图 */
+.gridbox{flex:1;min-width:0;background:#fff;border:1px solid #eef0f3;border-radius:8px;overflow:hidden}
+.gbhead{padding:8px 12px;border-bottom:1px solid #f5f6f7;font-size:12px;display:flex;align-items:center;gap:8px}
+.gbhead b{font-weight:500}
+.gbhead .r{margin-left:auto;font-size:11px;color:#8a8f99}
+.tgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;padding:10px}
+.tb{position:relative;border:1px solid #eef0f3;border-radius:5px;overflow:hidden;cursor:pointer;background:#fff}
+.tb.on{border-color:#1a56db;box-shadow:0 0 0 2px #eaf1fd}
+.tb .im{height:74px;background:#f7f8fa;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.tb .im img{width:100%;height:100%;object-fit:cover;display:block}
+.tb .nm{font-size:10px;padding:3px 5px;color:#4e5969;display:flex;justify-content:space-between;gap:2px}
+.tb .nm .t{color:#b0b4ba;font-family:ui-monospace,Consolas,monospace;font-size:9px}
+.tb .bd{position:absolute;top:3px;right:3px;font-size:9px;padding:0 4px;border-radius:6px;background:#eaf1fd;color:#1a56db}
+.tb .bd.done{background:#fff4e6;color:#b25e00}
+/* 抽屉 */
+.drawer{width:326px;flex-shrink:0;background:#fff;border:1px solid #dfe2e7;border-radius:8px;overflow:hidden;box-shadow:0 6px 20px rgba(20,30,50,.10)}
+.dh{padding:8px 11px;border-bottom:1px solid #f0f1f2;display:flex;align-items:center;gap:6px}
+.dh b{font-size:12px}
+.dh .tg{font-size:10px;padding:1px 6px;border-radius:8px;background:#f2f3f5;color:#4e5969;font-family:ui-monospace,Consolas,monospace}
+.dh .rt{margin-left:auto;font-size:10px;color:#b0b4ba}
+.pf{padding:8px 11px;background:#f2f7ff;border-bottom:1px solid #e3eefc;font-size:11px;color:#1a4e9e;display:flex;align-items:center;gap:6px}
+.pf .clr{margin-left:auto;border:none;background:none;color:#1a56db;font:inherit;font-size:11px;cursor:pointer}
+.pv{padding:9px 11px 0}
+.pvhead{font-size:10px;color:#8a8f99;display:flex;gap:6px;margin-bottom:5px}
+.pvhead .r{margin-left:auto}
+.cvw{position:relative;width:100%;max-width:230px;margin:0 auto;background:#f7f8fa;border:1px solid #f0f1f2;border-radius:5px;overflow:hidden}
+.cv{position:absolute;inset:0;background:linear-gradient(#fbfbfc,#f1f2f4)}
+.gar{position:absolute;left:14%;top:6%;width:46%;height:88%;opacity:.45}
+.mini{position:absolute;border:1.2px solid #333;background:#fff}
+.tl{position:absolute;white-space:pre;line-height:1.05}
+.tl.title{font-weight:700;letter-spacing:1px}
+.tl.bar{background:#ffd400;border-radius:2px}
+.tl.txt{color:#111;line-height:1.2;padding:0 3px}
+.tl.en{letter-spacing:.4px;line-height:1.5}
+.lays{padding:9px 11px 0}
+.lay{border:1px solid #eef0f3;border-radius:6px;margin-bottom:7px;overflow:hidden}
+.lay.off{background:#fafbfc;border-style:dashed}
+.lh{padding:5px 8px;background:#fafbfc;border-bottom:1px solid #f5f6f7;display:flex;gap:6px;align-items:center}
+.lh .nn{font-size:11px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lay.off .lh .nn{color:#b0b4ba;text-decoration:line-through}
+.lh .mm{font-size:9px;color:#b0b4ba;margin-left:auto;white-space:nowrap}
+.lb{padding:7px 8px}
+.lb label{font-size:9px;color:#8a8f99;display:block;margin-bottom:2px}
+.inp{width:100%;font:inherit;font-size:11px;padding:3px 6px;border:1px solid #d0d3d9;border-radius:4px;outline:none}
+.inp:focus{border-color:#1a56db;box-shadow:0 0 0 2px #eaf1fd}
+.inp.pre{border-style:dashed;background:#fcfcfd}
+.inp.bad{border-color:#c0392b;background:#fffafa;color:#a32d2d}
+.cc{font-size:9px;color:#8a8f99;margin-top:2px;display:flex;gap:6px;flex-wrap:wrap}
+.cc .r{color:#c0392b}
+.lf{padding:5px 8px;border-top:1px solid #f5f6f7;display:flex;gap:8px;align-items:center;font-size:9px;color:#8a8f99}
+.cb{display:inline-flex;align-items:center;gap:4px;font-size:10px;color:#4e5969;cursor:pointer}
+.br{margin:0 8px 7px;padding:5px 7px;background:#fff8ec;border:1px solid #f7dfb5;border-radius:5px;font-size:9px;color:#8a5a00;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.br .cb{color:#8a5a00;margin-left:auto;white-space:nowrap}
+.dfoot{padding:9px 11px 11px}
+.btns{display:flex;gap:6px;margin-top:7px}
+.btn{font:inherit;font-size:11px;padding:4px 9px;border:1px solid #d0d3d9;background:#fff;border-radius:5px;cursor:pointer;color:#1f2329}
+.btn:hover{border-color:#1a56db;color:#1a56db}
+.btn.pri{background:#1a56db;border-color:#1a56db;color:#fff}
+.btn.pri:hover{background:#1749b8;color:#fff}
+.btn.sm{padding:2px 7px;font-size:10px}
+.btn.link{border:none;background:none;color:#1a56db;padding:0;font-size:10px}
+/* 标注 */
+.annos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.anno{background:#fff;border:1px solid #eef0f3;border-radius:8px;padding:10px 12px;font-size:12px;color:#4e5969;line-height:1.85}
+.anno b{color:#1f2329}
+.anno .n{display:inline-flex;width:16px;height:16px;border-radius:50%;background:#1a56db;color:#fff;font-size:10px;align-items:center;justify-content:center;margin-right:5px}
+/* 状态卡 */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.scard{background:#fff;border:1px solid #e5e6eb;border-radius:10px;overflow:hidden}
+.scard .st{padding:9px 12px;border-bottom:1px solid #f5f6f7;display:flex;align-items:center;gap:8px}
+.scard .st b{font-size:12px}
+.scard .st .k{font-size:10px;padding:1px 6px;border-radius:8px;background:#f2f3f5;color:#8a8f99;margin-left:auto}
+.scard .sb{padding:11px 12px;font-size:12px;color:#4e5969;line-height:1.8}
+/* 对比 */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cmp .side{background:#fff;border:1px solid #e5e6eb;border-radius:10px;padding:12px}
+.cmp .side .ttl{font-size:12px;font-weight:500;margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.cmp .side .ttl .dot{width:7px;height:7px;border-radius:50%}
+/* 步骤 */
+.steps{display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.step{flex:1;min-width:150px;background:#fff;border:1px solid #e5e6eb;border-radius:8px;padding:9px 11px;font-size:11px;color:#8a8f99;cursor:pointer}
+.step.on{border-color:#1a56db;background:#f2f7ff;color:#1a4e9e}
+.step b{display:block;font-size:12px;color:#1f2329;margin-bottom:2px;font-weight:500}
+.step.on b{color:#1a4e9e}
+/* 日志 / json */
+pre{background:#0f172a;color:#cbd5e1;padding:12px 14px;border-radius:8px;font-size:11px;line-height:1.8;overflow:auto;font-family:ui-monospace,Consolas,monospace}
+pre .g{color:#6ee7a8}pre .y{color:#fbbf24}pre .r{color:#f87171}pre .d{color:#64748b}pre .b{color:#7dd3fc}
+.alert{display:flex;gap:9px;padding:10px 13px;border-radius:8px;font-size:12px;align-items:flex-start;line-height:1.85}
+.alert.w{background:#fff8ec;border:1px solid #f7dfb5;color:#8a5a00}
+.alert.e{background:#fdecec;border:1px solid #f5c6c6;color:#a32d2d}
+.alert.i{background:#f2f7ff;border:1px solid #cfdffa;color:#1a4e9e}
+.kbd{font-family:ui-monospace,Consolas,monospace;background:#f2f3f5;border-radius:3px;padding:0 4px;font-size:11px;color:#c0392b}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(20px);background:#1f2329;color:#fff;font-size:12px;padding:8px 16px;border-radius:18px;opacity:0;transition:.25s;pointer-events:none;z-index:99}
+.toast.on{opacity:1;transform:translateX(-50%)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>出图时改小字 · 详细原型 <span style="color:#8a8f99;font-size:13px;font-weight:400">v1.3</span></h1>
+    <p>
+      用的是<b>真实成品</b>：需求 220 / 观朗 / 款号 26616 / 主图1 模板 M66（截图为 2026-11-22 出的那套）。
+      下面按实际使用顺序走一遍：看成品 → 点开一张 → 改小字 → 只重出受影响的图。
+      带输入框的地方<b>可以真的打字</b>，预览会跟着变。
+    </p>
+    <div class="chips">
+      <span class="chip b">主入口：成品页</span>
+      <span class="chip g">自动预填上次同母版</span>
+      <span class="chip o">可隐藏某层（含底衬）</span>
+      <span class="chip">引擎改动 1 处 · 约 30 行</span>
+    </div>
+  </div>
+
+  <!-- ═════════ ① 成品页：抽屉收起 ═════════ -->
+  <section>
+    <div class="sh"><span class="num">1</span><h2>成品页 —— 主入口（抽屉收起时）</h2>
+      <span class="note">17 张真实成品。带「小字」角标的，就是有可改小字层的图。</span></div>
+    <div class="lead">这里就是现在的「成品与质检」。新增的只有一处：缩略图右上角的<b>小字角标</b>。其余视图、筛选、质检徽标都不动。</div>
+
+    <div class="frame">
+      <div class="fbar"><i></i><i></i><i></i><span>artwork / 成品 · 1440×900</span></div>
+      <div class="app">
+        <div class="aside">
+          <div class="an">需求清单</div>
+          <div class="an on">成品与质检</div>
+          <div class="an">修复工单</div>
+          <div class="an">单张出图</div>
+          <div class="an">母版库预览</div>
+          <div class="an">规则库</div>
+        </div>
+        <div class="acontent">
+          <div class="atop"><b style="color:#1f2329;font-size:12px">需求 220</b><span>观朗 · 26616</span>
+            <span>M66</span><span style="margin-left:auto">已出 17 张 · 2026-11-22 23:03</span></div>
+          <div class="abody">
+            <div class="gridbox">
+              <div class="gbhead"><b>成品</b><span style="font-size:11px;color:#8a8f99">点任意一张可改小字</span>
+                <span class="r">全部 / 带小字 3 / 已改 0</span></div>
+              <div class="tgrid" id="g1"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════ ② 抽屉展开（可交互） ═════════ -->
+  <section>
+    <div class="sh"><span class="num">2</span><h2>点开「主图1」—— 抽屉（这一步是核心）</h2>
+      <span class="note">输入框可以打字，右边预览会实时变；开关也能点。</span></div>
+    <div class="lead">
+      打开时<b>自动预填</b>上次同母版填过的值（虚线框 + 「沿用 #128」）。什么都不改直接保存 = 沿用上次；点「整组清除」= 回到不覆盖。
+    </div>
+
+    <div class="frame">
+      <div class="fbar"><i></i><i></i><i></i><span>artwork / 成品 → 点主图1 → 右侧抽屉</span></div>
+      <div class="app">
+        <div class="aside">
+          <div class="an">需求清单</div>
+          <div class="an on">成品与质检</div>
+          <div class="an">修复工单</div>
+          <div class="an">单张出图</div>
+          <div class="an">母版库预览</div>
+          <div class="an">规则库</div>
+        </div>
+        <div class="acontent">
+          <div class="atop"><b style="color:#1f2329;font-size:12px">需求 220</b><span>观朗 · 26616</span>
+            <span>M66</span><span style="margin-left:auto">已出 17 张 · 2026-11-22 23:03</span></div>
+          <div class="abody">
+            <div class="gridbox">
+              <div class="gbhead"><b>成品</b><span style="font-size:11px;color:#8a8f99">点任意一张可改小字</span>
+                <span class="r">全部 / 带小字 3 / 已改 0</span></div>
+              <div class="tgrid" id="g2"></div>
+            </div>
+
+            <!-- 抽屉 -->
+            <div class="drawer">
+              <div class="dh"><b>主图1</b><span class="tg" id="dTpl">M66</span>
+                <span class="rt">13:12 出</span></div>
+              <div class="pf" id="pfBar"></div>
+              <div class="pv">
+                <div class="pvhead"><span>改后效果</span><span>主标题「针织弯刀」来自飞书，这里不动</span><span class="r">示意</span></div>
+                <div class="cvw" id="cvw"><div class="cv" id="cv"></div></div>
+              </div>
+              <div class="lays" id="layList"></div>
+              <div class="dfoot">
+                <label class="cb" style="align-items:flex-start"><input type="checkbox" id="syncChk" checked>
+                  <span>同母版另 <b>2</b> 张一起重出（视频图1 · 长图）</span></label>
+                <div id="syncWarn"></div>
+                <div class="btns">
+                  <button class="btn pri" onclick="rerun()">保存并重出</button>
+                  <button class="btn" onclick="saveOnly()">只保存</button>
+                  <button class="btn" style="margin-left:auto" onclick="clearAll()">整组清除</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="annos">
+      <div class="anno"><span class="n">1</span><b>角标「小字」</b>：这 3 张（主图1 / 视频图1 / 长图）共用 M66 这一份小字，改一处三张一起变。</div>
+      <div class="anno"><span class="n">2</span><b>预填条</b>：来源写清楚是哪一单、哪天。点「整组清除」全部退回"不覆盖"。</div>
+      <div class="anno"><span class="n">3</span><b>改后效果</b>：几何示意（按 spec 的 bbox 与字号定位），能看出会不会撑宽、隐藏后会不会留空壳。</div>
+      <div class="anno"><span class="n">4</span><b>虚线 = 沿用</b>：一改动就变实线并标「本单填写」，一眼分清哪句是自己填的。</div>
+      <div class="anno"><span class="n">5</span><b>显示这层</b>：关掉 = 这层不出现在成品上；若这层有底衬，会立刻弹出「一起隐藏」。</div>
+      <div class="anno"><span class="n">6</span><b>同母版一起重出</b>：默认勾。取消会出现红字警告「这 3 张会两种小字」。</div>
+    </div>
+  </section>
+
+  <!-- ═════════ ③ 四种状态 ═════════ -->
+  <section>
+    <div class="sh"><span class="num">3</span><h2>抽屉的四种状态</h2>
+      <span class="note">日常只会看到 A；B/C/D 是有改动或出错时的样子。</span></div>
+
+    <div class="cards">
+      <div class="scard">
+        <div class="st"><b>A · 预填态</b><span class="k">打开即此状态</span></div>
+        <div class="sb">
+          顶部蓝条「已套用 #128（11-22）· 2 层」<br>
+          输入框虚线 + 右下「沿用 #128」<br>
+          <span style="color:#8a8f99">不改直接保存 = 沿用上次；清除 = 不覆盖。</span>
+        </div>
+      </div>
+      <div class="scard">
+        <div class="st"><b>B · 已改</b><span class="k">用户敲了字</span></div>
+        <div class="sb">
+          输入框变实线，标签变蓝「本单填写」<br>
+          顶部预填条上该层计数减少<br>
+          <span style="color:#8a8f99">预览同步变宽/变窄，超宽会红框。</span>
+        </div>
+      </div>
+      <div class="scard">
+        <div class="st"><b>C · 隐藏</b><span class="k">取消「显示这层」</span></div>
+        <div class="sb">
+          层卡片变灰划线，输入框禁用<br>
+          弹出黄条「检测到底衬：黄色胶囊底条 ☑ 一起隐藏」<br>
+          <span style="color:#8a8f99">预览里文字和黄条一起消失；取消勾选就只剩黄条。</span>
+        </div>
+      </div>
+      <div class="scard">
+        <div class="st"><b>D · 超字数</b><span class="k">保存时拦一下</span></div>
+        <div class="sb">
+          输入框红框 + 「≈300 / 母版 189px，超出 111px」<br>
+          保存弹确认：「2 处超字数，出图会压字号，仍要保存吗？」<br>
+          <span style="color:#8a8f99">出图后 QC 出 E170，进修复工单。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════ ④ 隐藏底衬对比 ═════════ -->
+  <section>
+    <div class="sh"><span class="num">4</span><h2>隐藏某层：为什么必须带「底衬」</h2>
+      <span class="note">M66 实测：黄胶囊是独立图层，不是文字背景色。</span></div>
+    <div class="lead">
+      左边是<b>只隐藏文字</b>的结果 —— 留一条空黄条；右边是<b>联动隐藏底衬</b>。这个差别在抽屉预览里当场就能看到，不用等出图。
+    </div>
+
+    <div class="cmp">
+      <div class="side">
+        <div class="ttl"><span class="dot" style="background:#c0392b"></span>只藏文字（不推荐）</div>
+        <div class="cvw" id="cvwA"><div class="cv" id="cvA"></div></div>
+        <div style="font-size:11px;color:#c0392b;margin-top:8px">成品上会剩一条空黄条 —— 这就是现在的坑。</div>
+      </div>
+      <div class="side">
+        <div class="ttl"><span class="dot" style="background:#0a7d33"></span>联动隐藏底衬（默认）</div>
+        <div class="cvw" id="cvwB"><div class="cv" id="cvB"></div></div>
+        <div style="font-size:11px;color:#0a7d33;margin-top:8px">文字 + 黄色胶囊底条一起藏，版面干净。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════ ⑤ 保存并重出 ═════════ -->
+  <section>
+    <div class="sh"><span class="num">5</span><h2>点「保存并重出」之后</h2>
+      <span class="note">点下面三块切换看每一步</span></div>
+
+    <div class="steps">
+      <div class="step on" data-step="1" onclick="setStep(1)"><b>① 确认</b>改了 2 层 · 影响 3 张</div>
+      <div class="step" data-step="2" onclick="setStep(2)"><b>② 执行中</b>队列里 3 个单张任务</div>
+      <div class="step" data-step="3" onclick="setStep(3)"><b>③ 完成</b>3 张更新，其余 14 张不动</div>
+    </div>
+
+    <div class="frame">
+      <div class="fbar"><i></i><i></i><i></i><span id="stepCap">step 1 / 3</span></div>
+      <div class="app" style="min-height:300px">
+        <div class="acontent" style="background:#f5f6f7">
+          <div class="atop"><b style="color:#1f2329;font-size:12px">需求 220</b><span>观朗 · 26616</span><span style="margin-left:auto">M66</span></div>
+          <div class="abody" id="stepBody" style="display:block"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════ ⑥ 引擎与数据 ═════════ -->
+  <section>
+    <div class="sh"><span class="num">6</span><h2>落库与引擎（实现细节）</h2>
+      <span class="note">这一节是给我自己看的施工图，评审可跳过。</span></div>
+
+    <div class="alert w" style="margin-bottom:12px">
+      <span>!</span><div>
+        <b>核对 plan 时发现一个必须修的坑：</b>这一单里 <span class="kbd">job["master"]</span> 实际是
+        <b>M66 / M66_3比4 / M66_2比3</b> 三个不同的值（视频图1 用 3:4，长图用 2:3）。
+        如果注入时按 <span class="kbd">small_texts[master]</span> 直取，只有 1:1 那张生效，视频图1 和长图<b>不会变</b>。
+        必须按<b>基础编号</b>取：<span class="kbd">re.sub(r'_(3比4|2比3)$','',master)</span>。
+      </div>
+    </div>
+
+    <div class="cards" style="align-items:start">
+      <div class="scard">
+        <div class="st"><b>需求行里存什么</b></div>
+        <div class="sb" style="padding:0">
+<pre style="border-radius:0;margin:0">requirements.small_texts
+{
+  <span class="b">"M66"</span>: {
+    "专柜品质-立体有型（可编辑）": {
+      "v": "专柜品质-立裁有型",
+      "vis": 1
+    },
+    "EVERY DETAIL DRA（可编辑）": {
+      "v": "",              <span class="d">← 留空 = 不覆盖</span>
+      "vis": 0,             <span class="d">← 这层不印</span>
+      "hide_back": ["黄色胶囊底条"]
+    }
+  }
+}</pre>
+        </div>
+      </div>
+      <div class="scard">
+        <div class="st"><b>注入点（只改这 1 处）</b></div>
+        <div class="sb" style="padding:0">
+<pre style="border-radius:0;margin:0"><span class="d"># pipeline.py → plan_texts()</span>
+_base = re.sub(r"_(?:3比4|2比3)$", "",
+               job.get("master") or "")
+_usr  = (job.get("small_texts") or {}).get(_base)
+if _usr:
+    for nm, cfg in _usr.items():
+        if int(cfg.get("vis", 1)) == 0:
+            <span class="y">→ skip_text_paths + hide_layers</span>
+            continue
+        if cfg.get("v"):
+            <span class="g">→ by_name[nm] = cfg["v"]  （先占 taken）</span></pre>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:12px">
+<pre><span class="d"># 出图日志里会长这样（能直接看出覆盖有没有生效）</span>
+== spec M66 loaded: canvas=[800, 800] texts=5
+   文案计划 5 条
+   <span class="g">★ 小字覆盖 [M66] 专柜品质-立体有型（可编辑） -> '专柜品质-立裁有型'</span>
+   <span class="y">★ 小字隐藏 [M66] EVERY DETAIL DRA（可编辑） + 底衬 黄色胶囊底条</span>
+   隐藏层 黄色胶囊底条 -> ok|false
+   ...
+   <span class="g">导出前再隐藏 x1（E102）</span>
+<span class="d"># 视频图1（M66_3比4）与长图（M66_2比3）同样命中 —— 因为按基础编号 M66 取</span></pre>
+    </div>
+  </section>
+
+  <!-- ═════════ ⑦ 空态 + 出图前入口 ═════════ -->
+  <section>
+    <div class="sh"><span class="num">7</span><h2>两种空态 / 次要入口</h2>
+      <span class="note">不是每张图都能改，别让用户点了个寂寞。</span></div>
+
+    <div class="cmp">
+      <div class="side">
+        <div class="ttl"><span class="dot" style="background:#b0b4ba"></span>点「主图2」（原图直出）</div>
+        <div style="border:1px solid #eef0f3;border-radius:8px;overflow:hidden">
+          <div class="dh" style="border-bottom:1px solid #f0f1f2"><b>主图2</b><span class="tg">原图直出</span></div>
+          <div style="padding:22px 14px;text-align:center;font-size:12px;color:#8a8f99">
+            这一张没套模板，没有小字层。<br><span style="font-size:11px">小字只存在于套版图（主图1 / 视频图 / 长图）。</span>
+          </div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="ttl"><span class="dot" style="background:#b0b4ba"></span>点「视频图2」（M58，全规则生成）</div>
+        <div style="border:1px solid #eef0f3;border-radius:8px;overflow:hidden">
+          <div class="dh" style="border-bottom:1px solid #f0f1f2"><b>视频图2</b><span class="tg">M58</span></div>
+          <div style="padding:22px 14px;text-align:center;font-size:12px;color:#8a8f99">
+            M58 的文字都由规则生成（卖点 / 英文池），<br>没有可手改的小字层。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="alert i" style="margin-top:12px">
+      <span>ℹ</span><div>
+        <b>出图前要不要也能填？</b> 保留一个入口（需求详情里一行「小字 → 成品页改」），但<b>不重复做一套表单</b> ——
+        主入口就在成品页，图出来了再改更贴近实际。
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ───── 真实数据：需求 220 / 观朗 26616 / M66 ───── */
+const M66 = {
+  canvas:[800,800],
+  backs:[{nm:'黄色胶囊底条', b:[507,381,741,421]}],
+  layers:[
+    {layer:'美式（可编辑）', kind:'T', text:'针织', size:103.06, b:[528,141,732,242], lines:1, type:'title'},
+    {layer:'复古（可编辑）', kind:'T', text:'弯刀', size:104.27, b:[525,258,727,358], lines:1, type:'title'},
+    {layer:'专柜品质-立体有型（可编辑）', kind:'U', orig:'专柜品质-立体有型', size:22.49, b:[523,390,712,412], lines:1, type:'txt', back:'黄色胶囊底条'},
+    {layer:'EVERY DETAIL DRA（可编辑）', kind:'U', orig:'EVERY DETAIL DRAWS\nATTENTION', size:11.17, b:[572,432,694,453], lines:2, type:'en'}
+  ]
+};
+
+/* 17 张成品（真实文件名 + 真实母版） */
+const SLOTS = [
+  ['main1','主图1','M66',1], ['main2','主图2','原图',0], ['main3','主图3','原图',0],
+  ['main4','主图4','原图',0], ['main5','主图5','原图',0],
+  ['v1','视频图1','M66_3比4',1], ['v2','视频图2','M58',0], ['v3','视频图3','M03',0],
+  ['v4','视频图4','4色拼',0], ['v5','视频图5','4色拼',0],
+  ['long','长图','M66_2比3',1], ['white','800白底','原图',0], ['tag','0吊牌','原图',0],
+  ['sku1','杏色','SKU',0], ['sku2','深灰色','SKU',0], ['sku3','深麻灰色','SKU',0], ['sku4','黑色','SKU',0]
+];
+const PRE = {need:'128', at:'2026-11-22 09:40',
+  vals:{'专柜品质-立体有型（可编辑）':'专柜品质-立裁有型','EVERY DETAIL DRA（可编辑）':'EVERY STITCH SHOWS\nATTENTION'},
+  hid:['专柜品质-立体有型（可编辑）']};
+
+/* 抽屉状态（单实例） */
+const S = {vals:{}, hide:{}, back:{}, touched:{}, cleared:false, touchedAny:false};
+
+/* ── 工具 ── */
+function charEm(c){ return /[\u4e00-\u9fa5\u3000-\u303f\uff00-\uffef]/.test(c)?1.0:0.52 }
+function estW(s,size){ return [...String(s||'')].reduce((a,c)=>a+charEm(c),0)*size }
+function linesOf(v){ return String(v||'').length?String(v).split('\n'):[''] }
+function esc(s){ return String(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])) }
+function ruler(l,i){
+  const w=l.b[2]-l.b[0], ol=String(l.orig).split('\n');
+  const o=ol[Math.min(i,ol.length-1)]||ol[0]||'';
+  const base=estW(o,l.size)||l.size, f=w/base;
+  return {w, px:(s)=>Math.round(estW(s,l.size)*f)};
+}
+
+/* ── 预览渲染（可指定「是否联动隐藏底衬」） ── */
+function draw(cvId, opt){
+  const wrap=document.getElementById(cvId.replace('cv','cvw')).parentElement;
+  const el=document.getElementById(cvId), box=document.getElementById(cvId.replace('cv','cvw'));
+  if(!el||!box) return;
+  const w=box.clientWidth||230, sc=w/800;
+  box.style.paddingTop=(800*sc)+'px';
+  let h=`<svg class="gar" viewBox="0 0 200 320" preserveAspectRatio="xMidYMin meet">
+    <path d="M62 24 L138 24 L152 300 L110 300 L100 150 L90 300 L48 300 Z" fill="#d7d9dd"/></svg>`;
+  const L=(x,y)=>[x*sc,y*sc];
+  const [mx,my]=L(496,480), mw=120*sc, mh=208*sc;
+  h+=`<div class="mini" style="left:${mx}px;top:${my}px;width:${mw}px;height:${mh}px"></div>`;
+  const [nx,ny]=L(632,480);
+  h+=`<div class="mini" style="left:${nx}px;top:${ny}px;width:${mw}px;height:${mh}px"></div>`;
+  /* 底条 */
+  M66.backs.forEach(bk=>{
+    const host=M66.layers.find(l=>l.back===bk.nm);
+    const hideText=opt.hide[host.layer];
+    const hideBar=opt.hideBar!==undefined?opt.hideBar:(hideText?true:false);
+    if(hideText&&hideBar) return;
+    const [x,y]=L(bk.b[0],bk.b[1]);
+    h+=`<div class="tl bar" style="left:${x}px;top:${y}px;width:${(bk.b[2]-bk.b[0])*sc}px;height:${(bk.b[3]-bk.b[1])*sc}px"></div>`;
+  });
+  M66.layers.forEach(l=>{
+    const [x,y]=L(l.b[0],l.b[1]);
+    if(l.kind==='T'){ h+=`<div class="tl title" style="left:${x}px;top:${y}px;font-size:${l.size*sc}px">${l.text}</div>`; return; }
+    if(opt.hide[l.layer]) return;
+    const v=opt.vals[l.layer]||l.orig;
+    const over=linesOf(v).some((s,i)=>ruler(l,i).px(s)>ruler(l,i).w*1.05);
+    if(l.type==='txt') h+=`<div class="tl txt" style="left:${x}px;top:${y}px;font-size:${l.size*sc}px">${esc(v)}</div>`;
+    else h+=`<div class="tl en" style="left:${x}px;top:${y}px;font-size:${l.size*sc}px">${esc(v)}</div>`;
+  });
+  el.innerHTML=h;
+}
+
+/* ── 缩略图墙 ── */
+function thumbHTML(sel){
+  return SLOTS.map(([img,nm,tpl,sm])=>{
+    const changed=(sm&&nm==='主图1'&&(Object.values(S.touched||{}).some(v=>v==='me')||Object.values(S.hide||{}).some(v=>v)));
+    return `<div class="tb ${sel===nm?'on':''}">
+      ${sm?`<span class="bd ${changed?'done':''}">${changed?'已改':'小字'}</span>`:''}
+      <div class="im"><img src="原型素材/thumb/${img}.jpg" alt="${nm}"></div>
+      <div class="nm"><span>${nm}</span><span class="t">${tpl}</span></div>
+    </div>`;
+  }).join('');
+}
+document.getElementById('g1').innerHTML=thumbHTML('');
+document.getElementById('g2').innerHTML=thumbHTML('主图1');
+
+/* ── 预填 ── */
+function applyPrefill(){
+  if(S.cleared||S.touchedAny) return;
+  M66.layers.filter(l=>l.kind==='U').forEach(l=>{
+    if(PRE.vals[l.layer]){ S.vals[l.layer]=PRE.vals[l.layer]; S.touched[l.layer]='pre'; }
+  });
+}
+
+/* ── 抽屉渲染 ── */
+function renderDrawer(){
+  const n=Object.values(S.touched).filter(v=>v==='pre').length;
+  const bar=document.getElementById('pfBar');
+  if(n>0){
+    bar.style.background='#f2f7ff'; bar.style.color='#1a4e9e'; bar.style.borderColor='#e3eefc';
+    bar.innerHTML=`<span>已套用 <b>#${PRE.need}</b>（${PRE.at.slice(5,10)}）同一母版填的小字 · <b>${n}</b> 层</span>
+      <button class="clr" onclick="clearAll()">整组清除</button>`;
+  }else{
+    bar.style.background='#fafbfc'; bar.style.color='#8a8f99'; bar.style.borderColor='#f0f1f2';
+    bar.innerHTML=S.cleared?'<span>已清除 —— 留空 = 不覆盖，出图与现有结果一致</span>'
+      :'<span>没有历史同模板记录，不预填（留空 = 用母版原文）</span>';
+  }
+
+  const lays=M66.layers.filter(l=>l.kind==='U');
+  document.getElementById('layList').innerHTML=lays.map(l=>{
+    const off=!!S.hide[l.layer], v=S.vals[l.layer]||'', pre=S.touched[l.layer]==='pre';
+    let body='';
+    if(l.lines===1){
+      const r=ruler(l,0), px=r.px(v||l.orig), over=v?r.px(v)>r.w*1.05:false;
+      body=`<label>这一单印什么（留空 = 用模板原文）</label>
+        <input class="inp ${pre?'pre':''} ${over?'bad':''}" data-l="${l.layer}" data-i="0" value="${esc(v)}" placeholder="${esc(l.orig)}" ${off?'disabled':''}>
+        <div class="cc"><span class="${over?'r':''}">≈ ${px} / 母版 ${r.w} px</span>
+          ${over?`<span class="r">超出 ${px-r.w}px</span>`:''}
+          ${pre?'<span style="color:#1a56db">沿用 #128</span>':(v?'<span style="color:#1a56db">本单填写</span>':'<span>留空</span>')}</div>`;
+    }else{
+      const cur=linesOf(v); if(!v){cur.length=0;for(let i=0;i<l.lines;i++)cur.push('');}
+      cur.forEach((s,i)=>{
+        const r=ruler(l,i), px=r.px(s||linesOf(l.orig)[i]||''), over=s?px>r.w*1.05:false;
+        body+=`<label>第 ${i+1} 行</label>
+          <input class="inp ${pre?'pre':''} ${over?'bad':''}" data-l="${l.layer}" data-i="${i}" value="${esc(s)}" placeholder="${esc(linesOf(l.orig)[i]||'')}" style="margin-bottom:5px" ${off?'disabled':''}>
+          <div class="cc" style="margin-bottom:6px"><span class="${over?'r':''}">≈ ${px} / 母版 ${r.w} px</span>${over?`<span class="r">超出 ${px-r.w}px</span>`:''}</div>`;
+      });
+    }
+    let br='';
+    if(l.back&&off){
+      const on=S.back[l.layer]!==false;
+      br=`<div class="br"><span>检测到底衬：<b>${l.back}</b>（独立图层，不跟着藏会留空黄条）</span>
+        <label class="cb"><input type="checkbox" data-back="${l.layer}" ${on?'checked':''}> 一起隐藏</label></div>`;
+    }
+    const hint=(PRE.hid||[]).includes(l.layer)&&!off&&pre
+      ?`<div style="padding:0 8px 6px;font-size:9px;color:#b25e00">#128 隐藏过这层 <button class="btn link" onclick="likePrev('${l.layer}')">照做</button></div>`:'';
+    return `<div class="lay ${off?'off':''}">
+      <div class="lh"><span class="nn">${l.layer.replace('（可编辑）','')}</span><span class="mm">${l.size.toFixed(2)}pt · ${l.lines} 行</span></div>
+      <div class="lb">${body}</div>${br}${hint}
+      <div class="lf"><label class="cb"><input type="checkbox" data-hide="${l.layer}" ${off?'':'checked'}> 显示这层</label>
+        <span style="margin-left:auto">原文：${esc(String(l.orig).replace(/\n/g,' / '))}</span></div>
+    </div>`;
+  }).join('');
+
+  const sync=document.getElementById('syncChk');
+  document.getElementById('syncWarn').innerHTML=(!sync.checked)
+    ?`<div class="alert e" style="margin:6px 0 0;padding:6px 8px;font-size:10px">这 3 张会两种小字，确认吗？</div>`:'';
+
+  document.getElementById('g2').innerHTML=thumbHTML('主图1');
+  draw('cv', {vals:S.vals, hide:S.hide});
+  drawCompare();
+}
+
+/* 对比区：固定演示「隐藏 专柜品质-立体有型」这一层 */
+function drawCompare(){
+  const forced=Object.assign({}, S.hide, {'专柜品质-立体有型（可编辑）':true});
+  draw('cvA', {vals:S.vals, hide:forced, hideBar:false});   /* 黄条留着 */
+  draw('cvB', {vals:S.vals, hide:forced, hideBar:true});    /* 黄条一起藏 */
+}
+
+/* ── 交互 ── */
+document.addEventListener('input',e=>{
+  const inp=e.target.closest('[data-l]'); if(!inp) return;
+  const lay=inp.dataset.l, i=+inp.dataset.i, L=M66.layers.find(x=>x.layer===lay);
+  const cur=linesOf(S.vals[lay]||''); while(cur.length<L.lines)cur.push('');
+  cur[i]=inp.value;
+  S.vals[lay]=cur.join('\n').replace(/\n+$/,'');
+  S.touched[lay]='me'; S.touchedAny=true;
+  renderDrawer();
+  const ag=document.querySelector(`[data-l="${CSS.escape(lay)}"][data-i="${i}"]`);
+  if(ag){ ag.focus(); ag.setSelectionRange(ag.value.length,ag.value.length); }
+});
+document.addEventListener('change',e=>{
+  if(e.target.id==='syncChk'){ renderDrawer(); return; }
+  if(e.target.dataset.hide!==undefined){
+    const lay=e.target.dataset.hide, showing=!!e.target.checked;
+    if(showing) delete S.hide[lay];
+    else{ S.hide[lay]=true; const L=M66.layers.find(x=>x.layer===lay); if(L&&L.back) S.back[lay]=true; }
+    S.touchedAny=true; renderDrawer(); return;
+  }
+  if(e.target.dataset.back!==undefined){ S.back[e.target.dataset.back]=!!e.target.checked; renderDrawer(); return; }
+});
+function clearAll(){
+  S.vals={}; S.hide={}; S.back={}; S.touched={}; S.cleared=true; S.touchedAny=true;
+  renderDrawer(); toast('已清除 —— 留空 = 不覆盖');
+}
+function likePrev(lay){ S.hide[lay]=true; S.back[lay]=true; S.touchedAny=true; renderDrawer(); toast('已照上一单：隐藏这层（含底衬）'); }
+function rerun(){ toast('已入队：主图1 / 视频图1 / 长图 三张，约 25 秒（队列前面 0 个）'); }
+function saveOnly(){ toast('已保存（没重出）—— 下次出图会带上这些改动'); }
+
+/* ── ⑤ 三步 ── */
+const STEP1=`<div class="gridbox" style="margin:0">
+  <div class="gbhead"><b>将重出 3 张</b><span style="margin-left:auto;font-size:11px;color:#8a8f99">保存后立刻排队</span></div>
+  <div style="padding:12px 14px;font-size:12px;line-height:2;color:#4e5969">
+    <div>主图1（M66 · 1:1）　<span style="color:#1a56db">改 1 层 · 隐 1 层</span></div>
+    <div>视频图1（M66_3比4）　<span style="color:#1a56db">同一份小字</span></div>
+    <div>长图（M66_2比3）　<span style="color:#1a56db">同一份小字</span></div>
+    <div style="margin-top:8px;color:#8a8f99">其余 14 张不动（原图直出 / 别的母版）。</div>
+  </div></div>`;
+const STEP2=`<div class="gridbox" style="margin:0">
+  <div class="gbhead"><b>执行中</b><span style="margin-left:auto;font-size:11px;color:#b25e00">队列 3 · 已跑 1</span></div>
+  <div style="padding:12px 14px;font-size:12px;line-height:2.2">
+    <div>① 主图1　<span style="color:#0a7d33">✓ 完成 8.2s</span></div>
+    <div>② 视频图1　<span style="color:#1a56db">出图中… 位移 / 文案 / 导出</span></div>
+    <div>③ 长图　<span style="color:#8a8f99">排队</span></div>
+    <div style="margin-top:10px;font-family:ui-monospace,Consolas,monospace;font-size:11px;color:#0a7d33">
+      ★ 小字覆盖 [M66] 专柜品质-立体有型（可编辑） -> '专柜品质-立裁有型'<br>
+      ★ 小字隐藏 [M66] EVERY DETAIL DRA（可编辑） + 底衬 黄色胶囊底条
+    </div>
+  </div></div>`;
+const STEP3=`<div class="gridbox" style="margin:0">
+  <div class="gbhead"><b>完成</b><span style="margin-left:auto;font-size:11px;color:#0a7d33">3 张已更新 · 用时 24s</span></div>
+  <div class="tgrid" style="grid-template-columns:repeat(5,1fr)">
+    ${['main1','v1','long'].map((im,i)=>`<div class="tb"><span class="bd done">刚更新</span>
+      <div class="im"><img src="原型素材/thumb/${im}.jpg"></div>
+      <div class="nm"><span>${['主图1','视频图1','长图'][i]}</span><span class="t">M66</span></div></div>`).join('')}
+    ${SLOTS.filter(s=>!['main1','v1','long'].includes(s[0])).slice(0,2).map(([im,nm,t])=>`<div class="tb">
+      <div class="im"><img src="原型素材/thumb/${im}.jpg"></div>
+      <div class="nm"><span>${nm}</span><span class="t">${t}</span></div></div>`).join('')}
+  </div>
+  <div style="padding:0 14px 12px;font-size:12px;color:#8a8f99">其余 14 张 mtime 未变 —— 只动了该动的那 3 张。</div>
+</div>`;
+function setStep(n){
+  document.querySelectorAll('.step').forEach(s=>s.classList.toggle('on',+s.dataset.step===n));
+  document.getElementById('stepCap').textContent='step '+n+' / 3';
+  document.getElementById('stepBody').innerHTML=n===1?STEP1:n===2?STEP2:STEP3;
+}
+setStep(1);
+
+/* ── 启动 ── */
+let tm;
+function toast(s){ const el=document.getElementById('toast'); el.textContent=s; el.classList.add('on');
+  clearTimeout(tm); tm=setTimeout(()=>el.classList.remove('on'),3000); }
+window.addEventListener('resize',()=>{draw('cv',{vals:S.vals,hide:S.hide}); drawCompare();});
+applyPrefill();
+renderDrawer();
+</script>
+</body>
+</html>

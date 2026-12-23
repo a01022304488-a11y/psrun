@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>主图工坊 · 原型 v1.0（内网单机版）</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:14px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2329;background:#f5f6f7;height:100vh;display:flex;flex-direction:column;overflow:hidden}
+.top{height:52px;background:#fff;border-bottom:1px solid #e5e6eb;display:flex;align-items:center;padding:0 18px;gap:14px;flex-shrink:0}
+.logo{font-weight:600;font-size:15px}
+.tag{font-size:12px;color:#646a73;background:#f2f3f5;border-radius:10px;padding:2px 9px}
+.spacer{flex:1}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;border-radius:12px;padding:3px 10px}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block}
+.ok{background:#e8f7ee;color:#0a7d33}.ok .dot{background:#0a7d33}
+.warn{background:#fff4e6;color:#b25e00}.warn .dot{background:#e08b00}
+.err{background:#fdecec;color:#c0392b}.err .dot{background:#c0392b}
+.body{display:flex;flex:1;min-height:0}
+.side{width:196px;background:#fff;border-right:1px solid #e5e6eb;padding:12px 8px;flex-shrink:0}
+.nav{padding:9px 12px;border-radius:6px;color:#4e5969;cursor:pointer;font-size:13px;display:flex;justify-content:space-between;align-items:center;margin-bottom:2px}
+.nav:hover{background:#f5f6f7}
+.nav.on{background:#eaf1fd;color:#1a56db;font-weight:500}
+.nav .badge{background:#fdecec;color:#c0392b;font-size:11px;border-radius:8px;padding:0 6px}
+.main{flex:1;overflow:auto;padding:18px 22px}
+.page{display:none}.page.on{display:block}
+h2{font-size:17px;font-weight:600;margin-bottom:4px}
+.sub{color:#8a8f99;font-size:12px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #e5e6eb;border-radius:8px;padding:14px 16px}
+.card .k{color:#8a8f99;font-size:12px}
+.card .v{font-size:23px;font-weight:600;margin-top:2px}
+.card .v small{font-size:12px;font-weight:400;color:#8a8f99;margin-left:4px}
+.panel{background:#fff;border:1px solid #e5e6eb;border-radius:8px;overflow:hidden}
+.phead{padding:11px 16px;border-bottom:1px solid #f0f1f2;display:flex;align-items:center;gap:10px}
+.phead b{font-size:14px;font-weight:500}
+.filters{display:flex;gap:6px;margin-left:auto}
+.chip{font-size:12px;padding:3px 11px;border:1px solid #e5e6eb;border-radius:12px;cursor:pointer;color:#4e5969;background:#fff}
+.chip.on{background:#1a56db;border-color:#1a56db;color:#fff}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-weight:500;color:#8a8f99;font-size:12px;padding:9px 12px;background:#fafbfc;border-bottom:1px solid #f0f1f2}
+td{padding:11px 12px;border-bottom:1px solid #f5f6f7;vertical-align:middle}
+tr:hover td{background:#fafbfc}
+.mono{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+.bar{height:6px;background:#f0f1f2;border-radius:3px;overflow:hidden;width:88px;display:inline-block;vertical-align:middle}
+.bar i{display:block;height:100%;background:#1a56db;border-radius:3px}
+.bar i.done{background:#0a7d33}
+.bar i.err{background:#c0392b}
+.btn{font:inherit;font-size:12px;padding:4px 11px;border:1px solid #d0d3d9;background:#fff;border-radius:6px;cursor:pointer;color:#1f2329}
+.btn:hover{border-color:#1a56db;color:#1a56db}
+.btn.pri{background:#1a56db;border-color:#1a56db;color:#fff}
+.btn.pri:hover{background:#1749b8;color:#fff}
+.btn.danger{color:#c0392b;border-color:#f0c9c9}
+.alert{display:flex;gap:10px;padding:12px 14px;border-radius:8px;margin-bottom:14px;font-size:13px;align-items:flex-start}
+.alert.w{background:#fff8ec;border:1px solid #f7dfb5;color:#8a5a00}
+.alert.e{background:#fdecec;border:1px solid #f5c6c6;color:#a32d2d}
+.alert .ic{font-weight:600}
+.grid2{display:grid;grid-template-columns:1fr 380px;gap:14px;align-items:start}
+.steps{display:flex;gap:10px;margin-bottom:14px}
+.step{flex:1;background:#fff;border:1px solid #e5e6eb;border-radius:8px;padding:11px 13px}
+.step b{font-size:13px;font-weight:500;display:block}
+.step .m{font-size:12px;color:#8a8f99;margin-top:3px}
+.step.ok{border-color:#bfe6cd;background:#f7fdf9}
+.step.run{border-color:#b5d4f4;background:#f6faff}
+pre{background:#0f172a;color:#cbd5e1;padding:13px 15px;border-radius:8px;font-size:12px;line-height:1.75;overflow:auto;max-height:420px;font-family:ui-monospace,Consolas,monospace}
+pre .g{color:#6ee7a8}pre .y{color:#fbbf24}pre .r{color:#f87171}pre .d{color:#64748b}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding:16px}
+.thumb{border:1px solid #e5e6eb;border-radius:8px;overflow:hidden;background:#fff;position:relative}
+.thumb .ph{height:112px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;letter-spacing:1px}
+.thumb .nm{font-size:11px;padding:6px 8px;color:#4e5969;display:flex;justify-content:space-between}
+.thumb .qc{position:absolute;top:6px;right:6px;font-size:10px;padding:1px 6px;border-radius:8px;background:#0a7d33;color:#fff}
+.thumb .qc.bad{background:#c0392b}
+.thumb.miss{border-style:dashed;background:#fafbfc}
+.thumb.miss .ph{background:#f0f1f2;color:#b0b4ba}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13px;padding:14px 16px}
+.kv .k{color:#8a8f99}
+.row-note{color:#8a8f99;font-size:12px;padding:10px 16px;border-top:1px solid #f0f1f2;background:#fafbfc}
+.g{color:#0a7d33}.r{color:#c0392b}.y{color:#b25e00}
+</style>
+</head>
+<body>
+<div class="top">
+  <span class="logo">主图工坊</span>
+  <span class="tag">内网单机版 v1.0</span>
+  <span class="tag">PS-DRAW · 192.168.1.20</span>
+  <span class="spacer"></span>
+  <span class="pill ok"><i class="dot"></i>Photoshop 27.4 就绪</span>
+  <span class="pill warn"><i class="dot"></i>队列 2</span>
+  <span class="pill ok"><i class="dot"></i>共享盘已连接</span>
+  <span class="tag">美工A</span>
+</div>
+
+<div class="body">
+  <div class="side">
+    <div class="nav on" data-p="board">任务台<span class="badge">1</span></div>
+    <div class="nav" data-p="detail">任务详情</div>
+    <div class="nav" data-p="qc">成品与质检</div>
+    <div class="nav" data-p="tpl">模板库对账</div>
+    <div class="nav" data-p="sys">系统状态</div>
+  </div>
+
+  <div class="main">
+
+    <!-- ============ 任务台 ============ -->
+    <div class="page on" id="p-board">
+      <h2>任务台</h2>
+      <div class="sub">投料即排队：把素材放进共享盘 <span class="mono">\\PS-DRAW\出图\01_待处理\</span>，系统自动接单</div>
+
+      <div class="cards">
+        <div class="card"><div class="k">今日完成</div><div class="v">12<small>套</small></div></div>
+        <div class="card"><div class="k">排队中</div><div class="v">2<small>套</small></div></div>
+        <div class="card"><div class="k">需补料</div><div class="v r">1<small>套</small></div></div>
+        <div class="card"><div class="k">平均耗时</div><div class="v">3′15″<small>/套</small></div></div>
+      </div>
+
+      <div class="panel">
+        <div class="phead">
+          <b>任务列表</b>
+          <div class="filters">
+            <span class="chip on">全部</span><span class="chip">排队</span><span class="chip">出图中</span>
+            <span class="chip">已完成</span><span class="chip">需补料</span>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th style="width:64px">需求</th><th style="width:92px">款号</th><th style="width:70px">模板</th><th>颜色</th><th style="width:88px">尺寸</th><th style="width:150px">状态</th><th style="width:104px">耗时</th><th style="width:150px">操作</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="mono">93</td><td class="mono">2688</td><td class="mono">M32</td><td>黑色 / 卡其色</td><td class="mono">1200²</td>
+              <td><span class="bar"><i style="width:62%"></i></span> <span class="mono">11/19</span></td>
+              <td class="mono">2′01″</td>
+              <td><button class="btn">查看</button> <button class="btn">催单</button></td>
+            </tr>
+            <tr>
+              <td class="mono">94</td><td class="mono">3912</td><td class="mono">M11</td><td>复古蓝 / 黑灰</td><td class="mono">1200²</td>
+              <td><span class="bar"><i style="width:0%"></i></span> <span class="mono">排队 2</span></td>
+              <td class="mono">—</td>
+              <td><button class="btn">查看</button> <button class="btn">催单</button></td>
+            </tr>
+            <tr>
+              <td class="mono">81</td><td class="mono">3111</td><td class="mono">M07</td><td>复古蓝 / 黑灰</td><td class="mono">1200²</td>
+              <td><span class="pill err"><i class="dot"></i>需补料 · 视频图2</span></td>
+              <td class="mono">3′17″</td>
+              <td><button class="btn pri">看缺口</button> <button class="btn">重出</button></td>
+            </tr>
+            <tr>
+              <td class="mono">92</td><td class="mono">2035</td><td class="mono">M05</td><td>4 色</td><td class="mono">1200²</td>
+              <td><span class="bar"><i class="done" style="width:100%"></i></span> <span class="mono">19/19</span></td>
+              <td class="mono">4′23″</td>
+              <td><button class="btn">预览</button> <button class="btn">打包</button></td>
+            </tr>
+            <tr>
+              <td class="mono">80</td><td class="mono">HK26819</td><td class="mono">M01</td><td>黑 / 杏</td><td class="mono">1200²</td>
+              <td><span class="bar"><i class="done" style="width:100%"></i></span> <span class="mono">18/18</span></td>
+              <td class="mono">4′38″</td>
+              <td><button class="btn">预览</button> <button class="btn">打包</button></td>
+            </tr>
+            <tr>
+              <td class="mono">77</td><td class="mono">1108</td><td class="mono">M69</td><td>黑 / 怀旧蓝</td><td class="mono">800²</td>
+              <td><span class="bar"><i class="done" style="width:100%"></i></span> <span class="mono">19/19</span></td>
+              <td class="mono">2′34″</td>
+              <td><button class="btn">预览</button> <button class="btn">打包</button></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="row-note">出图串行：同一时刻只跑一套（COM 单会话）。当前平均 3′15″/套，一个班次约 140 套。</div>
+      </div>
+    </div>
+
+    <!-- ============ 任务详情 ============ -->
+    <div class="page" id="p-detail">
+      <h2>需求 81 · 款号 3111</h2>
+      <div class="sub">模板 M07 ｜ 视频图2模板 M01 ｜ 视频图3模板 M03 ｜ 复古蓝色 / 黑灰色 ｜ 1200×1200 ｜ 提交人：美工A</div>
+
+      <div class="alert e"><span class="ic">缺料</span><div>
+        <b>视频图素材：视频图2</b> —— 共享盘该目录下只有 <span class="mono">视频图2-小图 (1).jpg</span>、<span class="mono">(2).jpg</span>，缺少主图 <span class="mono">视频图2.jpg</span>。
+        已按分批模式出完其余 17 张；补齐后可只重跑第 3 批（约 1 分钟）。
+        <div style="margin-top:8px"><button class="btn pri">补齐后重跑第 3 批</button> <button class="btn">打开素材目录</button></div>
+      </div></div>
+
+      <div class="steps">
+        <div class="step ok"><b>第 1 批 · 基础图</b><div class="m">9 步 / 11 张 / 62.2s ✅</div></div>
+        <div class="step ok"><b>第 2 批 · 套版图</b><div class="m">4 步 / 4 张 / 75.7s ✅</div></div>
+        <div class="step ok"><b>第 3 批 · 比例衍生</b><div class="m">2 步 / 2 张 / 59.3s（视频图2 跳过）</div></div>
+      </div>
+
+      <div class="grid2">
+        <div class="panel">
+          <div class="phead"><b>工序表</b><span class="tag">16 步 · 成功 15 · 跳过 1</span></div>
+          <table>
+            <thead><tr><th>产出</th><th>工序</th><th>素材 / 参数</th><th style="width:70px">耗时</th></tr></thead>
+            <tbody>
+              <tr><td>0吊牌.jpg</td><td>改 5 处文字</td><td class="mono">款号 3111# ｜ 品名 休闲裤 ｜ 颜色 复古蓝色</td><td class="mono">19.8s</td></tr>
+              <tr><td>800白底.jpg</td><td>fit_white</td><td class="mono">白底图.jpg → 800×800</td><td class="mono">1.0s</td></tr>
+              <tr><td>800透明.png</td><td>transparent</td><td class="mono">白底图.jpg → RGBA</td><td class="mono">1.1s</td></tr>
+              <tr><td>SKU ×4</td><td>sku_flame4</td><td class="mono">复古蓝色 / 黑灰色（各出常规 + 加绒）</td><td class="mono">18.8s</td></tr>
+              <tr><td>主图1.jpg</td><td>M07 套模板</td><td class="mono">位移 +?</td><td class="mono">—</td></tr>
+              <tr><td>视频图3.jpg</td><td>v3_M03</td><td class="mono">偏移 -? px（卡片左缘 468）</td><td class="mono">—</td></tr>
+              <tr><td>视频图4.jpg</td><td>4 格替换</td><td class="mono">2 色位</td><td class="mono">—</td></tr>
+              <tr style="background:#fdf7f7"><td class="r">视频图2.jpg</td><td class="r">跳过</td><td class="r">缺 视频图2.jpg</td><td class="mono r">—</td></tr>
+              <tr><td>长图.jpg</td><td>M07_2比3</td><td class="mono">800×1200</td><td class="mono">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel">
+          <div class="phead"><b>运行日志</b><span class="tag">实时</span></div>
+          <pre>—— 第 1 批 · 基础图 ——
+<span class="g">[1/9] OK</span>   0吊牌.jpg                  19.8s
+<span class="g">[2/9] OK</span>   800白底.jpg                 1.0s
+<span class="g">[3/9] OK</span>   800透明.png                 1.1s
+<span class="g">[4/9] OK</span>   SKU常规 ×2                 18.8s
+<span class="g">[5/9] OK</span>   SKU加绒 ×2                 17.0s
+▶ 第 1 批完成：11 张
+
+—— 第 2 批 · 套版图 ——
+<span class="g">[1/4] OK</span>   主图1（M07 套模板）          
+<span class="g">[2/4] OK</span>   视频图3 · M03               
+<span class="g">[3/4] OK</span>   视频图4（2 色）              
+<span class="g">[4/4] OK</span>   视频图5（4 细节）            
+▶ 第 2 批完成：4 张
+
+—— 第 3 批 · 比例衍生 ——
+<span class="y">[1/3] SKIP</span> 视频图2（缺素材）
+<span class="g">[2/3] OK</span>   视频图1（3:4 衍生）
+<span class="g">[3/3] OK</span>   长图（2:3 衍生）
+▶ 第 3 批完成：2 张
+
+<span class="d">共用 197.2s，产出 17 张</span></pre>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 成品与质检 ============ -->
+    <div class="page" id="p-qc">
+      <h2>成品与质检 · 需求 81</h2>
+      <div class="sub">17 张成品 + 11 个可编辑 PSD ｜ 455 MB ｜ 质检 12 项通过 · 1 项缺失 · 1 项跳过</div>
+
+      <div class="thumbs">
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#c9d6e2">0吊牌</div><div class="nm"><span>0吊牌.jpg</span><span>460²</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#e8eaed;color:#666">800白底</div><div class="nm"><span>800白底.jpg</span><span>800²</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:repeating-conic-gradient(#eee 0 25%,#fff 0 50%) 0/16px 16px;color:#666">透明PNG</div><div class="nm"><span>800透明.png</span><span>RGBA</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#8fa9c4">主图1</div><div class="nm"><span>主图1.jpg</span><span>1200²</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#a7b6c8">主图2</div><div class="nm"><span>主图2.jpg</span><span>1200²</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#b7c2d0">主图3</div><div class="nm"><span>主图3.jpg</span><span>1200²</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#c7bdae">复古蓝色</div><div class="nm"><span>复古蓝色.jpg</span><span>SKU</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#c9b6a4">复古蓝加绒</div><div class="nm"><span>复古蓝色加绒.jpg</span><span>SKU</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#8d9aa6">黑灰色</div><div class="nm"><span>黑灰色.jpg</span><span>SKU</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#7f8b96">黑灰加绒</div><div class="nm"><span>黑灰色加绒.jpg</span><span>SKU</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#93a7bb">视频图1</div><div class="nm"><span>视频图1.jpg</span><span>750×1000</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#9fb0c2">视频图3</div><div class="nm"><span>视频图3.jpg</span><span>750×1000</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#a6b3c1">视频图4</div><div class="nm"><span>视频图4.jpg</span><span>750×1000</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#b0bcc8">视频图5</div><div class="nm"><span>视频图5.jpg</span><span>750×1000</span></div></div>
+        <div class="thumb"><span class="qc">✓</span><div class="ph" style="background:#9aa9b8">长图</div><div class="nm"><span>长图.jpg</span><span>800×1200</span></div></div>
+        <div class="thumb miss"><span class="qc bad">缺</span><div class="ph">视频图2</div><div class="nm"><span>视频图2.jpg</span><span>待补</span></div></div>
+      </div>
+
+      <div class="panel" style="margin-top:4px">
+        <div class="phead"><b>质检结果（E1–E9 自动）</b><span class="tag">结论：需补料后复检</span></div>
+        <div class="kv">
+          <div class="k">E7 尺寸</div><div><span class="g">✅ 13/13 通过</span>（主图 1200²、视频图 750×1000、长图 800×1200）</div>
+          <div class="k">E7 视频图2</div><div><span class="r">❌ 缺失</span></div>
+          <div class="k">E15.2 卡片间隙</div><div><span class="g">✅ 53 px</span>（模板 M03，要求 ≥15）</div>
+          <div class="k">E2 大图复用</div><div><span class="g">✅ 未复用</span>（主图1 → 视频图1 / 长图）</div>
+          <div class="k">E1 标题对齐</div><div><span class="y">⏭ 跳过</span>（M07 母版错落排布，无对齐判据）</div>
+        </div>
+        <div class="row-note">补齐视频图2 后点「复检」即可，无需重出其余 17 张。</div>
+      </div>
+    </div>
+
+    <!-- ============ 模板库对账 ============ -->
+    <div class="page" id="p-tpl">
+      <h2>模板库对账</h2>
+      <div class="sub">本地 217 个母版 PSD ↔ 飞书模板库 69 套 ｜ 每加一批模板跑一次，缺口直接暴露</div>
+
+      <div class="cards">
+        <div class="card"><div class="k">本地母版</div><div class="v">217<small>PSD</small></div></div>
+        <div class="card"><div class="k">飞书主图模板</div><div class="v">69<small>套</small></div></div>
+        <div class="card"><div class="k">比例齐全</div><div class="v g">69<small>/69</small></div></div>
+        <div class="card"><div class="k">缺口</div><div class="v r">2<small>类</small></div></div>
+      </div>
+
+      <div class="alert w"><span class="ic">注意</span><div>
+        <b>视频图3模板</b>：飞书模板库这一列填了 M01–M69，但本地只有 M01/M02/M03 三个底图；
+        <b>上衣模板库</b> 5 套（M001–M005）本地完全没有。
+      </div></div>
+
+      <div class="panel">
+        <div class="phead"><b>主图模板 M01–M69</b><div class="filters"><span class="chip on">仅看异常</span><span class="chip">全部</span></div></div>
+        <table>
+          <thead><tr><th style="width:70px">编号</th><th style="width:96px">1比1</th><th style="width:96px">3比4</th><th style="width:96px">2比3</th><th>飞书视频图3指向</th><th style="width:110px">结论</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">M01</td><td class="g">✅</td><td class="g">✅</td><td class="g">✅</td><td class="mono">M02 <span class="g">✅ 有</span></td><td class="g">正常</td></tr>
+            <tr><td class="mono">M03</td><td class="g">✅</td><td class="g">✅</td><td class="g">✅</td><td class="mono">M04 <span class="r">✗ 无此底图</span></td><td class="y">列值存疑</td></tr>
+            <tr><td class="mono">M07</td><td class="g">✅</td><td class="g">✅</td><td class="g">✅</td><td class="mono">M08 <span class="r">✗ 无此底图</span></td><td class="y">列值存疑</td></tr>
+            <tr><td class="mono">M19</td><td class="g">✅</td><td class="g">✅</td><td class="g">✅</td><td class="mono">M19 <span class="r">✗ 无此底图</span></td><td class="y">列值存疑</td></tr>
+            <tr><td class="mono">M69</td><td class="g">✅</td><td class="g">✅</td><td class="g">✅</td><td class="mono">M69 <span class="r">✗ 无此底图</span></td><td class="y">列值存疑</td></tr>
+            <tr><td class="mono">M001–M005</td><td class="r">✗</td><td class="r">✗</td><td class="r">✗</td><td class="mono">—</td><td class="r">整套缺失（上衣）</td></tr>
+          </tbody>
+        </table>
+        <div class="row-note">实际出图读「需求清单」的模板字段（只用 M01/M02/M03），因此不影响当前产出；但「按主图模板自动推视频图3」这条链路走不通。</div>
+      </div>
+    </div>
+
+    <!-- ============ 系统状态 ============ -->
+    <div class="page" id="p-sys">
+      <h2>系统状态</h2>
+      <div class="sub">出图机 PS-DRAW ｜ 心跳 3 秒前 ｜ 看门狗运行中</div>
+
+      <div class="cards">
+        <div class="card"><div class="k">Photoshop</div><div class="v g">27.4</div><div class="k">/Automation 已接管</div></div>
+        <div class="card"><div class="k">字体</div><div class="v g">已装</div><div class="k">思源黑体 Heavy</div></div>
+        <div class="card"><div class="k">母版库</div><div class="v">217</div><div class="k">校验一致（20261029）</div></div>
+        <div class="card"><div class="k">磁盘 E:</div><div class="v">243<small>GB 可用</small></div><div class="k">阈值 50 GB</div></div>
+      </div>
+
+      <div class="grid2">
+        <div class="panel">
+          <div class="phead"><b>今日事件</b></div>
+          <table>
+            <thead><tr><th style="width:80px">时间</th><th style="width:90px">级别</th><th>事件</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">19:31</td><td><span class="pill err"><i class="dot"></i>错误</span></td><td>需求 81 缺料：视频图 素材缺失（已按分批出完 17 张）</td></tr>
+              <tr><td class="mono">19:12</td><td><span class="pill ok"><i class="dot"></i>完成</span></td><td>需求 81 第 3 批完成，产出 2 张</td></tr>
+              <tr><td class="mono">18:47</td><td><span class="pill warn"><i class="dot"></i>警告</span></td><td>Photoshop 无响应 3 分钟 → 看门狗重启后恢复（1 次）</td></tr>
+              <tr><td class="mono">18:02</td><td><span class="pill ok"><i class="dot"></i>完成</span></td><td>需求 92 完成 19 张，质检全绿</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="panel">
+          <div class="phead"><b>运维操作</b></div>
+          <div style="padding:14px 16px;display:flex;flex-direction:column;gap:9px">
+            <button class="btn">重跑环境自检（check_env）</button>
+            <button class="btn">校验母版完整性（SHA256）</button>
+            <button class="btn">重启 Photoshop</button>
+            <button class="btn danger">清空队列（需二次确认）</button>
+          </div>
+          <div class="row-note">重启 PS 会中断当前任务；中断的任务自动回滚到「待处理」并在队列头部重试。</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+document.querySelectorAll('.nav').forEach(function(n){
+  n.onclick=function(){
+    document.querySelectorAll('.nav').forEach(function(x){x.classList.remove('on')});
+    document.querySelectorAll('.page').forEach(function(x){x.classList.remove('on')});
+    n.classList.add('on');
+    document.getElementById('p-'+n.dataset.p).classList.add('on');
+    document.querySelector('.main').scrollTop=0;
+  };
+});
+document.querySelectorAll('.chip').forEach(function(c){
+  c.onclick=function(){c.parentNode.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on')};
+});
+</script>
+</body>
+</html>

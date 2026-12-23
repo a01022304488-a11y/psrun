@@ -1,0 +1,706 @@
+{
+ "canvas": [
+  1200,
+  1600
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    809.0,
+    291.0
+   ]
+  },
+  {
+   "path": "01_可编辑标题与英文",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    726.0,
+    246.0,
+    1131.0,
+    697.0
+   ]
+  },
+  {
+   "path": "02_细节标签与圆角边框",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    760.0,
+    892.0,
+    1109.0,
+    1280.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    763.0,
+    896.0,
+    1106.0,
+    1238.0
+   ]
+  },
+  {
+   "path": "04_主商品（替换智能对象）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "05_摄影背景",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "99_原图参考（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "背景",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "00_制作规范与字体参数（隐藏）/注释_先读PS制作规则_字号与分层",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    809.0,
+    291.0
+   ],
+   "text": "PS制作规则 2026-10-09-r2\n仅缩放组内图片；固定窗口蒙版和边框/火焰分离。\n小图等比铺满，服装视觉居中。字体字号不变，字数减少可增加字间距。\n完整原图保留于智能对象；同色细节优先。\n源字体参数（Pt/PPI/原变换）:\n英文四行（可编辑） | TimesNewRomanPS-BoldMT | 10pt | 72ppi | {\"xx\":0.84428571428571,\"xy\":0,\"yx\":0,\"yy\":0.97368421052632}\n标题02_复古（可编辑） | DengXian-Light | 159pt | 72ppi | {\"xx\":1.09634551495017,\"xy\":0,\"yx\":0,\"yy\":1.06711409395973}\n标题01_美式（可编辑） | MicrosoftYaHei-Bold | 162pt | 72ppi | {\"xx\":1.0453125,\"xy\":0,\"yx\":0,\"yy\":1.03184713375796}\n细节决定品质（可编辑） | MicrosoftYaHei-Bold | 20pt | 72ppi | {\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":0.9}",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/英文四行（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    768.0,
+    642.0,
+    1063.0,
+    697.0
+   ],
+   "text": "FABRIC FEEL MORE SOFT AND MULTIPLE COLOR OPTIONAL.\nDELICATE HANDIWORK JEANS FOR YOU TREND NEW LOOKING\nMENS SHORTS GIVE YOU DESERVE IT IS THERE\nSHORT YOU ARE THE PRETTIEST BOY ONE",
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": "10",
+   "track": "65",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/标题02_复古（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    802.0,
+    429.0,
+    1131.0,
+    589.0
+   ],
+   "text": "复古",
+   "font": "DengXian-Light",
+   "size": "159",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/标题01_美式（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    726.0,
+    246.0,
+    1060.0,
+    409.0
+   ],
+   "text": "美式",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "162",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/装饰_三个圆点（矢量）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    769.0,
+    602.0,
+    822.0,
+    614.0
+   ]
+  },
+  {
+   "path": "02_细节标签与圆角边框/细节决定品质（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    876.0,
+    1253.0,
+    996.0,
+    1271.0
+   ],
+   "text": "细节决定品质",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "20",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_细节标签与圆角边框/细节标签_黑色底（可改色）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    866.0,
+    1244.0,
+    1006.0,
+    1280.0
+   ]
+  },
+  {
+   "path": "02_细节标签与圆角边框/细节区_圆角黑色边框（矢量）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    760.0,
+    892.0,
+    1109.0,
+    1240.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节04_后袋（替换智能对象）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    936.0,
+    1070.0,
+    1106.0,
+    1238.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节03_裤脚（替换智能对象）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    763.0,
+    1070.0,
+    933.0,
+    1238.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节02_拉链（替换智能对象）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    936.0,
+    896.0,
+    1106.0,
+    1066.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节01_口袋（替换智能对象）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    763.0,
+    896.0,
+    933.0,
+    1066.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/细节区_白色分隔底（矢量）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    763.0,
+    896.0,
+    1106.0,
+    1238.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节04_后袋（替换智能对象）/细节04_后袋（替换智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    936.0,
+    1070.0,
+    1106.0,
+    1238.0
+   ],
+   "soCanvas": "113x112",
+   "corners": "936,1070,1106,1070,1106,1238,936,1238"
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节03_裤脚（替换智能对象）/细节03_裤脚（替换智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    763.0,
+    1070.0,
+    933.0,
+    1238.0
+   ],
+   "soCanvas": "113x112",
+   "corners": "763,1070,933,1070,933,1238,763,1238"
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节02_拉链（替换智能对象）/细节02_拉链（替换智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    936.0,
+    896.0,
+    1106.0,
+    1066.0
+   ],
+   "soCanvas": "113x113",
+   "corners": "936,896,1106,896,1106,1066,936,1066"
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节01_口袋（替换智能对象）/细节01_口袋（替换智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    763.0,
+    896.0,
+    933.0,
+    1066.0
+   ],
+   "soCanvas": "113x113",
+   "corners": "763,896,933,896,933,1066,763,1066"
+  },
+  {
+   "path": "04_主商品（替换智能对象）/主商品_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "05_摄影背景/摄影背景_替换智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "99_原图参考（隐藏）/原图参考_独立智能对象（隐藏）",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ],
+   "soErr": "错误: 发生了常规 Photoshop 错误。该功能可能无法在这个版本的 Photoshop 中使用。\n- 命令\"选择\"当前不可用。",
+   "corners": "0,0,1200,0,1200,1200,0,1200"
+  }
+ ],
+ "sets": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    809.0,
+    291.0
+   ]
+  },
+  {
+   "path": "01_可编辑标题与英文",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    726.0,
+    246.0,
+    1131.0,
+    697.0
+   ]
+  },
+  {
+   "path": "02_细节标签与圆角边框",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    760.0,
+    892.0,
+    1109.0,
+    1280.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    763.0,
+    896.0,
+    1106.0,
+    1238.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节04_后袋（替换智能对象）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    936.0,
+    1070.0,
+    1106.0,
+    1238.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节03_裤脚（替换智能对象）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    763.0,
+    1070.0,
+    933.0,
+    1238.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节02_拉链（替换智能对象）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    936.0,
+    896.0,
+    1106.0,
+    1066.0
+   ]
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节01_口袋（替换智能对象）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    763.0,
+    896.0,
+    933.0,
+    1066.0
+   ]
+  },
+  {
+   "path": "04_主商品（替换智能对象）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "05_摄影背景",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "99_原图参考（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）/注释_先读PS制作规则_字号与分层",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    809.0,
+    291.0
+   ],
+   "text": "PS制作规则 2026-10-09-r2\n仅缩放组内图片；固定窗口蒙版和边框/火焰分离。\n小图等比铺满，服装视觉居中。字体字号不变，字数减少可增加字间距。\n完整原图保留于智能对象；同色细节优先。\n源字体参数（Pt/PPI/原变换）:\n英文四行（可编辑） | TimesNewRomanPS-BoldMT | 10pt | 72ppi | {\"xx\":0.84428571428571,\"xy\":0,\"yx\":0,\"yy\":0.97368421052632}\n标题02_复古（可编辑） | DengXian-Light | 159pt | 72ppi | {\"xx\":1.09634551495017,\"xy\":0,\"yx\":0,\"yy\":1.06711409395973}\n标题01_美式（可编辑） | MicrosoftYaHei-Bold | 162pt | 72ppi | {\"xx\":1.0453125,\"xy\":0,\"yx\":0,\"yy\":1.03184713375796}\n细节决定品质（可编辑） | MicrosoftYaHei-Bold | 20pt | 72ppi | {\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":0.9}",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/英文四行（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    768.0,
+    642.0,
+    1063.0,
+    697.0
+   ],
+   "text": "FABRIC FEEL MORE SOFT AND MULTIPLE COLOR OPTIONAL.\nDELICATE HANDIWORK JEANS FOR YOU TREND NEW LOOKING\nMENS SHORTS GIVE YOU DESERVE IT IS THERE\nSHORT YOU ARE THE PRETTIEST BOY ONE",
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": "10",
+   "track": "65",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/标题02_复古（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    802.0,
+    429.0,
+    1131.0,
+    589.0
+   ],
+   "text": "复古",
+   "font": "DengXian-Light",
+   "size": "159",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/标题01_美式（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    726.0,
+    246.0,
+    1060.0,
+    409.0
+   ],
+   "text": "美式",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "162",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_细节标签与圆角边框/细节决定品质（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    876.0,
+    1253.0,
+    996.0,
+    1271.0
+   ],
+   "text": "细节决定品质",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "20",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节04_后袋（替换智能对象）/细节04_后袋（替换智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    936.0,
+    1070.0,
+    1106.0,
+    1238.0
+   ],
+   "soCanvas": "113x112",
+   "corners": "936,1070,1106,1070,1106,1238,936,1238"
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节03_裤脚（替换智能对象）/细节03_裤脚（替换智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    763.0,
+    1070.0,
+    933.0,
+    1238.0
+   ],
+   "soCanvas": "113x112",
+   "corners": "763,1070,933,1070,933,1238,763,1238"
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节02_拉链（替换智能对象）/细节02_拉链（替换智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    936.0,
+    896.0,
+    1106.0,
+    1066.0
+   ],
+   "soCanvas": "113x113",
+   "corners": "936,896,1106,896,1106,1066,936,1066"
+  },
+  {
+   "path": "03_四张细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_细节01_口袋（替换智能对象）/细节01_口袋（替换智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    763.0,
+    896.0,
+    933.0,
+    1066.0
+   ],
+   "soCanvas": "113x113",
+   "corners": "763,896,933,896,933,1066,763,1066"
+  },
+  {
+   "path": "04_主商品（替换智能对象）/主商品_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "05_摄影背景/摄影背景_替换智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "99_原图参考（隐藏）/原图参考_独立智能对象（隐藏）",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ],
+   "soErr": "错误: 发生了常规 Photoshop 错误。该功能可能无法在这个版本的 Photoshop 中使用。\n- 命令\"选择\"当前不可用。",
+   "corners": "0,0,1200,0,1200,1200,0,1200"
+  }
+ ],
+ "doc_name": "M09_34.psd",
+ "master": "D:/psrun/07_运行区/psrun/derived/M09_34.psd"
+}

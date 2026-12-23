@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}上架信息表 · 上架工作台{% endblock %}
+
+{% block content %}
+<div class="stats" style="grid-template-columns:repeat(4,1fr)">
+  <div class="stat" style="cursor:default">
+    <div class="stat-k"><span class="tag blue">SKU 总行数</span></div>
+    <div class="stat-v">{{ total_rows }}<span class="u">行</span></div>
+  </div>
+  <div class="stat" style="cursor:default">
+    <div class="stat-k"><span class="tag">需求数</span></div>
+    <div class="stat-v">{{ total_projects }}<span class="u">条</span></div>
+  </div>
+  <div class="stat" style="cursor:default">
+    <div class="stat-k"><span class="tag ok">加绒行</span></div>
+    <div class="stat-v" style="color:var(--ok)">{{ fleece_rows }}<span class="u">行</span></div>
+  </div>
+  <div class="stat" style="cursor:default">
+    <div class="stat-k"><span class="tag">总库存</span></div>
+    <div class="stat-v">{{ '{:,}'.format(total_stock) }}<span class="u">件</span></div>
+  </div>
+</div>
+
+<div class="panel">
+  <form class="toolbar" method="get">
+    <select class="select" name="pid">
+      <option value="">全部需求</option>
+      {% for p in projects %}
+      <option value="{{ p.id }}" {% if pid==p.id %}selected{% endif %}>#{{ p.id }} {{ p.stall }}-{{ p.style_no }}</option>
+      {% endfor %}
+    </select>
+    <button class="btn">筛选</button>
+    {% if pid %}<a class="btn ghost" href="/sheet">重置</a>{% endif %}
+    <div class="grow"></div>
+    <span class="dim" style="font-size:12px">规格串固定「颜色-尺码」，加绒行在前</span>
+  </form>
+
+  {% if rows %}
+  <div class="tbl-wrap">
+  <table class="tbl">
+    <thead>
+      <tr>
+        <th style="width:78px">需求编号</th>
+        <th style="width:74px">档口</th>
+        <th style="width:70px">款号</th>
+        <th style="width:200px">规格</th>
+        <th>商家编码</th>
+        <th class="num" style="width:70px">价格</th>
+        <th class="num" style="width:80px">库存</th>
+        <th class="mid" style="width:60px">类型</th>
+      </tr>
+    </thead>
+    <tbody>
+    {% for r in rows %}
+      <tr>
+        <td class="mono">{{ r.pid }}</td>
+        <td>{{ r.stall }}</td>
+        <td class="mono">{{ r.style_no }}</td>
+        <td>{{ r.spec }}</td>
+        <td class="mono dim">{{ r.code }}</td>
+        <td class="num">{{ r.price or '—' }}</td>
+        <td class="num">{{ r.stock }}</td>
+        <td class="mid">
+          {% if r.fleece %}<span class="tag blue">加绒</span>{% else %}<span class="tag">常规</span>{% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <div class="foot">
+    <span>共 {{ rows|length }} 行</span>
+    <span class="dim">·</span>
+    <span class="dim">编码规则 &lt;前缀&gt;-&lt;款号&gt;-&lt;厚|绒&gt;-&lt;颜色&gt;-&lt;尺码&gt;</span>
+  </div>
+  {% else %}
+  <div class="empty">还没有可展开的 SKU。先在「需求清单」里登记颜色和尺码。</div>
+  {% endif %}
+</div>
+{% endblock %}

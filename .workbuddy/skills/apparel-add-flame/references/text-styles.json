@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "provenance": "C:\\Users\\Administrator\\.codex\\skills\\apparel-main-image-design\\references\\flame-bundles.json",
+  "evidence": "Copied from existing measured style configuration; source PSD not remeasured in this task. Image layers intentionally excluded.",
+  "styles": [
+    {
+      "id": "F02",
+      "name": "宽火圈＋绒面＋双行字",
+      "ppi": 72,
+      "local_size_px": [
+        404,
+        398
+      ],
+      "fixed_text": [
+        "常规",
+        "加绒可选"
+      ],
+      "text_layers": [
+        {
+          "source_layer_path": "02_火焰环与加绒标识/保暖标识01_常规（可编辑）",
+          "source_layer_id": 18,
+          "role": "flame_label",
+          "bounds_local_px": [
+            146,
+            247,
+            274,
+            308
+          ],
+          "kind": "type",
+          "requires_current_product_asset": false,
+          "text": "常规",
+          "style_runs": [
+            {
+              "characters": 3,
+              "font_postscript": "MicrosoftYaHei-Bold",
+              "font_size_pt": 78.0,
+              "fill_color": "#FFFFFF",
+              "fill_alpha": 1.0,
+              "faux_bold": false,
+              "faux_italic": true,
+              "tracking": 0,
+              "leading_pt": 136.5,
+              "auto_leading": true,
+              "horizontal_scale": 1.0,
+              "vertical_scale": 1.0
+            }
+          ],
+          "effects": [
+            {
+              "descriptor_key": "FrFX",
+              "data": {
+                "_name": "",
+                "_class": "FrFX",
+                "enab": true,
+                "present": true,
+                "showInDialog": true,
+                "Styl": {
+                  "type": "FStl",
+                  "value": "OutF"
+                },
+                "PntT": {
+                  "type": "FrFl",
+                  "value": "SClr"
+                },
+                "Md  ": {
+                  "type": "BlnM",
+                  "value": "Nrml"
+                },
+                "Opct": {
+                  "unit": "#Prc",
+                  "value": 100.0
+                },
+                "Sz  ": {
+                  "unit": "#Pxl",
+                  "value": 7.0
+                },
+                "Clr ": {
+                  "_name": "",
+                  "_class": "RGBC",
+                  "Rd  ": 173.00000488758087,
+                  "Grn ": 43.00000123679638,
+                  "Bl  ": 0.0
+                },
+                "overprint": false
+              }
+            }
+          ],
+          "source_transform_xx_xy_yx_yy_tx_ty": [
+            0.825806451612903,
+            0.0,
+            0.0,
+            0.8026315789473677,
+            861.0,
+            1014.7551141036184
+          ],
+          "transform_local_xx_xy_yx_yy_tx_ty": [
+            0.825806451612903,
+            0.0,
+            0.0,
+            0.8026315789473677,
+            141.0,
+            298.75511410361844
+          ],
+          "reference_only": true
+        },
+        {
+          "source_layer_path": "02_火焰环与加绒标识/保暖标识02_加绒可选（可编辑）",
+          "source_layer_id": 20,
+          "role": "flame_label",
+          "bounds_local_px": [
+            78,
+            319,
+            343,
+            380
+          ],
+          "kind": "type",
+          "requires_current_product_asset": false,
+          "text": "加绒可选",
+          "style_runs": [
+            {
+              "characters": 5,
+              "font_postscript": "MicrosoftYaHei-Bold",
+              "font_size_pt": 70.0,
+              "fill_color": "#FFE200",
+              "fill_alpha": 1.0,
+              "faux_bold": false,
+              "faux_italic": true,
+              "tracking": 0,
+              "leading_pt": 122.5,
+              "auto_leading": true,
+              "horizontal_scale": 1.0,
+              "vertical_scale": 1.0
+            }
+          ],
+          "effects": [
+            {
+              "descriptor_key": "FrFX",
+              "data": {
+                "_name": "",
+                "_class": "FrFX",
+                "enab": true,
+                "present": true,
+                "showInDialog": true,
+                "Styl": {
+                  "type": "FStl",
+                  "value": "OutF"
+                },
+                "PntT": {
+                  "type": "FrFl",
+                  "value": "SClr"
+                },
+                "Md  ": {
+                  "type": "BlnM",
+                  "value": "Nrml"
+                },
+                "Opct": {
+                  "unit": "#Prc",
+                  "value": 100.0
+                },
+                "Sz  ": {
+                  "unit": "#Pxl",
+                  "value": 7.0
+                },
+                "Clr ": {
+                  "_name": "",
+                  "_class": "RGBC",
+                  "Rd  ": 173.00000488758087,
+                  "Grn ": 43.00000123679638,
+                  "Bl  ": 0.0
+                },
+                "overprint": false
+              }
+            }
+          ],
+          "source_transform_xx_xy_yx_yy_tx_ty": [
+            0.936395759717315,
+            0.0,
+            0.0,
+            0.8840579710144916,
+            797.0000000000002,
+            1087.0174365942025
+          ],
+          "transform_local_xx_xy_yx_yy_tx_ty": [
+            0.936395759717315,
+            0.0,
+            0.0,
+            0.8840579710144916,
+            77.00000000000023,
+            371.01743659420254
+          ],
+          "reference_only": true
+        }
+      ],
+      "window_reference_bounds": [
+        [
+          72,
+          69,
+          332,
+          329
+        ]
+      ]
+    },
+    {
+      "id": "F04",
+      "name": "斜向火圈＋绒面＋双行字",
+      "ppi": 72,
+      "local_size_px": [
+        388,
+        382.0
+      ],
+      "fixed_text": [
+        "常规",
+        "加绒可选"
+      ],
+      "text_layers": [
+        {
+          "source_layer_path": "04_火焰与绒面材质/火焰文字01_常规（可编辑）",
+          "source_layer_id": 31,
+          "role": "flame_label",
+          "bounds_local_px": [
+            150,
+            251,
+            271,
+            308
+          ],
+          "kind": "type",
+          "requires_current_product_asset": false,
+          "text": "常规",
+          "style_runs": [
+            {
+              "characters": 3,
+              "font_postscript": "MicrosoftYaHei-Bold",
+              "font_size_pt": 68.0,
+              "fill_color": "#FFFFFF",
+              "fill_alpha": 1.0,
+              "faux_bold": false,
+              "faux_italic": true,
+              "tracking": 0,
+              "leading_pt": 119.0,
+              "auto_leading": true,
+              "horizontal_scale": 1.0,
+              "vertical_scale": 1.0
+            }
+          ],
+          "effects": [
+            {
+              "descriptor_key": "FrFX",
+              "data": {
+                "_name": "",
+                "_class": "FrFX",
+                "enab": true,
+                "present": true,
+                "showInDialog": true,
+                "Styl": {
+                  "type": "FStl",
+                  "value": "OutF"
+                },
+                "PntT": {
+                  "type": "FrFl",
+                  "value": "SClr"
+                },
+                "Md  ": {
+                  "type": "BlnM",
+                  "value": "Nrml"
+                },
+                "Opct": {
+                  "unit": "#Prc",
+                  "value": 100.0
+                },
+                "Sz  ": {
+                  "unit": "#Pxl",
+                  "value": 8.0
+                },
+                "Clr ": {
+                  "_name": "",
+                  "_class": "RGBC",
+                  "Rd  ": 167.00000524520874,
+                  "Grn ": 45.00000111758709,
+                  "Bl  ": 0.0
+                },
+                "overprint": false
+              }
+            }
+          ],
+          "source_transform_xx_xy_yx_yy_tx_ty": [
+            0.8897058823529412,
+            0.0,
+            0.0,
+            0.8507462686567172,
+            860.0,
+            978.2680736940297
+          ],
+          "transform_local_xx_xy_yx_yy_tx_ty": [
+            0.8897058823529412,
+            0.0,
+            0.0,
+            0.8507462686567172,
+            145.0,
+            299.2680736940297
+          ],
+          "reference_only": true
+        },
+        {
+          "source_layer_path": "04_火焰与绒面材质/火焰文字02_加绒可选（可编辑）",
+          "source_layer_id": 33,
+          "role": "flame_label",
+          "bounds_local_px": [
+            77,
+            314,
+            342,
+            374
+          ],
+          "kind": "type",
+          "requires_current_product_asset": false,
+          "text": "加绒可选",
+          "style_runs": [
+            {
+              "characters": 5,
+              "font_postscript": "MicrosoftYaHei-Bold",
+              "font_size_pt": 64.0,
+              "fill_color": "#FFEA00",
+              "fill_alpha": 1.0,
+              "faux_bold": false,
+              "faux_italic": true,
+              "tracking": 0,
+              "leading_pt": 112.0,
+              "auto_leading": true,
+              "horizontal_scale": 1.0,
+              "vertical_scale": 1.0
+            }
+          ],
+          "effects": [
+            {
+              "descriptor_key": "FrFX",
+              "data": {
+                "_name": "",
+                "_class": "FrFX",
+                "enab": true,
+                "present": true,
+                "showInDialog": true,
+                "Styl": {
+                  "type": "FStl",
+                  "value": "OutF"
+                },
+                "PntT": {
+                  "type": "FrFl",
+                  "value": "SClr"
+                },
+                "Md  ": {
+                  "type": "BlnM",
+                  "value": "Nrml"
+                },
+                "Opct": {
+                  "unit": "#Prc",
+                  "value": 100.0
+                },
+                "Sz  ": {
+                  "unit": "#Pxl",
+                  "value": 8.0
+                },
+                "Clr ": {
+                  "_name": "",
+                  "_class": "RGBC",
+                  "Rd  ": 167.00000524520874,
+                  "Grn ": 45.00000111758709,
+                  "Bl  ": 0.0
+                },
+                "overprint": false
+              }
+            }
+          ],
+          "source_transform_xx_xy_yx_yy_tx_ty": [
+            1.0192307692307694,
+            0.0,
+            0.0,
+            0.936507936507936,
+            792.0,
+            1043.5039682539682
+          ],
+          "transform_local_xx_xy_yx_yy_tx_ty": [
+            1.0192307692307694,
+            0.0,
+            0.0,
+            0.936507936507936,
+            77.0,
+            364.5039682539682
+          ],
+          "reference_only": true
+        }
+      ],
+      "window_reference_bounds": [
+        [
+          69,
+          64,
+          319,
+          315
+        ]
+      ]
+    }
+  ]
+}

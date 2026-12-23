@@ -1,0 +1,986 @@
+{
+ "canvas": [
+  750,
+  1000
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "99_制作规范与字体参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    19.0,
+    24.0,
+    728.0,
+    970.0
+   ]
+  },
+  {
+   "path": "98_原始JPG参考（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "04_文案（原生可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    22.0,
+    98.0,
+    690.0,
+    657.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    15.0,
+    94.0,
+    607.0,
+    661.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    -43.0,
+    94.0,
+    796.0,
+    971.0
+   ]
+  },
+  {
+   "path": "01B_小图底板（独立可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "白色背景",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "01_主图像与背景（嵌入智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ],
+   "soCanvas": "750x1000",
+   "corners": "0,0,750,0,750,1000,0,1000"
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）/字体与布局参数",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    19.0,
+    219.0,
+    728.0,
+    970.0
+   ],
+   "text": "{\"source\":\"C:/Users/Administrator/Desktop/上衣模板素材/视频图4/5色.jpg\",\"source_sha256\":\"7017c6648ba15b49a0056b1328064443d53d2693ff6cb22bc23021adbe3ae0c7\",\"spec_sha256\":\"1337c29f17fa1317cd0d9e28309f2f0c2dde78ce2649be4f8f0e54b07431274c\",\"layers\":[{\"id\":47,\"name\":\"98_原始JPG参考（隐藏）\",\"visible\":false,\"bounds\":[0,0,750,1000],\"type\":\"LayerSet\",\"layers\":[{\"id\":49,\"name\":\"原始合成JPG_仅作对照_请勿显示\",\"visible\":false,\"bounds\":[0,0,750,1000],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":10,\"name\":\"04_文案（原生可编辑）\",\"visible\":true,\"bounds\":[30,26,692,657],\"type\":\"LayerSet\",\"layers\":[{\"id\":46,\"name\":\"主标题_后半（可编辑）\",\"visible\":true,\"bounds\":[357,538,692,590],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"满足日常出行\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":52.0608329772949,\"tracking\":88,\"leading\":57.1648368835449,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":44,\"name\":\"主标题_前半（可编辑）\",\"visible\":true,\"bounds\":[62,542,341,587],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"多种颜色搭配\",\"font\":\"MicrosoftYaHei\",\"size\":43.9726791381836,\"tracking\":73,\"leading\":46.9587287902832,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":42,\"name\":\"颜色名称_5（可编辑）\",\"visible\":true,\"bounds\":[515,629,604,656],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"酒红色\",\"font\":\"SourceHanSansCN-Heavy\",\"size\":27.5510196685791,\"tracking\":109,\"leading\":29.7551021575928,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":40,\"name\":\"颜色名称_4（可编辑）\",\"visible\":true,\"bounds\":[273,628,330,654],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"黑色\",\"font\":\"SourceHanSansCN-Heavy\",\"size\":26.0802478790283,\"tracking\":230,\"leading\":28.1666679382324,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":38,\"name\":\"颜色名称_3（可编辑）\",\"visible\":true,\"bounds\":[30,630,119,657],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"花灰色\",\"font\":\"SourceHanSansCN-Heavy\",\"size\":27.1898536682129,\"tracking\":147,\"leading\":30.4137935638428,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":36,\"name\":\"颜色名称_2（可编辑）\",\"visible\":true,\"bounds\":[393,26,456,57],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"杏色\",\"font\":\"SourceHanSansCN-Heavy\",\"size\":31.640625,\"tracking\":0,\"leading\":34.171875,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":34,\"name\":\"颜色名称_1（可编辑）\",\"visible\":true,\"bounds\":[32,26,95,56],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"紫色\",\"font\":\"SourceHanSansCN-Heavy\",\"size\":31.25,\"tracking\":64,\"leading\":33.75,\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":8,\"name\":\"03_装饰图标与底板（独立可编辑）\",\"visible\":true,\"bounds\":[0,0,750,1000],\"type\":\"LayerSet\",\"layers\":[{\"id\":32,\"name\":\"黑色外边框\",\"visible\":true,\"bounds\":[0,0,750,1000],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.NORMAL\"},{\"id\":31,\"name\":\"颜色标签底_5\",\"visible\":true,\"bounds\":[504,624,612,662],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\"},{\"id\":27,\"name\":\"颜色标签底_4\",\"visible\":true,\"bounds\":[262,624,340,662],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\"},{\"id\":23,\"name\":\"颜色标签底_3\",\"visible\":true,\"bounds\":[19,624,127,662],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\"},{\"id\":19,\"name\":\"颜色标签底_2\",\"visible\":true,\"bounds\":[385,24,463,62],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\"},{\"id\":15,\"name\":\"颜色标签底_1\",\"visible\":true,\"bounds\":[24,24,102,62],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\"}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":6,\"name\":\"02_独立图片与固定窗口\",\"visible\":true,\"bounds\":[16,64,735,971],\"type\":\"LayerSet\",\"layers\":[{\"id\":28,\"name\":\"配色05_酒红色_固定显示窗口\",\"visible\":true,\"bounds\":[502,623,735,971],\"type\":\"LayerSet\",\"layers\":[{\"id\":30,\"name\":\"配色05_酒红色_图片_双击替换\",\"visible\":true,\"bounds\":[502,623,735,971],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":24,\"name\":\"配色04_黑色_固定显示窗口\",\"visible\":true,\"bounds\":[256,623,495,971],\"type\":\"LayerSet\",\"layers\":[{\"id\":26,\"name\":\"配色04_黑色_图片_双击替换\",\"visible\":true,\"bounds\":[256,623,495,971],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":20,\"name\":\"配色03_花灰色_固定显示窗口\",\"visible\":true,\"bounds\":[16,623,249,971],\"type\":\"LayerSet\",\"layers\":[{\"id\":22,\"name\":\"配色03_花灰色_图片_双击替换\",\"visible\":true,\"bounds\":[16,623,249,971],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":16,\"name\":\"配色02_杏色_固定显示窗口\",\"visible\":true,\"bounds\":[386,64,734,478],\"type\":\"LayerSet\",\"layers\":[{\"id\":18,\"name\":\"配色02_杏色_图片_双击替换\",\"visible\":true,\"bounds\":[386,64,734,478],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":12,\"name\":\"配色01_紫色_固定显示窗口\",\"visible\":true,\"bounds\":[16,64,366,478],\"type\":\"LayerSet\",\"layers\":[{\"id\":14,\"name\":\"配色01_紫色_图片_双击替换\",\"visible\":true,\"bounds\":[16,64,366,478],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":4,\"name\":\"01B_小图底板（独立可编辑）\",\"visible\":true,\"bounds\":[0,0,0,0],\"type\":\"LayerSet\",\"layers\":[],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":3,\"name\":\"01_主图像与背景（嵌入智能对象）\",\"visible\":true,\"bounds\":[0,0,750,1000],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"spec\":{\"n\":27,\"role\":\"video\",\"stem\":\"5色\",\"group\":\"5色\",\"source\":\"C:/Users/Administrator/Desktop/上衣模板素材/视频图4/5色.jpg\",\"width\":750,\"height\":1000,\"photograph\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-photograph.png\",\"elements\":[{\"type\":\"window\",\"name\":\"配色01_紫色\",\"box\":[16,64,366,478],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-配色01_紫色.png\",\"fit\":\"cover\",\"test_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/assets/视频图4/5色/checker-00.png\"},{\"type\":\"shape\",\"name\":\"颜色标签底_1\",\"box\":[24,24,102,62],\"color\":[224,182,10],\"radius\":null},{\"type\":\"text\",\"name\":\"颜色名称_1\",\"text\":\"紫色\",\"box\":[32,26,95,56],\"preferred_font\":\"SourceHanSansCN-Heavy\",\"color\":[0,0,0],\"leading\":1.08,\"align\":\"center\",\"match_width\":true},{\"type\":\"window\",\"name\":\"配色02_杏色\",\"box\":[386,64,734,478],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-配色02_杏色.png\",\"fit\":\"cover\",\"test_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/assets/视频图4/5色/checker-03.png\"},{\"type\":\"shape\",\"name\":\"颜色标签底_2\",\"box\":[385,24,463,62],\"color\":[224,182,10],\"radius\":null},{\"type\":\"text\",\"name\":\"颜色名称_2\",\"text\":\"杏色\",\"box\":[393,26,456,57],\"preferred_font\":\"SourceHanSansCN-Heavy\",\"color\":[0,0,0],\"leading\":1.08,\"align\":\"center\",\"match_width\":true},{\"type\":\"window\",\"name\":\"配色03_花灰色\",\"box\":[16,623,249,971],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-配色03_花灰色.png\",\"fit\":\"cover\",\"test_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/assets/视频图4/5色/checker-06.png\"},{\"type\":\"shape\",\"name\":\"颜色标签底_3\",\"box\":[19,624,127,662],\"color\":[224,182,10],\"radius\":null},{\"type\":\"text\",\"name\":\"颜色名称_3\",\"text\":\"花灰色\",\"box\":[30,629,119,657],\"preferred_font\":\"SourceHanSansCN-Heavy\",\"color\":[0,0,0],\"leading\":1.08,\"align\":\"center\",\"match_width\":true},{\"type\":\"window\",\"name\":\"配色04_黑色\",\"box\":[256,623,495,971],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-配色04_黑色.png\",\"fit\":\"cover\",\"test_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/assets/视频图4/5色/checker-09.png\"},{\"type\":\"shape\",\"name\":\"颜色标签底_4\",\"box\":[262,624,340,662],\"color\":[224,182,10],\"radius\":null},{\"type\":\"text\",\"name\":\"颜色名称_4\",\"text\":\"黑色\",\"box\":[273,628,330,654],\"preferred_font\":\"SourceHanSansCN-Heavy\",\"color\":[0,0,0],\"leading\":1.08,\"align\":\"center\",\"match_width\":true},{\"type\":\"window\",\"name\":\"配色05_酒红色\",\"box\":[502,623,735,971],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-配色05_酒红色.png\",\"fit\":\"cover\",\"test_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/assets/视频图4/5色/checker-12.png\"},{\"type\":\"shape\",\"name\":\"颜色标签底_5\",\"box\":[504,624,612,662],\"color\":[224,182,10],\"radius\":null},{\"type\":\"text\",\"name\":\"颜色名称_5\",\"text\":\"酒红色\",\"box\":[515,629,604,656],\"preferred_font\":\"SourceHanSansCN-Heavy\",\"color\":[0,0,0],\"leading\":1.08,\"align\":\"center\",\"match_width\":true},{\"type\":\"shape\",\"name\":\"黑色外边框\",\"box\":[0,0,750,1000],\"borderOnly\":true,\"border\":{\"width\":4,\"color\":[0,0,0]},\"color\":[0,0,0]},{\"type\":\"text\",\"name\":\"主标题_前半\",\"text\":\"多种颜色搭配\",\"box\":[62,543,341,586],\"preferred_font\":\"MicrosoftYaHei\",\"color\":[0,0,0],\"match_width\":true},{\"type\":\"text\",\"name\":\"主标题_后半\",\"text\":\"满足日常出行\",\"box\":[357,538,692,589],\"preferred_font\":\"MicrosoftYaHei-Bold\",\"color\":[0,0,0],\"match_width\":true}],\"source_sha256\":\"7017c6648ba15b49a0056b1328064443d53d2693ff6cb22bc23021adbe3ae0c7\",\"folder\":\"视频图4\",\"key\":\"视频图4__5色\",\"photograph_sha256\":\"df1653a5b83c3aef2c7f10247b19f96e319b5940894bcf87418a4d01ff8bd17e\",\"spec_sha256\":\"1337c29f17fa1317cd0d9e28309f2f0c2dde78ce2649be4f8f0e54b07431274c\",\"stage_dir\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/stage/视频图4\",\"output_dir\":\"C:/Users/Administrator/Desktop/上衣模板素材/视频图4\"}}",
+   "font": "ArialMT",
+   "size": "8",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）/使用说明与素材边界",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    20.0,
+    24.0,
+    525.0,
+    142.0
+   ],
+   "text": "分层重建模板 / 视频图4__5色 / 750×1000px / 72 PPI\n文字为原生可编辑图层；主图、辅图和图标为嵌入式智能对象。\n小图只替换/移动/缩放窗口内的图片，外层显示蒙版与边框固定。\n照片来自原合成JPG可见像素；被原图文覆盖的相机原始像素不可恢复。\n极小英文按既有授权改为自然中性英文；中文保留。\n原始JPG隐藏仅作对照，不参与显示。字体、字号、字距、边界与源SHA记录在下一隐藏文字层。",
+   "font": "MicrosoftYaHei",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "98_原始JPG参考（隐藏）/原始合成JPG_仅作对照_请勿显示",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ],
+   "soCanvas": "750x1000",
+   "corners": "0,0,750,0,750,1000,0,1000"
+  },
+  {
+   "path": "04_文案（原生可编辑）/主标题_后半（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    355.0,
+    518.0,
+    690.0,
+    570.0
+   ],
+   "text": "满足日常出行",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "52.06",
+   "track": "88",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/主标题_前半（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    60.0,
+    522.0,
+    339.0,
+    567.0
+   ],
+   "text": "多种颜色搭配",
+   "font": "MicrosoftYaHei",
+   "size": "43.97",
+   "track": "73",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_5（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    510.0,
+    630.0,
+    596.0,
+    657.0
+   ],
+   "text": "月光白",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "27.55",
+   "track": "109",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_4（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    264.0,
+    630.0,
+    354.0,
+    656.0
+   ],
+   "text": "雅杏色",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "26.08",
+   "track": "230",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_6（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    509.0,
+    98.0,
+    567.0,
+    124.0
+   ],
+   "text": "橙色",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "27.19",
+   "track": "147",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_3（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    24.0,
+    631.0,
+    112.0,
+    656.0
+   ],
+   "text": "曜石黑",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "27.19",
+   "track": "147",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_2（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    264.0,
+    101.0,
+    346.0,
+    127.0
+   ],
+   "text": "浅咖色",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "31.64",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_1（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    22.0,
+    100.0,
+    106.0,
+    126.0
+   ],
+   "text": "陨石灰",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "31.25",
+   "track": "64",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/颜色标签底_5",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    501.0,
+    623.0,
+    607.0,
+    661.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/颜色标签底_4",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    258.0,
+    623.0,
+    368.0,
+    661.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/颜色标签底_6",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    499.0,
+    94.0,
+    577.0,
+    132.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/颜色标签底_3",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    15.0,
+    623.0,
+    123.0,
+    661.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/颜色标签底_2",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    257.0,
+    94.0,
+    363.0,
+    132.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/颜色标签底_1",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    15.0,
+    94.0,
+    123.0,
+    132.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色05_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    445.0,
+    94.0,
+    796.0,
+    442.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色01_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    207.0,
+    94.0,
+    549.0,
+    442.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色02_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    -41.0,
+    94.0,
+    310.0,
+    442.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色03_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    443.0,
+    623.0,
+    794.0,
+    971.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色04_黑色_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    205.0,
+    623.0,
+    547.0,
+    971.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色06_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    -43.0,
+    623.0,
+    308.0,
+    971.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色05_固定显示窗口/配色05_酒红色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    445.0,
+    94.0,
+    796.0,
+    442.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "445,94,796,94,796,442,445,442"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色01_固定显示窗口/配色04_黑色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    207.0,
+    94.0,
+    549.0,
+    442.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "207,94,549,94,549,442,207,442"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色02_固定显示窗口/配色03_花灰色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    -41.0,
+    94.0,
+    310.0,
+    442.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "-41,94,310,94,310,442,-41,442"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色03_固定显示窗口/配色05_酒红色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    443.0,
+    623.0,
+    794.0,
+    971.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "443,623,794,623,794,971,443,971"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色04_黑色_固定显示窗口/配色04_黑色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    205.0,
+    623.0,
+    547.0,
+    971.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "205,623,547,623,547,971,205,971"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色06_固定显示窗口/配色03_花灰色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    -43.0,
+    623.0,
+    308.0,
+    971.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "-43,623,308,623,308,971,-43,971"
+  }
+ ],
+ "sets": [
+  {
+   "path": "99_制作规范与字体参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    19.0,
+    24.0,
+    728.0,
+    970.0
+   ]
+  },
+  {
+   "path": "98_原始JPG参考（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "04_文案（原生可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    22.0,
+    98.0,
+    690.0,
+    657.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    15.0,
+    94.0,
+    607.0,
+    661.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    -43.0,
+    94.0,
+    796.0,
+    971.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色05_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    445.0,
+    94.0,
+    796.0,
+    442.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色01_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    207.0,
+    94.0,
+    549.0,
+    442.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色02_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    -41.0,
+    94.0,
+    310.0,
+    442.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色03_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    443.0,
+    623.0,
+    794.0,
+    971.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色04_黑色_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    205.0,
+    623.0,
+    547.0,
+    971.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色06_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    -43.0,
+    623.0,
+    308.0,
+    971.0
+   ]
+  },
+  {
+   "path": "01B_小图底板（独立可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "99_制作规范与字体参数（隐藏）/字体与布局参数",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    19.0,
+    219.0,
+    728.0,
+    970.0
+   ],
+   "text": "{\"source\":\"C:/Users/Administrator/Desktop/上衣模板素材/视频图4/5色.jpg\",\"source_sha256\":\"7017c6648ba15b49a0056b1328064443d53d2693ff6cb22bc23021adbe3ae0c7\",\"spec_sha256\":\"1337c29f17fa1317cd0d9e28309f2f0c2dde78ce2649be4f8f0e54b07431274c\",\"layers\":[{\"id\":47,\"name\":\"98_原始JPG参考（隐藏）\",\"visible\":false,\"bounds\":[0,0,750,1000],\"type\":\"LayerSet\",\"layers\":[{\"id\":49,\"name\":\"原始合成JPG_仅作对照_请勿显示\",\"visible\":false,\"bounds\":[0,0,750,1000],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":10,\"name\":\"04_文案（原生可编辑）\",\"visible\":true,\"bounds\":[30,26,692,657],\"type\":\"LayerSet\",\"layers\":[{\"id\":46,\"name\":\"主标题_后半（可编辑）\",\"visible\":true,\"bounds\":[357,538,692,590],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"满足日常出行\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":52.0608329772949,\"tracking\":88,\"leading\":57.1648368835449,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":44,\"name\":\"主标题_前半（可编辑）\",\"visible\":true,\"bounds\":[62,542,341,587],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"多种颜色搭配\",\"font\":\"MicrosoftYaHei\",\"size\":43.9726791381836,\"tracking\":73,\"leading\":46.9587287902832,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":42,\"name\":\"颜色名称_5（可编辑）\",\"visible\":true,\"bounds\":[515,629,604,656],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"酒红色\",\"font\":\"SourceHanSansCN-Heavy\",\"size\":27.5510196685791,\"tracking\":109,\"leading\":29.7551021575928,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":40,\"name\":\"颜色名称_4（可编辑）\",\"visible\":true,\"bounds\":[273,628,330,654],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"黑色\",\"font\":\"SourceHanSansCN-Heavy\",\"size\":26.0802478790283,\"tracking\":230,\"leading\":28.1666679382324,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":38,\"name\":\"颜色名称_3（可编辑）\",\"visible\":true,\"bounds\":[30,630,119,657],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"花灰色\",\"font\":\"SourceHanSansCN-Heavy\",\"size\":27.1898536682129,\"tracking\":147,\"leading\":30.4137935638428,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":36,\"name\":\"颜色名称_2（可编辑）\",\"visible\":true,\"bounds\":[393,26,456,57],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"杏色\",\"font\":\"SourceHanSansCN-Heavy\",\"size\":31.640625,\"tracking\":0,\"leading\":34.171875,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":34,\"name\":\"颜色名称_1（可编辑）\",\"visible\":true,\"bounds\":[32,26,95,56],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"紫色\",\"font\":\"SourceHanSansCN-Heavy\",\"size\":31.25,\"tracking\":64,\"leading\":33.75,\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":8,\"name\":\"03_装饰图标与底板（独立可编辑）\",\"visible\":true,\"bounds\":[0,0,750,1000],\"type\":\"LayerSet\",\"layers\":[{\"id\":32,\"name\":\"黑色外边框\",\"visible\":true,\"bounds\":[0,0,750,1000],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.NORMAL\"},{\"id\":31,\"name\":\"颜色标签底_5\",\"visible\":true,\"bounds\":[504,624,612,662],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\"},{\"id\":27,\"name\":\"颜色标签底_4\",\"visible\":true,\"bounds\":[262,624,340,662],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\"},{\"id\":23,\"name\":\"颜色标签底_3\",\"visible\":true,\"bounds\":[19,624,127,662],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\"},{\"id\":19,\"name\":\"颜色标签底_2\",\"visible\":true,\"bounds\":[385,24,463,62],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\"},{\"id\":15,\"name\":\"颜色标签底_1\",\"visible\":true,\"bounds\":[24,24,102,62],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\"}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":6,\"name\":\"02_独立图片与固定窗口\",\"visible\":true,\"bounds\":[16,64,735,971],\"type\":\"LayerSet\",\"layers\":[{\"id\":28,\"name\":\"配色05_酒红色_固定显示窗口\",\"visible\":true,\"bounds\":[502,623,735,971],\"type\":\"LayerSet\",\"layers\":[{\"id\":30,\"name\":\"配色05_酒红色_图片_双击替换\",\"visible\":true,\"bounds\":[502,623,735,971],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":24,\"name\":\"配色04_黑色_固定显示窗口\",\"visible\":true,\"bounds\":[256,623,495,971],\"type\":\"LayerSet\",\"layers\":[{\"id\":26,\"name\":\"配色04_黑色_图片_双击替换\",\"visible\":true,\"bounds\":[256,623,495,971],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":20,\"name\":\"配色03_花灰色_固定显示窗口\",\"visible\":true,\"bounds\":[16,623,249,971],\"type\":\"LayerSet\",\"layers\":[{\"id\":22,\"name\":\"配色03_花灰色_图片_双击替换\",\"visible\":true,\"bounds\":[16,623,249,971],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":16,\"name\":\"配色02_杏色_固定显示窗口\",\"visible\":true,\"bounds\":[386,64,734,478],\"type\":\"LayerSet\",\"layers\":[{\"id\":18,\"name\":\"配色02_杏色_图片_双击替换\",\"visible\":true,\"bounds\":[386,64,734,478],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":12,\"name\":\"配色01_紫色_固定显示窗口\",\"visible\":true,\"bounds\":[16,64,366,478],\"type\":\"LayerSet\",\"layers\":[{\"id\":14,\"name\":\"配色01_紫色_图片_双击替换\",\"visible\":true,\"bounds\":[16,64,366,478],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":4,\"name\":\"01B_小图底板（独立可编辑）\",\"visible\":true,\"bounds\":[0,0,0,0],\"type\":\"LayerSet\",\"layers\":[],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":3,\"name\":\"01_主图像与背景（嵌入智能对象）\",\"visible\":true,\"bounds\":[0,0,750,1000],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"spec\":{\"n\":27,\"role\":\"video\",\"stem\":\"5色\",\"group\":\"5色\",\"source\":\"C:/Users/Administrator/Desktop/上衣模板素材/视频图4/5色.jpg\",\"width\":750,\"height\":1000,\"photograph\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-photograph.png\",\"elements\":[{\"type\":\"window\",\"name\":\"配色01_紫色\",\"box\":[16,64,366,478],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-配色01_紫色.png\",\"fit\":\"cover\",\"test_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/assets/视频图4/5色/checker-00.png\"},{\"type\":\"shape\",\"name\":\"颜色标签底_1\",\"box\":[24,24,102,62],\"color\":[224,182,10],\"radius\":null},{\"type\":\"text\",\"name\":\"颜色名称_1\",\"text\":\"紫色\",\"box\":[32,26,95,56],\"preferred_font\":\"SourceHanSansCN-Heavy\",\"color\":[0,0,0],\"leading\":1.08,\"align\":\"center\",\"match_width\":true},{\"type\":\"window\",\"name\":\"配色02_杏色\",\"box\":[386,64,734,478],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-配色02_杏色.png\",\"fit\":\"cover\",\"test_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/assets/视频图4/5色/checker-03.png\"},{\"type\":\"shape\",\"name\":\"颜色标签底_2\",\"box\":[385,24,463,62],\"color\":[224,182,10],\"radius\":null},{\"type\":\"text\",\"name\":\"颜色名称_2\",\"text\":\"杏色\",\"box\":[393,26,456,57],\"preferred_font\":\"SourceHanSansCN-Heavy\",\"color\":[0,0,0],\"leading\":1.08,\"align\":\"center\",\"match_width\":true},{\"type\":\"window\",\"name\":\"配色03_花灰色\",\"box\":[16,623,249,971],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-配色03_花灰色.png\",\"fit\":\"cover\",\"test_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/assets/视频图4/5色/checker-06.png\"},{\"type\":\"shape\",\"name\":\"颜色标签底_3\",\"box\":[19,624,127,662],\"color\":[224,182,10],\"radius\":null},{\"type\":\"text\",\"name\":\"颜色名称_3\",\"text\":\"花灰色\",\"box\":[30,629,119,657],\"preferred_font\":\"SourceHanSansCN-Heavy\",\"color\":[0,0,0],\"leading\":1.08,\"align\":\"center\",\"match_width\":true},{\"type\":\"window\",\"name\":\"配色04_黑色\",\"box\":[256,623,495,971],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-配色04_黑色.png\",\"fit\":\"cover\",\"test_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/assets/视频图4/5色/checker-09.png\"},{\"type\":\"shape\",\"name\":\"颜色标签底_4\",\"box\":[262,624,340,662],\"color\":[224,182,10],\"radius\":null},{\"type\":\"text\",\"name\":\"颜色名称_4\",\"text\":\"黑色\",\"box\":[273,628,330,654],\"preferred_font\":\"SourceHanSansCN-Heavy\",\"color\":[0,0,0],\"leading\":1.08,\"align\":\"center\",\"match_width\":true},{\"type\":\"window\",\"name\":\"配色05_酒红色\",\"box\":[502,623,735,971],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/colors-assets/5色-配色05_酒红色.png\",\"fit\":\"cover\",\"test_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/assets/视频图4/5色/checker-12.png\"},{\"type\":\"shape\",\"name\":\"颜色标签底_5\",\"box\":[504,624,612,662],\"color\":[224,182,10],\"radius\":null},{\"type\":\"text\",\"name\":\"颜色名称_5\",\"text\":\"酒红色\",\"box\":[515,629,604,656],\"preferred_font\":\"SourceHanSansCN-Heavy\",\"color\":[0,0,0],\"leading\":1.08,\"align\":\"center\",\"match_width\":true},{\"type\":\"shape\",\"name\":\"黑色外边框\",\"box\":[0,0,750,1000],\"borderOnly\":true,\"border\":{\"width\":4,\"color\":[0,0,0]},\"color\":[0,0,0]},{\"type\":\"text\",\"name\":\"主标题_前半\",\"text\":\"多种颜色搭配\",\"box\":[62,543,341,586],\"preferred_font\":\"MicrosoftYaHei\",\"color\":[0,0,0],\"match_width\":true},{\"type\":\"text\",\"name\":\"主标题_后半\",\"text\":\"满足日常出行\",\"box\":[357,538,692,589],\"preferred_font\":\"MicrosoftYaHei-Bold\",\"color\":[0,0,0],\"match_width\":true}],\"source_sha256\":\"7017c6648ba15b49a0056b1328064443d53d2693ff6cb22bc23021adbe3ae0c7\",\"folder\":\"视频图4\",\"key\":\"视频图4__5色\",\"photograph_sha256\":\"df1653a5b83c3aef2c7f10247b19f96e319b5940894bcf87418a4d01ff8bd17e\",\"spec_sha256\":\"1337c29f17fa1317cd0d9e28309f2f0c2dde78ce2649be4f8f0e54b07431274c\",\"stage_dir\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-layered-20261029/stage/视频图4\",\"output_dir\":\"C:/Users/Administrator/Desktop/上衣模板素材/视频图4\"}}",
+   "font": "ArialMT",
+   "size": "8",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）/使用说明与素材边界",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    20.0,
+    24.0,
+    525.0,
+    142.0
+   ],
+   "text": "分层重建模板 / 视频图4__5色 / 750×1000px / 72 PPI\n文字为原生可编辑图层；主图、辅图和图标为嵌入式智能对象。\n小图只替换/移动/缩放窗口内的图片，外层显示蒙版与边框固定。\n照片来自原合成JPG可见像素；被原图文覆盖的相机原始像素不可恢复。\n极小英文按既有授权改为自然中性英文；中文保留。\n原始JPG隐藏仅作对照，不参与显示。字体、字号、字距、边界与源SHA记录在下一隐藏文字层。",
+   "font": "MicrosoftYaHei",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/主标题_后半（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    355.0,
+    518.0,
+    690.0,
+    570.0
+   ],
+   "text": "满足日常出行",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "52.06",
+   "track": "88",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/主标题_前半（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    60.0,
+    522.0,
+    339.0,
+    567.0
+   ],
+   "text": "多种颜色搭配",
+   "font": "MicrosoftYaHei",
+   "size": "43.97",
+   "track": "73",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_5（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    510.0,
+    630.0,
+    596.0,
+    657.0
+   ],
+   "text": "月光白",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "27.55",
+   "track": "109",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_4（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    264.0,
+    630.0,
+    354.0,
+    656.0
+   ],
+   "text": "雅杏色",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "26.08",
+   "track": "230",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_6（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    509.0,
+    98.0,
+    567.0,
+    124.0
+   ],
+   "text": "橙色",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "27.19",
+   "track": "147",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_3（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    24.0,
+    631.0,
+    112.0,
+    656.0
+   ],
+   "text": "曜石黑",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "27.19",
+   "track": "147",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_2（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    264.0,
+    101.0,
+    346.0,
+    127.0
+   ],
+   "text": "浅咖色",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "31.64",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/颜色名称_1（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    22.0,
+    100.0,
+    106.0,
+    126.0
+   ],
+   "text": "陨石灰",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "31.25",
+   "track": "64",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "01_主图像与背景（嵌入智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ],
+   "soCanvas": "750x1000",
+   "corners": "0,0,750,0,750,1000,0,1000"
+  },
+  {
+   "path": "98_原始JPG参考（隐藏）/原始合成JPG_仅作对照_请勿显示",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ],
+   "soCanvas": "750x1000",
+   "corners": "0,0,750,0,750,1000,0,1000"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色05_固定显示窗口/配色05_酒红色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    445.0,
+    94.0,
+    796.0,
+    442.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "445,94,796,94,796,442,445,442"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色01_固定显示窗口/配色04_黑色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    207.0,
+    94.0,
+    549.0,
+    442.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "207,94,549,94,549,442,207,442"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色02_固定显示窗口/配色03_花灰色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    -41.0,
+    94.0,
+    310.0,
+    442.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "-41,94,310,94,310,442,-41,442"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色03_固定显示窗口/配色05_酒红色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    443.0,
+    623.0,
+    794.0,
+    971.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "443,623,794,623,794,971,443,971"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色04_黑色_固定显示窗口/配色04_黑色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    205.0,
+    623.0,
+    547.0,
+    971.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "205,623,547,623,547,971,205,971"
+  },
+  {
+   "path": "02_独立图片与固定窗口/配色06_固定显示窗口/配色03_花灰色_图片_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    -43.0,
+    623.0,
+    308.0,
+    971.0
+   ],
+   "soCanvas": "1536x1536",
+   "corners": "-43,623,308,623,308,971,-43,971"
+  }
+ ],
+ "doc_name": "6色.psd",
+ "master": "G:/3.PS模板/AI模板/psd母版/上衣模板/视频图4/6色.psd"
+}

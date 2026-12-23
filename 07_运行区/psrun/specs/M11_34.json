@@ -1,0 +1,699 @@
+{
+ "canvas": [
+  1200,
+  1600
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    844.0,
+    354.0
+   ]
+  },
+  {
+   "path": "01_可编辑中文标题",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    801.0,
+    407.0,
+    1114.0,
+    870.0
+   ]
+  },
+  {
+   "path": "02_可编辑英文",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    735.0,
+    426.0,
+    1099.0,
+    902.0
+   ]
+  },
+  {
+   "path": "03_装饰斜线",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    857.0,
+    424.0,
+    1105.0,
+    903.0
+   ]
+  },
+  {
+   "path": "04_圆形细节图（替换智能对象）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    739.0,
+    914.0,
+    1119.0,
+    1294.0
+   ]
+  },
+  {
+   "path": "05_主商品（替换智能对象）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "06_摄影背景",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "99_原图参考（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "背景",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "00_制作规范与字体参数（隐藏）/注释_先读PS制作规则_字号与分层",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    844.0,
+    354.0
+   ],
+   "text": "PS制作规则 2026-10-09-r2\n仅缩放组内图片；固定窗口蒙版和边框/火焰分离。\n小图等比铺满，服装视觉居中。字体字号不变，字数减少可增加字间距。\n完整原图保留于智能对象；同色细节优先。\n源字体参数（Pt/PPI/原变换）:\n标题04_古（可编辑） | DengXian-Light | 141pt | 72ppi | {\"xx\":1.056,\"xy\":0,\"yx\":0,\"yy\":1.0763358778626}\n标题03_复（可编辑） | DengXian-Light | 141pt | 72ppi | {\"xx\":1.0748031496063,\"xy\":0,\"yx\":0,\"yy\":1.08461538461538}\n标题02_刀（可编辑） | MicrosoftYaHei-Bold | 123pt | 72ppi | {\"xx\":1.16517857142857,\"xy\":0,\"yx\":0,\"yy\":1.11818181818182}\n标题01_弯（可编辑） | MicrosoftYaHei-Bold | 138pt | 72ppi | {\"xx\":0.98161764705882,\"xy\":0,\"yx\":0,\"yy\":1.04545454545454}\n英文_竖排三列（可编辑） | TimesNewRomanPS-BoldMT | 10pt | 72ppi | {\"xx\":0,\"xy\":0.88184438040346,\"yx\":-1.10714285714286,\"yy\":0}\n英文_WINTER（可编辑） | TimesNewRomanPS-BoldMT | 24pt | 72ppi | {\"xx\":0.96330275229358,\"xy\":0,\"yx\":0,\"yy\":1.21875}\n英文_TREND（可编辑） | TimesNewRomanPS-BoldMT | 24pt | 72ppi | {\"xx\":1.12903225806452,\"xy\":0,\"yx\":0,\"yy\":1.21875}",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑中文标题/标题04_古（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    981.0,
+    728.0,
+    1113.0,
+    870.0
+   ],
+   "text": "古",
+   "font": "DengXian-Light",
+   "size": "141",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑中文标题/标题03_复（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    978.0,
+    569.0,
+    1114.0,
+    711.0
+   ],
+   "text": "复",
+   "font": "DengXian-Light",
+   "size": "141",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑中文标题/标题02_刀（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    801.0,
+    586.0,
+    932.0,
+    708.0
+   ],
+   "text": "刀",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "123",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑中文标题/标题01_弯（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    801.0,
+    407.0,
+    934.0,
+    545.0
+   ],
+   "text": "弯",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "138",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_可编辑英文/英文_竖排三列（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    735.0,
+    426.0,
+    782.0,
+    733.0
+   ],
+   "text": "EVERY PAIR OF FASHIONABLE PANTS IS THESOUL\nOUTPUT OF DESIGNERSWHICH MAKES\nEVERYONE FEEL VERY STYLISH",
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": "10",
+   "track": "240",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_可编辑英文/英文_WINTER（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    995.0,
+    883.0,
+    1099.0,
+    902.0
+   ],
+   "text": "WINTER",
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": "24",
+   "track": "65",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_可编辑英文/英文_TREND（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    817.0,
+    731.0,
+    922.0,
+    750.0
+   ],
+   "text": "TREND",
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": "24",
+   "track": "100",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_装饰斜线/装饰斜线02（矢量）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    857.0,
+    790.0,
+    944.0,
+    903.0
+   ]
+  },
+  {
+   "path": "03_装饰斜线/装饰斜线01（矢量）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    1019.0,
+    424.0,
+    1105.0,
+    538.0
+   ]
+  },
+  {
+   "path": "04_圆形细节图（替换智能对象）/圆形细节_黑色边框（矢量）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    739.0,
+    914.0,
+    1119.0,
+    1294.0
+   ]
+  },
+  {
+   "path": "04_圆形细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_圆形细节_替换智能对象",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    742.0,
+    917.0,
+    1116.0,
+    1291.0
+   ]
+  },
+  {
+   "path": "04_圆形细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_圆形细节_替换智能对象/圆形细节_替换智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    742.0,
+    917.0,
+    1116.0,
+    1291.0
+   ],
+   "soCanvas": "253x253",
+   "corners": "739,914,1119,914,1119,1294,739,1294"
+  },
+  {
+   "path": "05_主商品（替换智能对象）/主商品_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "06_摄影背景/摄影背景_替换智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "99_原图参考（隐藏）/原图参考_独立智能对象（隐藏）",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ],
+   "soErr": "错误: 发生了常规 Photoshop 错误。该功能可能无法在这个版本的 Photoshop 中使用。\n- 命令\"选择\"当前不可用。",
+   "corners": "0,0,1200,0,1200,1200,0,1200"
+  }
+ ],
+ "sets": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    844.0,
+    354.0
+   ]
+  },
+  {
+   "path": "01_可编辑中文标题",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    801.0,
+    407.0,
+    1114.0,
+    870.0
+   ]
+  },
+  {
+   "path": "02_可编辑英文",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    735.0,
+    426.0,
+    1099.0,
+    902.0
+   ]
+  },
+  {
+   "path": "03_装饰斜线",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    857.0,
+    424.0,
+    1105.0,
+    903.0
+   ]
+  },
+  {
+   "path": "04_圆形细节图（替换智能对象）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    739.0,
+    914.0,
+    1119.0,
+    1294.0
+   ]
+  },
+  {
+   "path": "04_圆形细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_圆形细节_替换智能对象",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    742.0,
+    917.0,
+    1116.0,
+    1291.0
+   ]
+  },
+  {
+   "path": "05_主商品（替换智能对象）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "06_摄影背景",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "99_原图参考（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）/注释_先读PS制作规则_字号与分层",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    844.0,
+    354.0
+   ],
+   "text": "PS制作规则 2026-10-09-r2\n仅缩放组内图片；固定窗口蒙版和边框/火焰分离。\n小图等比铺满，服装视觉居中。字体字号不变，字数减少可增加字间距。\n完整原图保留于智能对象；同色细节优先。\n源字体参数（Pt/PPI/原变换）:\n标题04_古（可编辑） | DengXian-Light | 141pt | 72ppi | {\"xx\":1.056,\"xy\":0,\"yx\":0,\"yy\":1.0763358778626}\n标题03_复（可编辑） | DengXian-Light | 141pt | 72ppi | {\"xx\":1.0748031496063,\"xy\":0,\"yx\":0,\"yy\":1.08461538461538}\n标题02_刀（可编辑） | MicrosoftYaHei-Bold | 123pt | 72ppi | {\"xx\":1.16517857142857,\"xy\":0,\"yx\":0,\"yy\":1.11818181818182}\n标题01_弯（可编辑） | MicrosoftYaHei-Bold | 138pt | 72ppi | {\"xx\":0.98161764705882,\"xy\":0,\"yx\":0,\"yy\":1.04545454545454}\n英文_竖排三列（可编辑） | TimesNewRomanPS-BoldMT | 10pt | 72ppi | {\"xx\":0,\"xy\":0.88184438040346,\"yx\":-1.10714285714286,\"yy\":0}\n英文_WINTER（可编辑） | TimesNewRomanPS-BoldMT | 24pt | 72ppi | {\"xx\":0.96330275229358,\"xy\":0,\"yx\":0,\"yy\":1.21875}\n英文_TREND（可编辑） | TimesNewRomanPS-BoldMT | 24pt | 72ppi | {\"xx\":1.12903225806452,\"xy\":0,\"yx\":0,\"yy\":1.21875}",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑中文标题/标题04_古（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    981.0,
+    728.0,
+    1113.0,
+    870.0
+   ],
+   "text": "古",
+   "font": "DengXian-Light",
+   "size": "141",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑中文标题/标题03_复（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    978.0,
+    569.0,
+    1114.0,
+    711.0
+   ],
+   "text": "复",
+   "font": "DengXian-Light",
+   "size": "141",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑中文标题/标题02_刀（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    801.0,
+    586.0,
+    932.0,
+    708.0
+   ],
+   "text": "刀",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "123",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑中文标题/标题01_弯（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    801.0,
+    407.0,
+    934.0,
+    545.0
+   ],
+   "text": "弯",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "138",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_可编辑英文/英文_竖排三列（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    735.0,
+    426.0,
+    782.0,
+    733.0
+   ],
+   "text": "EVERY PAIR OF FASHIONABLE PANTS IS THESOUL\nOUTPUT OF DESIGNERSWHICH MAKES\nEVERYONE FEEL VERY STYLISH",
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": "10",
+   "track": "240",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_可编辑英文/英文_WINTER（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    995.0,
+    883.0,
+    1099.0,
+    902.0
+   ],
+   "text": "WINTER",
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": "24",
+   "track": "65",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_可编辑英文/英文_TREND（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    817.0,
+    731.0,
+    922.0,
+    750.0
+   ],
+   "text": "TREND",
+   "font": "TimesNewRomanPS-BoldMT",
+   "size": "24",
+   "track": "100",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "04_圆形细节图（替换智能对象）/固定显示窗口_仅缩放组内图片_圆形细节_替换智能对象/圆形细节_替换智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    742.0,
+    917.0,
+    1116.0,
+    1291.0
+   ],
+   "soCanvas": "253x253",
+   "corners": "739,914,1119,914,1119,1294,739,1294"
+  },
+  {
+   "path": "05_主商品（替换智能对象）/主商品_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "06_摄影背景/摄影背景_替换智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "99_原图参考（隐藏）/原图参考_独立智能对象（隐藏）",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ],
+   "soErr": "错误: 发生了常规 Photoshop 错误。该功能可能无法在这个版本的 Photoshop 中使用。\n- 命令\"选择\"当前不可用。",
+   "corners": "0,0,1200,0,1200,1200,0,1200"
+  }
+ ],
+ "doc_name": "M11_34.psd",
+ "master": "D:/psrun/07_运行区/psrun/derived/M11_34.psd"
+}

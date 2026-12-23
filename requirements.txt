@@ -1,0 +1,22 @@
+# 出图引擎 + 后台服务依赖（Python 3.13）
+# 安装：pip install -r requirements.txt
+# 实测环境：C:/Users/Aaron/.workbuddy/binaries/python/envs/default（3.13.14）
+
+# —— PSD 解析与图像处理 ——
+psd-tools==1.26.0
+Pillow==13.0.0
+numpy==2.5.4
+
+# —— 表格 / Excel（定价表、需求表） ——
+openpyxl==3.1.5
+
+# —— Photoshop COM 通道（仅 Windows）——
+pywin32==312 ; sys_platform == "win32"
+
+# —— 后台服务（07_运行区/api/server.py）——
+fastapi==0.143.2
+uvicorn==0.54.0
+pydantic==2.14.1
+python-multipart==0.0.32
+
+# 前端依赖不在此文件，见 07_运行区/web-ui/package.json（用 npm ci）

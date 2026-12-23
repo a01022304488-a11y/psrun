@@ -1,0 +1,266 @@
+{
+ "canvas": [
+  750,
+  1000
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "图二",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    489.0,
+    288.0,
+    741.0,
+    817.0
+   ]
+  },
+  {
+   "path": "背景",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "图二/帅气有型 休闲百搭",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    521.0,
+    483.0,
+    707.0,
+    503.0
+   ],
+   "text": "帅气有型 休闲百搭",
+   "font": "SourceHanSansCN-Medium",
+   "size": "20.56",
+   "track": "100",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "图二/圆角矩形 530",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    506.0,
+    479.0,
+    722.0,
+    509.0
+   ]
+  },
+  {
+   "path": "图二/Every pair of fashionable pants is thesoul  output of designers",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    536.0,
+    524.0,
+    691.0,
+    542.0
+   ],
+   "text": "Every pair of fashionable pants is thesoul \noutput of designerswhich makes\n everyone feel very stylish",
+   "font": "KozGoPr6N-Regular",
+   "size": "5",
+   "track": "200",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "图二/阔腿 休闲裤",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    504.0,
+    290.0,
+    720.0,
+    468.0
+   ],
+   "text": "阔腿\n休闲裤",
+   "font": "SourceHanSansSC-Regular",
+   "size": "88.75",
+   "track": "85",
+   "just": "Justification.CENTER",
+   "color": "010101",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "图二/直筒 牛仔裤",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    501.0,
+    288.0,
+    719.0,
+    468.0
+   ],
+   "text": "直筒\n牛仔裤",
+   "font": "SourceHanSansSC-Regular",
+   "size": "88.75",
+   "track": "85",
+   "just": "Justification.CENTER",
+   "color": "010101",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "图二/圆形_双击替换小图素材",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    489.0,
+    565.0,
+    741.0,
+    817.0
+   ],
+   "soCanvas": "252x252",
+   "corners": "489,565,741,565,741,817,489,817"
+  },
+  {
+   "path": "图二/圆形_蒙版基底",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    489.0,
+    565.0,
+    741.0,
+    817.0
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "path": "图二",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    489.0,
+    288.0,
+    741.0,
+    817.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "图二/帅气有型 休闲百搭",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    521.0,
+    483.0,
+    707.0,
+    503.0
+   ],
+   "text": "帅气有型 休闲百搭",
+   "font": "SourceHanSansCN-Medium",
+   "size": "20.56",
+   "track": "100",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "图二/Every pair of fashionable pants is thesoul  output of designers",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    536.0,
+    524.0,
+    691.0,
+    542.0
+   ],
+   "text": "Every pair of fashionable pants is thesoul \noutput of designerswhich makes\n everyone feel very stylish",
+   "font": "KozGoPr6N-Regular",
+   "size": "5",
+   "track": "200",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "图二/阔腿 休闲裤",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    504.0,
+    290.0,
+    720.0,
+    468.0
+   ],
+   "text": "阔腿\n休闲裤",
+   "font": "SourceHanSansSC-Regular",
+   "size": "88.75",
+   "track": "85",
+   "just": "Justification.CENTER",
+   "color": "010101",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "图二/直筒 牛仔裤",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    501.0,
+    288.0,
+    719.0,
+    468.0
+   ],
+   "text": "直筒\n牛仔裤",
+   "font": "SourceHanSansSC-Regular",
+   "size": "88.75",
+   "track": "85",
+   "just": "Justification.CENTER",
+   "color": "010101",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "图二/圆形_双击替换小图素材",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    489.0,
+    565.0,
+    741.0,
+    817.0
+   ],
+   "soCanvas": "252x252",
+   "corners": "489,565,741,565,741,817,489,817"
+  }
+ ],
+ "doc_name": "视频图2默认模板.psd",
+ "master": "E:/ceshi/psd/psd母版/视频图2/视频图2默认模板.psd"
+}

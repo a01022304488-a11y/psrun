@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}操作日志 · 上架工作台{% endblock %}
+
+{% block content %}
+<div class="panel" style="display:flex;min-height:560px">
+  <div style="width:250px;border-right:1px solid var(--line);padding:6px;overflow:auto;flex:0 0 250px">
+    {% for f in files %}
+    <a class="side-item {% if f.name==cur %}on{% endif %}" href="/logs?f={{ f.name }}"
+       style="text-decoration:none" title="{{ f.name }}">
+      <span class="ico">≡</span>
+      <span style="flex:1;overflow:hidden;text-overflow:ellipsis">{{ f.name }}</span>
+      <span class="dim" style="font-size:11px">{{ f.kb }}K</span>
+    </a>
+    {% endfor %}
+    {% if not files %}<div class="empty">data/ 下还没有日志</div>{% endif %}
+  </div>
+
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column">
+    <div class="toolbar">
+      <b style="font-size:12px">{{ cur or '未选择' }}</b>
+      <div class="grow"></div>
+      <a class="btn ghost" href="/logs?f={{ cur }}">↻ 刷新</a>
+      <span class="dim" style="font-size:12px">尾部 {{ lines|length }} 行</span>
+    </div>
+    <pre style="margin:0;padding:12px;overflow:auto;flex:1;font:12px/1.65 ui-monospace,Consolas,monospace;color:#333;background:#fcfcfd">{{ lines|join('\n') }}</pre>
+  </div>
+</div>
+{% endblock %}

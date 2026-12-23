@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{% block title %}需求清单 · 上架工作台{% endblock %}
+{% block utility_css %}{% endblock %}
+{% block content %}
+<link rel="stylesheet" href="/static/listing.css">
+<div class="listing-board">
+  <header class="listing-heading">
+    <div>
+      <h1>需求清单</h1>
+      <p>{{ stat.total }} 个需求{% if stat['gen_待生成'] %} · {{ stat['gen_待生成'] }} 个待生成{% endif %}</p>
+    </div>
+    <a class="listing-button primary" href="/new" onclick="return openInTab('/new','新建需求',event)">＋ 新建需求</a>
+  </header>
+
+  <div class="listing-layout">
+    <section class="listing-panel">
+      <form class="listing-filters" method="get" aria-label="筛选需求">
+        <input type="search" name="q" value="{{ q }}" placeholder="搜索编号、档口或款号" aria-label="搜索需求">
+        <select name="status" aria-label="上架状态">
+          <option value="">全部上架状态</option>
+          {% for s in ['待上架','上架中','已发布（下架）','发布待核对','已上架'] %}
+          <option value="{{ s }}" {% if status==s %}selected{% endif %}>{{ s }}</option>
+          {% endfor %}
+        </select>
+        <select name="gen" aria-label="资料状态">
+          <option value="">全部资料状态</option>
+          {% for s in ['待生成','生成中','已生成','生成失败'] %}
+          <option value="{{ s }}" {% if gen==s %}selected{% endif %}>{{ s }}</option>
+          {% endfor %}
+        </select>
+        <button class="listing-button">筛选</button>
+        {% if q or status or gen %}<a class="listing-text-link" href="/">重置</a>{% endif %}
+      </form>
+      <div class="listing-actions">
+        <span id="selected-count">未选择</span>
+        <button type="button" id="generate-selected" class="listing-button" disabled>生成资料</button>
+        <button type="button" id="queue-selected" class="listing-button primary" disabled>加入上架队列</button>
+        <a class="listing-text-link listing-export" href="/export.csv">导出 CSV</a>
+      </div>
+      <div id="listing-message" class="listing-message" role="status" hidden></div>
+      <section id="material-batch" class="listing-generation" aria-labelledby="material-batch-title" hidden>
+        <div class="listing-generation-head">
+          <h2 id="material-batch-title">批量生成资料</h2>
+          <span id="material-completed" class="listing-generation-count"></span>
+        </div>
+        <progress id="material-progress" class="listing-generation-bar" max="1" value="0" aria-label="已完成的资料生成任务"></progress>
+        <div id="material-counts" class="listing-generation-counts" role="status">
+          <span data-count="queued"></span><span data-count="running"></span>
+          <span data-count="succeeded"></span><span data-count="failed"></span>
+        </div>
+        <details class="listing-generation-details" open>
+          <summary>逐个查看生成进度</summary>
+          <div id="material-items" class="listing-generation-items"></div>
+        </details>
+      </section>
+
+      {% if items %}
+      <div class="listing-table-wrap">
+        <table class="listing-table">
+          <thead><tr>
+            <th class="listing-check"><input type="checkbox" id="select-all" aria-label="选择全部需求"></th>
+            <th scope="col">商品</th><th scope="col">规格</th><th scope="col">售价</th>
+            <th scope="col">资料</th><th scope="col">上架状态</th><th scope="col">操作</th>
+          </tr></thead>
+          <tbody>
+            {% for p in items %}
+            <tr data-pid="{{ p.id }}" data-base-status="{{ p.status }}" data-style="{{ p.style_no }}">
+              <td class="listing-check"><input type="checkbox" class="listing-choice" value="{{ p.id }}" aria-label="选择需求 {{ p.id }}"></td>
+              <td>
+                <a class="listing-item-name" href="/p/{{ p.id }}" onclick="return openInTab('/p/{{ p.id }}','需求 #{{ p.id }}',event)">{{ p.style_no }}</a>
+                <span class="listing-muted listing-item-meta">#{{ p.id }} · {{ p.stall }}</span>
+              </td>
+              <td title="{{ p.colors|map(attribute='name')|join('、') }}">
+                {{ p.colors|length }} 色 <span class="listing-muted">· {{ p.sku_count }} SKU</span>
+              </td>
+              <td class="listing-price">
+                <span>常规 {{ '¥' ~ p.price_normal if p.price_normal is not none else '—' }}</span>
+                {% if p.price_fleece is not none %}<span class="listing-muted">加绒 ¥{{ p.price_fleece }}</span>{% endif %}
+              </td>
+              <td class="listing-material-cell">
+                <span class="listing-material" data-ready="{{ 'true' if p.gen_status=='已生成' else 'false' }}"
+                      data-state="{{ 'failed' if p.gen_status=='生成失败' else 'running' if p.gen_status=='生成中' else '' }}">{{ p.gen_status }}</span>
+                <span data-material-detail class="listing-muted listing-material-detail" hidden></span>
+              </td>
+              <td class="listing-state">
+                <span data-row-status>{{ p.status }}</span>
+                <span class="listing-muted" data-row-stage>{{ p.prog.stage if p.status == '上架中' else '' }}</span>
+              </td>
+              <td>
+                <div class="listing-row-actions">
+                  <a class="listing-text-link" href="/p/{{ p.id }}/edit" onclick="return openInTab('/p/{{ p.id }}/edit','编辑 #{{ p.id }}',event)">编辑</a>
+                  <button type="button" class="listing-text-link row-logs" aria-haspopup="dialog" aria-label="查看需求 {{ p.id }} 的上架日志">日志</button>
+                  <button type="button" class="listing-text-link row-queue" {% if p.status == '上架中' %}hidden{% endif %}>{{ '再次入队' if p.status in ['已上架', '已发布（下架）', '发布待核对'] else '入队' }}</button>
+                </div>
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="listing-empty">{{ '没有符合条件的需求' if q or status or gen else '还没有登记需求' }}</div>
+      {% endif %}
+      <div class="listing-table-footer">显示 {{ items|length }} 个需求</div>
+    </section>
+
+    <aside class="listing-panel listing-queue">
+      <header class="listing-queue-head">
+        <div><h2>上架队列</h2><p id="queue-summary">正在读取</p></div>
+        <span class="listing-capacity" id="queue-capacity" aria-label="并行槽位">— / {{ queue_limit }}</span>
+      </header>
+      <div id="queue-items" class="listing-queue-items"></div>
+      <details class="listing-history" id="queue-history" hidden>
+        <summary>最近结果<span id="queue-issue-count"></span></summary>
+        <div id="queue-history-items"></div>
+      </details>
+    </aside>
+  </div>
+
+  <dialog class="listing-logs" id="listing-logs" aria-labelledby="log-heading">
+    <header>
+      <h2 id="log-heading">上架日志</h2>
+      <button type="button" class="listing-button" id="log-close" autofocus>关闭</button>
+    </header>
+    <div class="listing-log-controls">
+      <select id="log-run" aria-label="选择上架记录"></select>
+      <button type="button" class="listing-text-link" id="log-refresh">刷新</button>
+      <button type="button" class="listing-text-link" id="log-bottom">跳到末尾</button>
+    </div>
+    <div class="listing-log-status" role="status">
+      <span id="log-stage"></span>
+      <span id="log-count" class="listing-muted"></span>
+    </div>
+    <progress id="log-progress" max="100" aria-label="当前上架进度" hidden></progress>
+    <div id="log-warning" class="listing-message warn" role="alert" hidden></div>
+    <pre id="log-lines" tabindex="0" aria-label="上架日志内容"></pre>
+  </dialog>
+</div>
+{% endblock %}
+{% block script %}
+<script src="/static/listing.js" defer></script>
+{% endblock %}

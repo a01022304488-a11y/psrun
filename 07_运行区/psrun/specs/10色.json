@@ -1,0 +1,1305 @@
+{
+ "canvas": [
+  750,
+  1000
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "99_使用说明与制作参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    20.0,
+    25.0,
+    406.0,
+    184.0
+   ]
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    30.0,
+    30.0,
+    658.0,
+    980.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    9.0,
+    174.0,
+    741.0,
+    960.0
+   ]
+  },
+  {
+   "path": "00_纯白背景（可解锁编辑）",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "99_使用说明与制作参数（隐藏）/使用说明（隐藏）",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    20.0,
+    25.0,
+    406.0,
+    184.0
+   ],
+   "text": "10色模板 / 750×1000 / 72PPI\n四列三排；最后一排不足四格时居中。\n每格一个独立嵌入智能对象，双击“颜色NN_图片”独立替换。\n外层固定显示窗口与图片分离，只缩放移动内层图片。\n黄色标签底、颜色名称、标题、边框均分别可编辑。\n灰色区域为可替换图片占位，颜色01至10为可编辑槽位编号。\n灰色占位来自现有七色模板内嵌素材，标题/色签/黑框风格沿用九色模板。\n原1至9色模板保持不变。",
+   "font": "MicrosoftYaHei",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色10_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    398.0,
+    960.0,
+    474.0,
+    980.0
+   ],
+   "text": "颜色10",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色09_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    214.0,
+    960.0,
+    289.0,
+    980.0
+   ],
+   "text": "颜色09",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色08_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    582.0,
+    686.0,
+    658.0,
+    706.0
+   ],
+   "text": "颜色08",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色07_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    398.0,
+    686.0,
+    474.0,
+    706.0
+   ],
+   "text": "颜色07",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色06_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    214.0,
+    686.0,
+    289.0,
+    706.0
+   ],
+   "text": "颜色06",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色05_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    30.0,
+    686.0,
+    105.0,
+    706.0
+   ],
+   "text": "颜色05",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色04_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    582.0,
+    412.0,
+    658.0,
+    432.0
+   ],
+   "text": "颜色04",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色03_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    398.0,
+    412.0,
+    473.0,
+    432.0
+   ],
+   "text": "颜色03",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色02_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    214.0,
+    412.0,
+    290.0,
+    432.0
+   ],
+   "text": "颜色02",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色01_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    30.0,
+    412.0,
+    106.0,
+    432.0
+   ],
+   "text": "颜色01",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/英文说明（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    286.0,
+    132.0,
+    483.0,
+    152.0
+   ],
+   "text": "MORE COLORS, MORE WAYS TO STYLE.\nEASY OUTFITS FOR EVERY DAY.",
+   "font": "ArialMT",
+   "size": "10.13",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "E0B60A",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/副标题（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    308.0,
+    97.0,
+    460.0,
+    121.0
+   ],
+   "text": "满足日常搭配",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "24.49",
+   "track": "41",
+   "just": "Justification.LEFT",
+   "color": "E0B60A",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/主标题（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    178.0,
+    30.0,
+    590.0,
+    85.0
+   ],
+   "text": "多种颜色选择",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "56.12",
+   "track": "274",
+   "just": "Justification.LEFT",
+   "color": "E0B60A",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/颜色10_黄色色签底（原生形状）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    386.0,
+    956.0,
+    486.0,
+    984.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/颜色09_黄色色签底（原生形状）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    202.0,
+    956.0,
+    302.0,
+    984.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/颜色08_黄色色签底（原生形状）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    570.0,
+    682.0,
+    670.0,
+    710.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/颜色07_黄色色签底（原生形状）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    386.0,
+    682.0,
+    486.0,
+    710.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/颜色06_黄色色签底（原生形状）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    202.0,
+    682.0,
+    302.0,
+    710.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/颜色05_黄色色签底（原生形状）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    18.0,
+    682.0,
+    118.0,
+    710.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/颜色04_黄色色签底（原生形状）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    570.0,
+    408.0,
+    670.0,
+    436.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/颜色03_黄色色签底（原生形状）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    386.0,
+    408.0,
+    486.0,
+    436.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/颜色02_黄色色签底（原生形状）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    202.0,
+    408.0,
+    302.0,
+    436.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/颜色01_黄色色签底（原生形状）",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    18.0,
+    408.0,
+    118.0,
+    436.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）/黑色外边框（独立）",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色10_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    377.0,
+    722.0,
+    558.0,
+    960.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色09_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    193.0,
+    722.0,
+    374.0,
+    960.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色08_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    561.0,
+    448.0,
+    741.0,
+    686.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色07_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    377.0,
+    448.0,
+    557.0,
+    686.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色06_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    193.0,
+    448.0,
+    374.0,
+    686.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色05_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    9.0,
+    448.0,
+    190.0,
+    686.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色04_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    561.0,
+    174.0,
+    741.0,
+    412.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色03_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    377.0,
+    174.0,
+    558.0,
+    412.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色02_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    193.0,
+    174.0,
+    374.0,
+    412.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色01_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    9.0,
+    174.0,
+    190.0,
+    412.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色10_固定显示窗口/颜色10_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    377.0,
+    722.0,
+    558.0,
+    960.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "377,722,558,722,558,960,377,960"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色09_固定显示窗口/颜色09_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    193.0,
+    722.0,
+    374.0,
+    960.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "193,722,374,722,374,960,193,960"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色08_固定显示窗口/颜色08_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    561.0,
+    448.0,
+    741.0,
+    686.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "561,448,741,448,741,686,561,686"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色07_固定显示窗口/颜色07_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    377.0,
+    448.0,
+    557.0,
+    686.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "377,448,557,448,557,686,377,686"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色06_固定显示窗口/颜色06_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    193.0,
+    448.0,
+    374.0,
+    686.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "193,448,374,448,374,686,193,686"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色05_固定显示窗口/颜色05_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    9.0,
+    448.0,
+    190.0,
+    686.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "9,448,190,448,190,686,9,686"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色04_固定显示窗口/颜色04_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    561.0,
+    174.0,
+    741.0,
+    412.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "561,174,741,174,741,412,561,412"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色03_固定显示窗口/颜色03_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    377.0,
+    174.0,
+    558.0,
+    412.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "377,174,558,174,558,412,377,412"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色02_固定显示窗口/颜色02_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    193.0,
+    174.0,
+    374.0,
+    412.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "193,174,374,174,374,412,193,412"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色01_固定显示窗口/颜色01_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    9.0,
+    174.0,
+    190.0,
+    412.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "9,174,190,174,190,412,9,412"
+  }
+ ],
+ "sets": [
+  {
+   "path": "99_使用说明与制作参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    20.0,
+    25.0,
+    406.0,
+    184.0
+   ]
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    30.0,
+    30.0,
+    658.0,
+    980.0
+   ]
+  },
+  {
+   "path": "03_黄色色签与外边框（独立可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    9.0,
+    174.0,
+    741.0,
+    960.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色10_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    377.0,
+    722.0,
+    558.0,
+    960.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色09_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    193.0,
+    722.0,
+    374.0,
+    960.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色08_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    561.0,
+    448.0,
+    741.0,
+    686.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色07_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    377.0,
+    448.0,
+    557.0,
+    686.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色06_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    193.0,
+    448.0,
+    374.0,
+    686.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色05_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    9.0,
+    448.0,
+    190.0,
+    686.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色04_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    561.0,
+    174.0,
+    741.0,
+    412.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色03_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    377.0,
+    174.0,
+    558.0,
+    412.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色02_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    193.0,
+    174.0,
+    374.0,
+    412.0
+   ]
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色01_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    9.0,
+    174.0,
+    190.0,
+    412.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "99_使用说明与制作参数（隐藏）/使用说明（隐藏）",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    20.0,
+    25.0,
+    406.0,
+    184.0
+   ],
+   "text": "10色模板 / 750×1000 / 72PPI\n四列三排；最后一排不足四格时居中。\n每格一个独立嵌入智能对象，双击“颜色NN_图片”独立替换。\n外层固定显示窗口与图片分离，只缩放移动内层图片。\n黄色标签底、颜色名称、标题、边框均分别可编辑。\n灰色区域为可替换图片占位，颜色01至10为可编辑槽位编号。\n灰色占位来自现有七色模板内嵌素材，标题/色签/黑框风格沿用九色模板。\n原1至9色模板保持不变。",
+   "font": "MicrosoftYaHei",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色10_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    398.0,
+    960.0,
+    474.0,
+    980.0
+   ],
+   "text": "颜色10",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色09_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    214.0,
+    960.0,
+    289.0,
+    980.0
+   ],
+   "text": "颜色09",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色08_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    582.0,
+    686.0,
+    658.0,
+    706.0
+   ],
+   "text": "颜色08",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色07_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    398.0,
+    686.0,
+    474.0,
+    706.0
+   ],
+   "text": "颜色07",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色06_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    214.0,
+    686.0,
+    289.0,
+    706.0
+   ],
+   "text": "颜色06",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色05_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    30.0,
+    686.0,
+    105.0,
+    706.0
+   ],
+   "text": "颜色05",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色04_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    582.0,
+    412.0,
+    658.0,
+    432.0
+   ],
+   "text": "颜色04",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色03_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    398.0,
+    412.0,
+    473.0,
+    432.0
+   ],
+   "text": "颜色03",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色02_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    214.0,
+    412.0,
+    290.0,
+    432.0
+   ],
+   "text": "颜色02",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/颜色01_名称（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    30.0,
+    412.0,
+    106.0,
+    432.0
+   ],
+   "text": "颜色01",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "19.79",
+   "track": "202",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/英文说明（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    286.0,
+    132.0,
+    483.0,
+    152.0
+   ],
+   "text": "MORE COLORS, MORE WAYS TO STYLE.\nEASY OUTFITS FOR EVERY DAY.",
+   "font": "ArialMT",
+   "size": "10.13",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "E0B60A",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/副标题（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    308.0,
+    97.0,
+    460.0,
+    121.0
+   ],
+   "text": "满足日常搭配",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "24.49",
+   "track": "41",
+   "just": "Justification.LEFT",
+   "color": "E0B60A",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案与颜色名称（原生可编辑）/主标题（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    178.0,
+    30.0,
+    590.0,
+    85.0
+   ],
+   "text": "多种颜色选择",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "56.12",
+   "track": "274",
+   "just": "Justification.LEFT",
+   "color": "E0B60A",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色10_固定显示窗口/颜色10_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    377.0,
+    722.0,
+    558.0,
+    960.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "377,722,558,722,558,960,377,960"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色09_固定显示窗口/颜色09_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    193.0,
+    722.0,
+    374.0,
+    960.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "193,722,374,722,374,960,193,960"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色08_固定显示窗口/颜色08_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    561.0,
+    448.0,
+    741.0,
+    686.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "561,448,741,448,741,686,561,686"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色07_固定显示窗口/颜色07_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    377.0,
+    448.0,
+    557.0,
+    686.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "377,448,557,448,557,686,377,686"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色06_固定显示窗口/颜色06_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    193.0,
+    448.0,
+    374.0,
+    686.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "193,448,374,448,374,686,193,686"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色05_固定显示窗口/颜色05_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    9.0,
+    448.0,
+    190.0,
+    686.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "9,448,190,448,190,686,9,686"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色04_固定显示窗口/颜色04_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    561.0,
+    174.0,
+    741.0,
+    412.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "561,174,741,174,741,412,561,412"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色03_固定显示窗口/颜色03_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    377.0,
+    174.0,
+    558.0,
+    412.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "377,174,558,174,558,412,377,412"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色02_固定显示窗口/颜色02_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    193.0,
+    174.0,
+    374.0,
+    412.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "193,174,374,174,374,412,193,412"
+  },
+  {
+   "path": "02_配色图片窗口（每格独立替换）/配色01_固定显示窗口/颜色01_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    9.0,
+    174.0,
+    190.0,
+    412.0
+   ],
+   "soCanvas": "232x305",
+   "corners": "9,174,190,174,190,412,9,412"
+  }
+ ],
+ "doc_name": "10色.psd",
+ "master": "E:/ceshi/上衣模板/视频图4/10色.psd"
+}

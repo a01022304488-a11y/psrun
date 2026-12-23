@@ -1,0 +1,849 @@
+{
+ "canvas": [
+  1200,
+  1800
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "SK",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    409.0,
+    577.0,
+    576.0,
+    779.0
+   ]
+  },
+  {
+   "path": "BO",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    408.0,
+    580.0,
+    544.0,
+    776.0
+   ]
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    19.0,
+    25.0,
+    1180.0,
+    1180.0
+   ]
+  },
+  {
+   "path": "04_文案（原生可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    65.0,
+    232.0,
+    755.0,
+    1735.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    40.0,
+    45.0,
+    1166.0,
+    1438.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "01B_小图底板（独立可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "01_主图像与背景（嵌入智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1800.0
+   ],
+   "soCanvas": "1200x1200",
+   "corners": "0,0,1200,0,1200,1800,0,1800"
+  },
+  {
+   "path": "SK/标牌层_黑",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    409.0,
+    577.0,
+    576.0,
+    779.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "491.59,537.51,645.74,616.05,539.96,823.66,385.81,745.11"
+  },
+  {
+   "path": "BO/标牌层_白",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    408.0,
+    580.0,
+    544.0,
+    776.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "461.23,549.25,614.4,605,539.84,809.85,386.67,754.1"
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）/字体与布局参数",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    19.0,
+    219.0,
+    1180.0,
+    1180.0
+   ],
+   "text": "{\"source\":\"C:/Users/Administrator/Desktop/加绒夹克模板/加绒夹克模板.psd\",\"source_sha256\":\"8c7363ec4cc79c8a97b236df50c33a8f8de2bb2ded18a068bbb706ebc914a8c8\",\"plan\":{\"ratio\":\"2比3\",\"width\":1200,\"height\":1800,\"stem\":\"加绒夹克模板_2比3\",\"source\":\"C:/Users/Administrator/Desktop/加绒夹克模板/加绒夹克模板.psd\",\"source_sha256\":\"8c7363ec4cc79c8a97b236df50c33a8f8de2bb2ded18a068bbb706ebc914a8c8\",\"source_copy\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/jacket-ratios-20261123/source-copy.psd\",\"hero\":{\"scale\":1.05,\"quad_left\":-14.8,\"quad_top\":287.85},\"translations\":{\"logo\":[10,20],\"warm\":[0,63],\"title\":[0,142],\"subtitle\":[0,152],\"heat\":[0,287],\"wind\":[0,380],\"soft\":[0,462],\"brand\":[-40,555]}},\"source_layers\":[{\"id\":44,\"name\":\"字体与布局参数\",\"path\":\"/99_制作规范与字体参数（隐藏）/字体与布局参数\",\"bounds\":[19,219,1177,746],\"effective_visible\":false,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"{\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123143438_59_2.jpg\\\",\\\"source_sha256\\\":\\\"2d8c4ffc46128de4646c578d7cb25a4649f3340beff3720ce2e4d23904d69dc2\\\",\\\"spec_sha256\\\":\\\"2d22474ca0244c0f3f1825758a78abbe70a8ba8c81f22ab9fa552919d16be608\\\",\\\"layers\\\":[{\\\"id\\\":10,\\\"name\\\":\\\"04_文案（原生可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,169,795,1180],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":38,\\\"name\\\":\\\"Baleno/班尼路（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[485,1135,795,1180],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"font\\\":\\\"MicrosoftYaHei\\\",\\\"size\\\":46.9200325012207,\\\"tracking\\\":0,\\\"leading\\\":52.5504379272461,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":36,\\\"name\\\":\\\"柔软亲肤（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,986,194,1018],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"柔软亲肤\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":32.8274917602539,\\\"tracking\\\":-23,\\\"leading\\\":36.2114601135254,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":34,\\\"name\\\":\\\"防风抗寒（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[67,769,194,800],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"防风抗寒\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":30.999792098999,\\\"tracking\\\":41,\\\"leading\\\":35.2984275817871,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":32,\\\"name\\\":\\\"蓄热保暖（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[66,557,194,590],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"蓄热保暖\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":32.5769004821777,\\\"tracking\\\":-33,\\\"leading\\\":35.9350357055664,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":30,\\\"name\\\":\\\"内里加绒加厚（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[67,330,289,361],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"内里加绒加厚\\\",\\\"font\\\":\\\"SimHei\\\",\\\"size\\\":32.429370880127,\\\"tracking\\\":164,\\\"leading\\\":35.7350730895996,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":28,\\\"name\\\":\\\"潮牌外套（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,234,303,291],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"潮牌外套\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":56.1623611450195,\\\"tracking\\\":54,\\\"leading\\\":62.8476181030273,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":26,\\\"name\\\":\\\"warm+（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[143,169,270,192],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"warm+\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":40.1813545227051,\\\"tracking\\\":0,\\\"leading\\\":45.003116607666,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":8,\\\"name\\\":\\\"03_装饰图标与底板（独立可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[30,25,1125,1095],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":24,\\\"name\\\":\\\"标题右下引号横\\\",\\\"visible\\\":true,\\\"bounds\\\":[299,299,323,303],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":23,\\\"name\\\":\\\"标题右下引号竖\\\",\\\"visible\\\":true,\\\"bounds\\\":[318,265,323,303],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":22,\\\"name\\\":\\\"标题左上引号横\\\",\\\"visible\\\":true,\\\"bounds\\\":[41,223,63,228],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":21,\\\"name\\\":\\\"标题左上引号竖\\\",\\\"visible\\\":true,\\\"bounds\\\":[41,223,46,261],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":20,\\\"name\\\":\\\"warm标签白底与橙色圆角边框\\\",\\\"visible\\\":true,\\\"bounds\\\":[126,152,286,211],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":19,\\\"name\\\":\\\"内里加绒加厚_橙红渐变底板\\\",\\\"visible\\\":true,\\\"bounds\\\":[48,318,306,374],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":18,\\\"name\\\":\\\"柔软亲肤图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[54,828,199,973],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":17,\\\"name\\\":\\\"防风抗寒图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[53,610,200,755],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":16,\\\"name\\\":\\\"蓄热保暖图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[53,403,200,546],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":15,\\\"name\\\":\\\"warm火焰图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,152,124,212],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":14,\\\"name\\\":\\\"品牌标识_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[30,25,213,149],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":12,\\\"name\\\":\\\"主商品_双击替换图片_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[276,83,1125,1095],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":6,\\\"name\\\":\\\"02_独立图片与固定窗口\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,0,0],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":4,\\\"name\\\":\\\"01B_小图底板（独立可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,0,0],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":3,\\\"name\\\":\\\"01_主图像与背景（嵌入智能对象）\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,1200,1200],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"spec\\\":{\\\"key\\\":\\\"brown-jacket\\\",\\\"folder\\\":\\\"brown-jacket\\\",\\\"stem\\\":\\\"加绒夹克模板\\\",\\\"width\\\":1200,\\\"height\\\":1200,\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123143438_59_2.jpg\\\",\\\"source_sha256\\\":\\\"2d8c4ffc46128de4646c578d7cb25a4649f3340beff3720ce2e4d23904d69dc2\\\",\\\"photograph\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/white.png\\\",\\\"photograph_sha256\\\":\\\"b986d545e983fa0599154ec5f3903ddadb3fd58eafe1006bfe87377c7f9bf821\\\",\\\"stage_dir\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/stage\\\",\\\"elements\\\":[{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"主商品_双击替换图片\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/main-garment.png\\\",\\\"box\\\":[0,0,1200,1200],\\\"source_mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/main-garment-mask-square.png\\\"},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"品牌标识\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/品牌标识.png\\\",\\\"box\\\":[27.5409836065574,24.5901639344262,212.459016393443,148.524590163934]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"warm火焰图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/warm火焰图标.png\\\",\\\"box\\\":[64.9180327868852,152.459016393443,123.934426229508,212.459016393443]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"蓄热保暖图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/蓄热保暖图标.png\\\",\\\"box\\\":[53.1147540983607,403.27868852459,199.672131147541,545.901639344262]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"防风抗寒图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/防风抗寒图标.png\\\",\\\"box\\\":[53.1147540983607,609.83606557377,199.672131147541,754.426229508197]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"柔软亲肤图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/柔软亲肤图标.png\\\",\\\"box\\\":[54.0983606557377,828.196721311475,199.672131147541,972.786885245902]},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"内里加绒加厚_橙红渐变底板\\\",\\\"box\\\":[48.1967213114754,318.688524590164,305.901639344262,373.770491803279],\\\"radius\\\":8.85245901639344,\\\"color\\\":[248,112,48],\\\"gradient\\\":{\\\"colors\\\":[[249,141,50],[246,70,46]],\\\"angle\\\":0}},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"warm标签白底与橙色圆角边框\\\",\\\"box\\\":[132.786885245902,158.360655737705,279.344262295082,204.590163934426],\\\"radius\\\":11.8032786885246,\\\"color\\\":[255,255,255],\\\"stroke\\\":{\\\"width\\\":3.9344262295082,\\\"color\\\":[225,115,78]}},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题左上引号竖\\\",\\\"box\\\":[41.3114754098361,223.27868852459,45.2459016393443,260.655737704918],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题左上引号横\\\",\\\"box\\\":[41.3114754098361,223.27868852459,62.9508196721311,227.213114754098],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题右下引号竖\\\",\\\"box\\\":[318.688524590164,265.573770491803,322.622950819672,302.950819672131],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题右下引号横\\\",\\\"box\\\":[299.016393442623,299.016393442623,322.622950819672,302.950819672131],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"warm+\\\",\\\"text\\\":\\\"warm+\\\",\\\"box\\\":[143.606557377049,168.196721311475,270.491803278689,193.770491803279],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"color\\\":[224,111,76],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"潮牌外套\\\",\\\"text\\\":\\\"潮牌外套\\\",\\\"box\\\":[64.9180327868852,234.098360655738,302.950819672131,291.147540983607],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":true,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"内里加绒加厚\\\",\\\"text\\\":\\\"内里加绒加厚\\\",\\\"box\\\":[66.8852459016393,330.491803278689,289.180327868852,360.983606557377],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"color\\\":[255,255,255],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"蓄热保暖\\\",\\\"text\\\":\\\"蓄热保暖\\\",\\\"box\\\":[65.9016393442623,557.704918032787,193.770491803279,589.180327868852],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"防风抗寒\\\",\\\"text\\\":\\\"防风抗寒\\\",\\\"box\\\":[66.8852459016393,769.180327868852,193.770491803279,800.655737704918],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"柔软亲肤\\\",\\\"text\\\":\\\"柔软亲肤\\\",\\\"box\\\":[64.9180327868852,986.55737704918,193.770491803279,1018.03278688525],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"Baleno/班尼路\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"box\\\":[484.918032786885,1134.09836065574,794.754098360656,1181.31147540984],\\\"preferred_font\\\":\\\"MicrosoftYaHei\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0}],\\\"source_crop\\\":[0,715,1220,1935],\\\"scale\\\":0.98360655737705,\\\"mask_revision\\\":1,\\\"spec_sha256\\\":\\\"2d22474ca0244c0f3f1825758a78abbe70a8ba8c81f22ab9fa552919d16be608\\\"}}\",\"font\":\"ArialMT\",\"size\":8,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":42,\"name\":\"使用说明与素材边界\",\"path\":\"/99_制作规范与字体参数（隐藏）/使用说明与素材边界\",\"bounds\":[20,24,926,142],\"effective_visible\":false,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"分层重建模板 / brown-jacket / 1200×1200px / 72 PPI\\r文字为原生可编辑图层；主图、辅图和图标为嵌入式智能对象。\\r小图只替换/移动/缩放窗口内的图片，外层显示蒙版与边框固定。\\r照片来自原合成JPG可见像素；被原图文覆盖的相机原始像素不可恢复。\\r中文和warm+按原图重建；品牌标识与三图标保留原始笔画和颜色。\\r先裁截图到[0,715,1220,1935]1220方形，再等比1200；去找同款UI。商品采用原始像素智能对象与可编辑蒙版。字体、字号、字距、边界与源SHA记录在下一隐藏文字层。\",\"font\":\"MicrosoftYaHei\",\"size\":12,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":39,\"name\":\"99_制作规范与字体参数（隐藏）\",\"path\":\"/99_制作规范与字体参数（隐藏）\",\"bounds\":[19,24,1177,746],\"effective_visible\":false,\"type\":\"LayerSet\"},{\"id\":38,\"name\":\"Baleno/班尼路（可编辑）\",\"path\":\"/04_文案（原生可编辑）/Baleno/班尼路（可编辑）\",\"bounds\":[485,1135,795,1180],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":46.9200286865234,\"tracking\":0,\"leading\":52.5504417419434,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":36,\"name\":\"柔软亲肤（可编辑）\",\"path\":\"/04_文案（原生可编辑）/柔软亲肤（可编辑）\",\"bounds\":[65,986,194,1018],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"柔软亲肤\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":32.8274917602539,\"tracking\":-23,\"leading\":36.2114601135254,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":34,\"name\":\"防风抗寒（可编辑）\",\"path\":\"/04_文案（原生可编辑）/防风抗寒（可编辑）\",\"bounds\":[67,769,194,800],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"防风抗寒\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":30.9997901916504,\"tracking\":41,\"leading\":35.2984313964844,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":32,\"name\":\"蓄热保暖（可编辑）\",\"path\":\"/04_文案（原生可编辑）/蓄热保暖（可编辑）\",\"bounds\":[66,557,194,590],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"蓄热保暖\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":32.5769004821777,\"tracking\":-33,\"leading\":35.9350395202637,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":30,\"name\":\"内里加绒加厚（可编辑）\",\"path\":\"/04_文案（原生可编辑）/内里加绒加厚（可编辑）\",\"bounds\":[67,330,289,361],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"内里加绒加厚\",\"font\":\"SimHei\",\"size\":32.429370880127,\"tracking\":164,\"leading\":35.7350692749023,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":28,\"name\":\"潮牌外套（可编辑）\",\"path\":\"/04_文案（原生可编辑）/潮牌外套（可编辑）\",\"bounds\":[65,234,303,291],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"潮牌外套\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":56.1623611450195,\"tracking\":54,\"leading\":62.8476219177246,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":26,\"name\":\"warm+（可编辑）\",\"path\":\"/04_文案（原生可编辑）/warm+（可编辑）\",\"bounds\":[143,169,270,192],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"warm+\",\"font\":\"Arial-BoldMT\",\"size\":40.1813507080078,\"tracking\":0,\"leading\":45.0031204223633,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":10,\"name\":\"04_文案（原生可编辑）\",\"path\":\"/04_文案（原生可编辑）\",\"bounds\":[65,169,795,1180],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":24,\"name\":\"标题右下引号横\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题右下引号横\",\"bounds\":[299,299,323,303],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":23,\"name\":\"标题右下引号竖\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题右下引号竖\",\"bounds\":[318,265,323,303],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":22,\"name\":\"标题左上引号横\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题左上引号横\",\"bounds\":[41,223,63,228],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":21,\"name\":\"标题左上引号竖\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题左上引号竖\",\"bounds\":[41,223,46,261],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":20,\"name\":\"warm标签白底与橙色圆角边框\",\"path\":\"/03_装饰图标与底板（独立可编辑）/warm标签白底与橙色圆角边框\",\"bounds\":[127,153,285,210],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":19,\"name\":\"内里加绒加厚_橙红渐变底板\",\"path\":\"/03_装饰图标与底板（独立可编辑）/内里加绒加厚_橙红渐变底板\",\"bounds\":[48,318,306,374],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":18,\"name\":\"柔软亲肤图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/柔软亲肤图标_独立装饰\",\"bounds\":[54,828,199,973],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[54,828,200,828,200,973,54,973],\"embeddedSize\":{\"width\":148,\"height\":147},\"linked\":false},{\"id\":17,\"name\":\"防风抗寒图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/防风抗寒图标_独立装饰\",\"bounds\":[53,610,200,755],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[53,610,200,610,200,755,53,755],\"embeddedSize\":{\"width\":149,\"height\":147},\"linked\":false},{\"id\":16,\"name\":\"蓄热保暖图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/蓄热保暖图标_独立装饰\",\"bounds\":[53,403,200,546],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[53,403,200,403,200,546,53,546],\"embeddedSize\":{\"width\":149,\"height\":145},\"linked\":false},{\"id\":15,\"name\":\"warm火焰图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/warm火焰图标_独立装饰\",\"bounds\":[65,152,124,212],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[65,152,124,152,124,212,65,212],\"embeddedSize\":{\"width\":60,\"height\":61},\"linked\":false},{\"id\":14,\"name\":\"品牌标识_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/品牌标识_独立装饰\",\"bounds\":[30,25,213,149],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[28,25,213,25,213,149,28,149],\"embeddedSize\":{\"width\":188,\"height\":126},\"linked\":false},{\"id\":12,\"name\":\"主商品_双击替换图片_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/主商品_双击替换图片_独立装饰\",\"bounds\":[276,83,1125,1095],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":true,\"maskLinked\":true,\"transform\":[0,0,1200,0,1200,1200,0,1200],\"embeddedSize\":{\"width\":1220,\"height\":1220},\"linked\":false},{\"id\":8,\"name\":\"03_装饰图标与底板（独立可编辑）\",\"path\":\"/03_装饰图标与底板（独立可编辑）\",\"bounds\":[30,25,1125,1095],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":6,\"name\":\"02_独立图片与固定窗口\",\"path\":\"/02_独立图片与固定窗口\",\"bounds\":[0,0,0,0],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":4,\"name\":\"01B_小图底板（独立可编辑）\",\"path\":\"/01B_小图底板（独立可编辑）\",\"bounds\":[0,0,0,0],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":3,\"name\":\"01_主图像与背景（嵌入智能对象）\",\"path\":\"/01_主图像与背景（嵌入智能对象）\",\"bounds\":[0,0,1200,1200],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[0,0,1200,0,1200,1200,0,1200],\"embeddedSize\":{\"width\":1200,\"height\":1200},\"linked\":false}],\"derived_layers\":[{\"id\":44,\"name\":\"字体与布局参数\",\"path\":\"/99_制作规范与字体参数（隐藏）/字体与布局参数\",\"bounds\":[19,219,1177,746],\"effective_visible\":false,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"{\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123143438_59_2.jpg\\\",\\\"source_sha256\\\":\\\"2d8c4ffc46128de4646c578d7cb25a4649f3340beff3720ce2e4d23904d69dc2\\\",\\\"spec_sha256\\\":\\\"2d22474ca0244c0f3f1825758a78abbe70a8ba8c81f22ab9fa552919d16be608\\\",\\\"layers\\\":[{\\\"id\\\":10,\\\"name\\\":\\\"04_文案（原生可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,169,795,1180],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":38,\\\"name\\\":\\\"Baleno/班尼路（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[485,1135,795,1180],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"font\\\":\\\"MicrosoftYaHei\\\",\\\"size\\\":46.9200325012207,\\\"tracking\\\":0,\\\"leading\\\":52.5504379272461,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":36,\\\"name\\\":\\\"柔软亲肤（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,986,194,1018],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"柔软亲肤\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":32.8274917602539,\\\"tracking\\\":-23,\\\"leading\\\":36.2114601135254,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":34,\\\"name\\\":\\\"防风抗寒（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[67,769,194,800],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"防风抗寒\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":30.999792098999,\\\"tracking\\\":41,\\\"leading\\\":35.2984275817871,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":32,\\\"name\\\":\\\"蓄热保暖（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[66,557,194,590],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"蓄热保暖\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":32.5769004821777,\\\"tracking\\\":-33,\\\"leading\\\":35.9350357055664,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":30,\\\"name\\\":\\\"内里加绒加厚（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[67,330,289,361],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"内里加绒加厚\\\",\\\"font\\\":\\\"SimHei\\\",\\\"size\\\":32.429370880127,\\\"tracking\\\":164,\\\"leading\\\":35.7350730895996,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":28,\\\"name\\\":\\\"潮牌外套（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,234,303,291],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"潮牌外套\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":56.1623611450195,\\\"tracking\\\":54,\\\"leading\\\":62.8476181030273,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":26,\\\"name\\\":\\\"warm+（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[143,169,270,192],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"warm+\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":40.1813545227051,\\\"tracking\\\":0,\\\"leading\\\":45.003116607666,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":8,\\\"name\\\":\\\"03_装饰图标与底板（独立可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[30,25,1125,1095],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":24,\\\"name\\\":\\\"标题右下引号横\\\",\\\"visible\\\":true,\\\"bounds\\\":[299,299,323,303],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":23,\\\"name\\\":\\\"标题右下引号竖\\\",\\\"visible\\\":true,\\\"bounds\\\":[318,265,323,303],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":22,\\\"name\\\":\\\"标题左上引号横\\\",\\\"visible\\\":true,\\\"bounds\\\":[41,223,63,228],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":21,\\\"name\\\":\\\"标题左上引号竖\\\",\\\"visible\\\":true,\\\"bounds\\\":[41,223,46,261],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":20,\\\"name\\\":\\\"warm标签白底与橙色圆角边框\\\",\\\"visible\\\":true,\\\"bounds\\\":[126,152,286,211],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":19,\\\"name\\\":\\\"内里加绒加厚_橙红渐变底板\\\",\\\"visible\\\":true,\\\"bounds\\\":[48,318,306,374],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":18,\\\"name\\\":\\\"柔软亲肤图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[54,828,199,973],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":17,\\\"name\\\":\\\"防风抗寒图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[53,610,200,755],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":16,\\\"name\\\":\\\"蓄热保暖图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[53,403,200,546],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":15,\\\"name\\\":\\\"warm火焰图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,152,124,212],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":14,\\\"name\\\":\\\"品牌标识_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[30,25,213,149],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":12,\\\"name\\\":\\\"主商品_双击替换图片_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[276,83,1125,1095],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":6,\\\"name\\\":\\\"02_独立图片与固定窗口\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,0,0],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":4,\\\"name\\\":\\\"01B_小图底板（独立可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,0,0],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":3,\\\"name\\\":\\\"01_主图像与背景（嵌入智能对象）\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,1200,1200],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"spec\\\":{\\\"key\\\":\\\"brown-jacket\\\",\\\"folder\\\":\\\"brown-jacket\\\",\\\"stem\\\":\\\"加绒夹克模板\\\",\\\"width\\\":1200,\\\"height\\\":1200,\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123143438_59_2.jpg\\\",\\\"source_sha256\\\":\\\"2d8c4ffc46128de4646c578d7cb25a4649f3340beff3720ce2e4d23904d69dc2\\\",\\\"photograph\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/white.png\\\",\\\"photograph_sha256\\\":\\\"b986d545e983fa0599154ec5f3903ddadb3fd58eafe1006bfe87377c7f9bf821\\\",\\\"stage_dir\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/stage\\\",\\\"elements\\\":[{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"主商品_双击替换图片\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/main-garment.png\\\",\\\"box\\\":[0,0,1200,1200],\\\"source_mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/main-garment-mask-square.png\\\"},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"品牌标识\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/品牌标识.png\\\",\\\"box\\\":[27.5409836065574,24.5901639344262,212.459016393443,148.524590163934]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"warm火焰图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/warm火焰图标.png\\\",\\\"box\\\":[64.9180327868852,152.459016393443,123.934426229508,212.459016393443]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"蓄热保暖图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/蓄热保暖图标.png\\\",\\\"box\\\":[53.1147540983607,403.27868852459,199.672131147541,545.901639344262]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"防风抗寒图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/防风抗寒图标.png\\\",\\\"box\\\":[53.1147540983607,609.83606557377,199.672131147541,754.426229508197]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"柔软亲肤图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/柔软亲肤图标.png\\\",\\\"box\\\":[54.0983606557377,828.196721311475,199.672131147541,972.786885245902]},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"内里加绒加厚_橙红渐变底板\\\",\\\"box\\\":[48.1967213114754,318.688524590164,305.901639344262,373.770491803279],\\\"radius\\\":8.85245901639344,\\\"color\\\":[248,112,48],\\\"gradient\\\":{\\\"colors\\\":[[249,141,50],[246,70,46]],\\\"angle\\\":0}},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"warm标签白底与橙色圆角边框\\\",\\\"box\\\":[132.786885245902,158.360655737705,279.344262295082,204.590163934426],\\\"radius\\\":11.8032786885246,\\\"color\\\":[255,255,255],\\\"stroke\\\":{\\\"width\\\":3.9344262295082,\\\"color\\\":[225,115,78]}},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题左上引号竖\\\",\\\"box\\\":[41.3114754098361,223.27868852459,45.2459016393443,260.655737704918],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题左上引号横\\\",\\\"box\\\":[41.3114754098361,223.27868852459,62.9508196721311,227.213114754098],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题右下引号竖\\\",\\\"box\\\":[318.688524590164,265.573770491803,322.622950819672,302.950819672131],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题右下引号横\\\",\\\"box\\\":[299.016393442623,299.016393442623,322.622950819672,302.950819672131],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"warm+\\\",\\\"text\\\":\\\"warm+\\\",\\\"box\\\":[143.606557377049,168.196721311475,270.491803278689,193.770491803279],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"color\\\":[224,111,76],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"潮牌外套\\\",\\\"text\\\":\\\"潮牌外套\\\",\\\"box\\\":[64.9180327868852,234.098360655738,302.950819672131,291.147540983607],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":true,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"内里加绒加厚\\\",\\\"text\\\":\\\"内里加绒加厚\\\",\\\"box\\\":[66.8852459016393,330.491803278689,289.180327868852,360.983606557377],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"color\\\":[255,255,255],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"蓄热保暖\\\",\\\"text\\\":\\\"蓄热保暖\\\",\\\"box\\\":[65.9016393442623,557.704918032787,193.770491803279,589.180327868852],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"防风抗寒\\\",\\\"text\\\":\\\"防风抗寒\\\",\\\"box\\\":[66.8852459016393,769.180327868852,193.770491803279,800.655737704918],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"柔软亲肤\\\",\\\"text\\\":\\\"柔软亲肤\\\",\\\"box\\\":[64.9180327868852,986.55737704918,193.770491803279,1018.03278688525],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"Baleno/班尼路\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"box\\\":[484.918032786885,1134.09836065574,794.754098360656,1181.31147540984],\\\"preferred_font\\\":\\\"MicrosoftYaHei\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0}],\\\"source_crop\\\":[0,715,1220,1935],\\\"scale\\\":0.98360655737705,\\\"mask_revision\\\":1,\\\"spec_sha256\\\":\\\"2d22474ca0244c0f3f1825758a78abbe70a8ba8c81f22ab9fa552919d16be608\\\"}}\",\"font\":\"ArialMT\",\"size\":8,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":42,\"name\":\"使用说明与素材边界\",\"path\":\"/99_制作规范与字体参数（隐藏）/使用说明与素材边界\",\"bounds\":[20,24,926,142],\"effective_visible\":false,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"分层重建模板 / brown-jacket / 1200×1200px / 72 PPI\\r文字为原生可编辑图层；主图、辅图和图标为嵌入式智能对象。\\r小图只替换/移动/缩放窗口内的图片，外层显示蒙版与边框固定。\\r照片来自原合成JPG可见像素；被原图文覆盖的相机原始像素不可恢复。\\r中文和warm+按原图重建；品牌标识与三图标保留原始笔画和颜色。\\r先裁截图到[0,715,1220,1935]1220方形，再等比1200；去找同款UI。商品采用原始像素智能对象与可编辑蒙版。字体、字号、字距、边界与源SHA记录在下一隐藏文字层。\",\"font\":\"MicrosoftYaHei\",\"size\":12,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":39,\"name\":\"99_制作规范与字体参数（隐藏）\",\"path\":\"/99_制作规范与字体参数（隐藏）\",\"bounds\":[19,24,1177,746],\"effective_visible\":false,\"type\":\"LayerSet\"},{\"id\":38,\"name\":\"Baleno/班尼路（可编辑）\",\"path\":\"/04_文案（原生可编辑）/Baleno/班尼路（可编辑）\",\"bounds\":[445,1690,755,1735],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":46.9200286865234,\"tracking\":0,\"leading\":52.5504417419434,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":36,\"name\":\"柔软亲肤（可编辑）\",\"path\":\"/04_文案（原生可编辑）/柔软亲肤（可编辑）\",\"bounds\":[65,1448,194,1480],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"柔软亲肤\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":32.8274917602539,\"tracking\":-23,\"leading\":36.2114601135254,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":34,\"name\":\"防风抗寒（可编辑）\",\"path\":\"/04_文案（原生可编辑）/防风抗寒（可编辑）\",\"bounds\":[67,1149,194,1180],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"防风抗寒\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":30.9997901916504,\"tracking\":41,\"leading\":35.2984313964844,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":32,\"name\":\"蓄热保暖（可编辑）\",\"path\":\"/04_文案（原生可编辑）/蓄热保暖（可编辑）\",\"bounds\":[66,844,194,877],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"蓄热保暖\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":32.5769004821777,\"tracking\":-33,\"leading\":35.9350395202637,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":30,\"name\":\"内里加绒加厚（可编辑）\",\"path\":\"/04_文案（原生可编辑）/内里加绒加厚（可编辑）\",\"bounds\":[67,482,289,513],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"内里加绒加厚\",\"font\":\"SimHei\",\"size\":32.429370880127,\"tracking\":164,\"leading\":35.7350692749023,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":28,\"name\":\"潮牌外套（可编辑）\",\"path\":\"/04_文案（原生可编辑）/潮牌外套（可编辑）\",\"bounds\":[65,376,303,433],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"潮牌外套\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":56.1623611450195,\"tracking\":54,\"leading\":62.8476219177246,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":26,\"name\":\"warm+（可编辑）\",\"path\":\"/04_文案（原生可编辑）/warm+（可编辑）\",\"bounds\":[143,232,270,255],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"warm+\",\"font\":\"Arial-BoldMT\",\"size\":40.1813507080078,\"tracking\":0,\"leading\":45.0031204223633,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":10,\"name\":\"04_文案（原生可编辑）\",\"path\":\"/04_文案（原生可编辑）\",\"bounds\":[65,232,755,1735],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":24,\"name\":\"标题右下引号横\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题右下引号横\",\"bounds\":[299,441,323,445],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":23,\"name\":\"标题右下引号竖\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题右下引号竖\",\"bounds\":[318,407,323,445],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":22,\"name\":\"标题左上引号横\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题左上引号横\",\"bounds\":[41,365,63,370],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":21,\"name\":\"标题左上引号竖\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题左上引号竖\",\"bounds\":[41,365,46,403],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":20,\"name\":\"warm标签白底与橙色圆角边框\",\"path\":\"/03_装饰图标与底板（独立可编辑）/warm标签白底与橙色圆角边框\",\"bounds\":[127,216,285,273],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":19,\"name\":\"内里加绒加厚_橙红渐变底板\",\"path\":\"/03_装饰图标与底板（独立可编辑）/内里加绒加厚_橙红渐变底板\",\"bounds\":[48,470,306,526],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":18,\"name\":\"柔软亲肤图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/柔软亲肤图标_独立装饰\",\"bounds\":[54,1290,199,1435],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[54,1290,200,1290,200,1435,54,1435],\"embeddedSize\":{\"width\":148,\"height\":147},\"linked\":false},{\"id\":17,\"name\":\"防风抗寒图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/防风抗寒图标_独立装饰\",\"bounds\":[53,990,200,1135],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[53,990,200,990,200,1135,53,1135],\"embeddedSize\":{\"width\":149,\"height\":147},\"linked\":false},{\"id\":16,\"name\":\"蓄热保暖图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/蓄热保暖图标_独立装饰\",\"bounds\":[53,690,200,833],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[53,690,200,690,200,833,53,833],\"embeddedSize\":{\"width\":149,\"height\":145},\"linked\":false},{\"id\":15,\"name\":\"warm火焰图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/warm火焰图标_独立装饰\",\"bounds\":[65,215,124,275],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[65,215,124,215,124,275,65,275],\"embeddedSize\":{\"width\":60,\"height\":61},\"linked\":false},{\"id\":14,\"name\":\"品牌标识_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/品牌标识_独立装饰\",\"bounds\":[40,45,223,169],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[38,45,223,45,223,169,38,169],\"embeddedSize\":{\"width\":188,\"height\":126},\"linked\":false},{\"id\":12,\"name\":\"主商品_双击替换图片_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/主商品_双击替换图片_独立装饰\",\"bounds\":[275,375,1166,1438],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":true,\"maskLinked\":true,\"transform\":[-15,288,1245,288,1245,1548,-15,1548],\"embeddedSize\":{\"width\":1220,\"height\":1220},\"linked\":false},{\"id\":8,\"name\":\"03_装饰图标与底板（独立可编辑）\",\"path\":\"/03_装饰图标与底板（独立可编辑）\",\"bounds\":[40,45,1166,1438],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":6,\"name\":\"02_独立图片与固定窗口\",\"path\":\"/02_独立图片与固定窗口\",\"bounds\":[0,0,0,0],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":4,\"name\":\"01B_小图底板（独立可编辑）\",\"path\":\"/01B_小图底板（独立可编辑）\",\"bounds\":[0,0,0,0],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":3,\"name\":\"01_主图像与背景（嵌入智能对象）\",\"path\":\"/01_主图像与背景（嵌入智能对象）\",\"bounds\":[0,0,1200,1800],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[0,0,1200,0,1200,1800,0,1800],\"embeddedSize\":{\"width\":1200,\"height\":1200},\"linked\":false}]}",
+   "font": "ArialMT",
+   "size": "8",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）/使用说明与素材边界",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    20.0,
+    25.0,
+    492.0,
+    100.0
+   ],
+   "text": "基于1200方版夹克PSD适配的2比3版本 / 1200×1800px / 72 PPI\n商品和蒙版等比适配并完整保留，文字和图标独立，字体字号和字距行距保持原方版样式。\n所有商品原始像素保留在嵌入式智能对象中；仅白色背景按新画布延展。\n具体来源、最终四角、可见范围与文字前后参数记录在下一层。",
+   "font": "MicrosoftYaHei",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/Baleno/班尼路（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    445.0,
+    1690.0,
+    755.0,
+    1735.0
+   ],
+   "text": "Baleno/班尼路",
+   "font": "MicrosoftYaHei",
+   "size": "46.92",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/柔软亲肤（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    72.0,
+    1184.0,
+    202.0,
+    1216.0
+   ],
+   "text": "柔软亲肤",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "32.83",
+   "track": "-23",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/防风抗寒（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    69.0,
+    953.0,
+    195.0,
+    984.0
+   ],
+   "text": "防风抗寒",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "31",
+   "track": "41",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/蓄热保暖（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    73.0,
+    733.0,
+    200.0,
+    766.0
+   ],
+   "text": "蓄热保暖",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "32.58",
+   "track": "-33",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/内里加绒加厚（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    67.0,
+    482.0,
+    289.0,
+    513.0
+   ],
+   "text": "内里加绒加厚",
+   "font": "SimHei",
+   "size": "32.43",
+   "track": "164",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/潮牌外套（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    65.0,
+    376.0,
+    303.0,
+    433.0
+   ],
+   "text": "潮牌外套",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "56.16",
+   "track": "54",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/warm+（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    143.0,
+    232.0,
+    270.0,
+    255.0
+   ],
+   "text": "warm+",
+   "font": "Arial-BoldMT",
+   "size": "40.18",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "E06F4C",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/标题右下引号横",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    299.0,
+    441.0,
+    323.0,
+    445.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/标题右下引号竖",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    318.0,
+    407.0,
+    323.0,
+    445.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/标题左上引号横",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    41.0,
+    365.0,
+    63.0,
+    370.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/标题左上引号竖",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    41.0,
+    365.0,
+    46.0,
+    403.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/warm标签白底与橙色圆角边框",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    127.0,
+    216.0,
+    285.0,
+    273.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/内里加绒加厚_橙红渐变底板",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    48.0,
+    470.0,
+    306.0,
+    526.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/柔软亲肤图标_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    53.0,
+    1022.0,
+    198.0,
+    1167.0
+   ],
+   "soCanvas": "148x147",
+   "corners": "53,1022,199,1022,199,1167,53,1167"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/防风抗寒图标_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    53.0,
+    794.0,
+    200.0,
+    939.0
+   ],
+   "soCanvas": "149x147",
+   "corners": "53,794,200,794,200,939,53,939"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/蓄热保暖图标_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    56.0,
+    577.0,
+    203.0,
+    720.0
+   ],
+   "soCanvas": "149x145",
+   "corners": "56,577,203,577,203,720,56,720"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/warm火焰图标_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    65.0,
+    215.0,
+    124.0,
+    275.0
+   ],
+   "soCanvas": "60x61",
+   "corners": "65,215,124,215,124,275,65,275"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/品牌标识_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    40.0,
+    45.0,
+    223.0,
+    169.0
+   ],
+   "soCanvas": "188x126",
+   "corners": "38,45,223,45,223,169,38,169"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/主商品_双击替换图片_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    275.0,
+    375.0,
+    1166.0,
+    1438.0
+   ],
+   "soCanvas": "1220x1220",
+   "corners": "-15,288,1245,288,1245,1548,-15,1548"
+  }
+ ],
+ "sets": [
+  {
+   "path": "SK",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    409.0,
+    577.0,
+    576.0,
+    779.0
+   ]
+  },
+  {
+   "path": "BO",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    408.0,
+    580.0,
+    544.0,
+    776.0
+   ]
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    19.0,
+    25.0,
+    1180.0,
+    1180.0
+   ]
+  },
+  {
+   "path": "04_文案（原生可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    65.0,
+    232.0,
+    755.0,
+    1735.0
+   ]
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    40.0,
+    45.0,
+    1166.0,
+    1438.0
+   ]
+  },
+  {
+   "path": "02_独立图片与固定窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "01B_小图底板（独立可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "99_制作规范与字体参数（隐藏）/字体与布局参数",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    19.0,
+    219.0,
+    1180.0,
+    1180.0
+   ],
+   "text": "{\"source\":\"C:/Users/Administrator/Desktop/加绒夹克模板/加绒夹克模板.psd\",\"source_sha256\":\"8c7363ec4cc79c8a97b236df50c33a8f8de2bb2ded18a068bbb706ebc914a8c8\",\"plan\":{\"ratio\":\"2比3\",\"width\":1200,\"height\":1800,\"stem\":\"加绒夹克模板_2比3\",\"source\":\"C:/Users/Administrator/Desktop/加绒夹克模板/加绒夹克模板.psd\",\"source_sha256\":\"8c7363ec4cc79c8a97b236df50c33a8f8de2bb2ded18a068bbb706ebc914a8c8\",\"source_copy\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/jacket-ratios-20261123/source-copy.psd\",\"hero\":{\"scale\":1.05,\"quad_left\":-14.8,\"quad_top\":287.85},\"translations\":{\"logo\":[10,20],\"warm\":[0,63],\"title\":[0,142],\"subtitle\":[0,152],\"heat\":[0,287],\"wind\":[0,380],\"soft\":[0,462],\"brand\":[-40,555]}},\"source_layers\":[{\"id\":44,\"name\":\"字体与布局参数\",\"path\":\"/99_制作规范与字体参数（隐藏）/字体与布局参数\",\"bounds\":[19,219,1177,746],\"effective_visible\":false,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"{\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123143438_59_2.jpg\\\",\\\"source_sha256\\\":\\\"2d8c4ffc46128de4646c578d7cb25a4649f3340beff3720ce2e4d23904d69dc2\\\",\\\"spec_sha256\\\":\\\"2d22474ca0244c0f3f1825758a78abbe70a8ba8c81f22ab9fa552919d16be608\\\",\\\"layers\\\":[{\\\"id\\\":10,\\\"name\\\":\\\"04_文案（原生可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,169,795,1180],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":38,\\\"name\\\":\\\"Baleno/班尼路（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[485,1135,795,1180],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"font\\\":\\\"MicrosoftYaHei\\\",\\\"size\\\":46.9200325012207,\\\"tracking\\\":0,\\\"leading\\\":52.5504379272461,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":36,\\\"name\\\":\\\"柔软亲肤（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,986,194,1018],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"柔软亲肤\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":32.8274917602539,\\\"tracking\\\":-23,\\\"leading\\\":36.2114601135254,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":34,\\\"name\\\":\\\"防风抗寒（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[67,769,194,800],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"防风抗寒\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":30.999792098999,\\\"tracking\\\":41,\\\"leading\\\":35.2984275817871,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":32,\\\"name\\\":\\\"蓄热保暖（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[66,557,194,590],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"蓄热保暖\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":32.5769004821777,\\\"tracking\\\":-33,\\\"leading\\\":35.9350357055664,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":30,\\\"name\\\":\\\"内里加绒加厚（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[67,330,289,361],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"内里加绒加厚\\\",\\\"font\\\":\\\"SimHei\\\",\\\"size\\\":32.429370880127,\\\"tracking\\\":164,\\\"leading\\\":35.7350730895996,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":28,\\\"name\\\":\\\"潮牌外套（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,234,303,291],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"潮牌外套\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":56.1623611450195,\\\"tracking\\\":54,\\\"leading\\\":62.8476181030273,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":26,\\\"name\\\":\\\"warm+（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[143,169,270,192],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"warm+\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":40.1813545227051,\\\"tracking\\\":0,\\\"leading\\\":45.003116607666,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":8,\\\"name\\\":\\\"03_装饰图标与底板（独立可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[30,25,1125,1095],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":24,\\\"name\\\":\\\"标题右下引号横\\\",\\\"visible\\\":true,\\\"bounds\\\":[299,299,323,303],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":23,\\\"name\\\":\\\"标题右下引号竖\\\",\\\"visible\\\":true,\\\"bounds\\\":[318,265,323,303],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":22,\\\"name\\\":\\\"标题左上引号横\\\",\\\"visible\\\":true,\\\"bounds\\\":[41,223,63,228],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":21,\\\"name\\\":\\\"标题左上引号竖\\\",\\\"visible\\\":true,\\\"bounds\\\":[41,223,46,261],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":20,\\\"name\\\":\\\"warm标签白底与橙色圆角边框\\\",\\\"visible\\\":true,\\\"bounds\\\":[126,152,286,211],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":19,\\\"name\\\":\\\"内里加绒加厚_橙红渐变底板\\\",\\\"visible\\\":true,\\\"bounds\\\":[48,318,306,374],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":18,\\\"name\\\":\\\"柔软亲肤图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[54,828,199,973],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":17,\\\"name\\\":\\\"防风抗寒图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[53,610,200,755],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":16,\\\"name\\\":\\\"蓄热保暖图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[53,403,200,546],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":15,\\\"name\\\":\\\"warm火焰图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,152,124,212],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":14,\\\"name\\\":\\\"品牌标识_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[30,25,213,149],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":12,\\\"name\\\":\\\"主商品_双击替换图片_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[276,83,1125,1095],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":6,\\\"name\\\":\\\"02_独立图片与固定窗口\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,0,0],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":4,\\\"name\\\":\\\"01B_小图底板（独立可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,0,0],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":3,\\\"name\\\":\\\"01_主图像与背景（嵌入智能对象）\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,1200,1200],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"spec\\\":{\\\"key\\\":\\\"brown-jacket\\\",\\\"folder\\\":\\\"brown-jacket\\\",\\\"stem\\\":\\\"加绒夹克模板\\\",\\\"width\\\":1200,\\\"height\\\":1200,\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123143438_59_2.jpg\\\",\\\"source_sha256\\\":\\\"2d8c4ffc46128de4646c578d7cb25a4649f3340beff3720ce2e4d23904d69dc2\\\",\\\"photograph\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/white.png\\\",\\\"photograph_sha256\\\":\\\"b986d545e983fa0599154ec5f3903ddadb3fd58eafe1006bfe87377c7f9bf821\\\",\\\"stage_dir\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/stage\\\",\\\"elements\\\":[{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"主商品_双击替换图片\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/main-garment.png\\\",\\\"box\\\":[0,0,1200,1200],\\\"source_mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/main-garment-mask-square.png\\\"},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"品牌标识\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/品牌标识.png\\\",\\\"box\\\":[27.5409836065574,24.5901639344262,212.459016393443,148.524590163934]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"warm火焰图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/warm火焰图标.png\\\",\\\"box\\\":[64.9180327868852,152.459016393443,123.934426229508,212.459016393443]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"蓄热保暖图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/蓄热保暖图标.png\\\",\\\"box\\\":[53.1147540983607,403.27868852459,199.672131147541,545.901639344262]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"防风抗寒图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/防风抗寒图标.png\\\",\\\"box\\\":[53.1147540983607,609.83606557377,199.672131147541,754.426229508197]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"柔软亲肤图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/柔软亲肤图标.png\\\",\\\"box\\\":[54.0983606557377,828.196721311475,199.672131147541,972.786885245902]},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"内里加绒加厚_橙红渐变底板\\\",\\\"box\\\":[48.1967213114754,318.688524590164,305.901639344262,373.770491803279],\\\"radius\\\":8.85245901639344,\\\"color\\\":[248,112,48],\\\"gradient\\\":{\\\"colors\\\":[[249,141,50],[246,70,46]],\\\"angle\\\":0}},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"warm标签白底与橙色圆角边框\\\",\\\"box\\\":[132.786885245902,158.360655737705,279.344262295082,204.590163934426],\\\"radius\\\":11.8032786885246,\\\"color\\\":[255,255,255],\\\"stroke\\\":{\\\"width\\\":3.9344262295082,\\\"color\\\":[225,115,78]}},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题左上引号竖\\\",\\\"box\\\":[41.3114754098361,223.27868852459,45.2459016393443,260.655737704918],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题左上引号横\\\",\\\"box\\\":[41.3114754098361,223.27868852459,62.9508196721311,227.213114754098],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题右下引号竖\\\",\\\"box\\\":[318.688524590164,265.573770491803,322.622950819672,302.950819672131],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题右下引号横\\\",\\\"box\\\":[299.016393442623,299.016393442623,322.622950819672,302.950819672131],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"warm+\\\",\\\"text\\\":\\\"warm+\\\",\\\"box\\\":[143.606557377049,168.196721311475,270.491803278689,193.770491803279],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"color\\\":[224,111,76],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"潮牌外套\\\",\\\"text\\\":\\\"潮牌外套\\\",\\\"box\\\":[64.9180327868852,234.098360655738,302.950819672131,291.147540983607],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":true,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"内里加绒加厚\\\",\\\"text\\\":\\\"内里加绒加厚\\\",\\\"box\\\":[66.8852459016393,330.491803278689,289.180327868852,360.983606557377],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"color\\\":[255,255,255],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"蓄热保暖\\\",\\\"text\\\":\\\"蓄热保暖\\\",\\\"box\\\":[65.9016393442623,557.704918032787,193.770491803279,589.180327868852],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"防风抗寒\\\",\\\"text\\\":\\\"防风抗寒\\\",\\\"box\\\":[66.8852459016393,769.180327868852,193.770491803279,800.655737704918],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"柔软亲肤\\\",\\\"text\\\":\\\"柔软亲肤\\\",\\\"box\\\":[64.9180327868852,986.55737704918,193.770491803279,1018.03278688525],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"Baleno/班尼路\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"box\\\":[484.918032786885,1134.09836065574,794.754098360656,1181.31147540984],\\\"preferred_font\\\":\\\"MicrosoftYaHei\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0}],\\\"source_crop\\\":[0,715,1220,1935],\\\"scale\\\":0.98360655737705,\\\"mask_revision\\\":1,\\\"spec_sha256\\\":\\\"2d22474ca0244c0f3f1825758a78abbe70a8ba8c81f22ab9fa552919d16be608\\\"}}\",\"font\":\"ArialMT\",\"size\":8,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":42,\"name\":\"使用说明与素材边界\",\"path\":\"/99_制作规范与字体参数（隐藏）/使用说明与素材边界\",\"bounds\":[20,24,926,142],\"effective_visible\":false,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"分层重建模板 / brown-jacket / 1200×1200px / 72 PPI\\r文字为原生可编辑图层；主图、辅图和图标为嵌入式智能对象。\\r小图只替换/移动/缩放窗口内的图片，外层显示蒙版与边框固定。\\r照片来自原合成JPG可见像素；被原图文覆盖的相机原始像素不可恢复。\\r中文和warm+按原图重建；品牌标识与三图标保留原始笔画和颜色。\\r先裁截图到[0,715,1220,1935]1220方形，再等比1200；去找同款UI。商品采用原始像素智能对象与可编辑蒙版。字体、字号、字距、边界与源SHA记录在下一隐藏文字层。\",\"font\":\"MicrosoftYaHei\",\"size\":12,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":39,\"name\":\"99_制作规范与字体参数（隐藏）\",\"path\":\"/99_制作规范与字体参数（隐藏）\",\"bounds\":[19,24,1177,746],\"effective_visible\":false,\"type\":\"LayerSet\"},{\"id\":38,\"name\":\"Baleno/班尼路（可编辑）\",\"path\":\"/04_文案（原生可编辑）/Baleno/班尼路（可编辑）\",\"bounds\":[485,1135,795,1180],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":46.9200286865234,\"tracking\":0,\"leading\":52.5504417419434,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":36,\"name\":\"柔软亲肤（可编辑）\",\"path\":\"/04_文案（原生可编辑）/柔软亲肤（可编辑）\",\"bounds\":[65,986,194,1018],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"柔软亲肤\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":32.8274917602539,\"tracking\":-23,\"leading\":36.2114601135254,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":34,\"name\":\"防风抗寒（可编辑）\",\"path\":\"/04_文案（原生可编辑）/防风抗寒（可编辑）\",\"bounds\":[67,769,194,800],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"防风抗寒\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":30.9997901916504,\"tracking\":41,\"leading\":35.2984313964844,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":32,\"name\":\"蓄热保暖（可编辑）\",\"path\":\"/04_文案（原生可编辑）/蓄热保暖（可编辑）\",\"bounds\":[66,557,194,590],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"蓄热保暖\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":32.5769004821777,\"tracking\":-33,\"leading\":35.9350395202637,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":30,\"name\":\"内里加绒加厚（可编辑）\",\"path\":\"/04_文案（原生可编辑）/内里加绒加厚（可编辑）\",\"bounds\":[67,330,289,361],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"内里加绒加厚\",\"font\":\"SimHei\",\"size\":32.429370880127,\"tracking\":164,\"leading\":35.7350692749023,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":28,\"name\":\"潮牌外套（可编辑）\",\"path\":\"/04_文案（原生可编辑）/潮牌外套（可编辑）\",\"bounds\":[65,234,303,291],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"潮牌外套\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":56.1623611450195,\"tracking\":54,\"leading\":62.8476219177246,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":26,\"name\":\"warm+（可编辑）\",\"path\":\"/04_文案（原生可编辑）/warm+（可编辑）\",\"bounds\":[143,169,270,192],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"warm+\",\"font\":\"Arial-BoldMT\",\"size\":40.1813507080078,\"tracking\":0,\"leading\":45.0031204223633,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":10,\"name\":\"04_文案（原生可编辑）\",\"path\":\"/04_文案（原生可编辑）\",\"bounds\":[65,169,795,1180],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":24,\"name\":\"标题右下引号横\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题右下引号横\",\"bounds\":[299,299,323,303],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":23,\"name\":\"标题右下引号竖\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题右下引号竖\",\"bounds\":[318,265,323,303],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":22,\"name\":\"标题左上引号横\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题左上引号横\",\"bounds\":[41,223,63,228],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":21,\"name\":\"标题左上引号竖\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题左上引号竖\",\"bounds\":[41,223,46,261],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":20,\"name\":\"warm标签白底与橙色圆角边框\",\"path\":\"/03_装饰图标与底板（独立可编辑）/warm标签白底与橙色圆角边框\",\"bounds\":[127,153,285,210],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":19,\"name\":\"内里加绒加厚_橙红渐变底板\",\"path\":\"/03_装饰图标与底板（独立可编辑）/内里加绒加厚_橙红渐变底板\",\"bounds\":[48,318,306,374],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":18,\"name\":\"柔软亲肤图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/柔软亲肤图标_独立装饰\",\"bounds\":[54,828,199,973],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[54,828,200,828,200,973,54,973],\"embeddedSize\":{\"width\":148,\"height\":147},\"linked\":false},{\"id\":17,\"name\":\"防风抗寒图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/防风抗寒图标_独立装饰\",\"bounds\":[53,610,200,755],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[53,610,200,610,200,755,53,755],\"embeddedSize\":{\"width\":149,\"height\":147},\"linked\":false},{\"id\":16,\"name\":\"蓄热保暖图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/蓄热保暖图标_独立装饰\",\"bounds\":[53,403,200,546],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[53,403,200,403,200,546,53,546],\"embeddedSize\":{\"width\":149,\"height\":145},\"linked\":false},{\"id\":15,\"name\":\"warm火焰图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/warm火焰图标_独立装饰\",\"bounds\":[65,152,124,212],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[65,152,124,152,124,212,65,212],\"embeddedSize\":{\"width\":60,\"height\":61},\"linked\":false},{\"id\":14,\"name\":\"品牌标识_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/品牌标识_独立装饰\",\"bounds\":[30,25,213,149],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[28,25,213,25,213,149,28,149],\"embeddedSize\":{\"width\":188,\"height\":126},\"linked\":false},{\"id\":12,\"name\":\"主商品_双击替换图片_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/主商品_双击替换图片_独立装饰\",\"bounds\":[276,83,1125,1095],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":true,\"maskLinked\":true,\"transform\":[0,0,1200,0,1200,1200,0,1200],\"embeddedSize\":{\"width\":1220,\"height\":1220},\"linked\":false},{\"id\":8,\"name\":\"03_装饰图标与底板（独立可编辑）\",\"path\":\"/03_装饰图标与底板（独立可编辑）\",\"bounds\":[30,25,1125,1095],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":6,\"name\":\"02_独立图片与固定窗口\",\"path\":\"/02_独立图片与固定窗口\",\"bounds\":[0,0,0,0],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":4,\"name\":\"01B_小图底板（独立可编辑）\",\"path\":\"/01B_小图底板（独立可编辑）\",\"bounds\":[0,0,0,0],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":3,\"name\":\"01_主图像与背景（嵌入智能对象）\",\"path\":\"/01_主图像与背景（嵌入智能对象）\",\"bounds\":[0,0,1200,1200],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[0,0,1200,0,1200,1200,0,1200],\"embeddedSize\":{\"width\":1200,\"height\":1200},\"linked\":false}],\"derived_layers\":[{\"id\":44,\"name\":\"字体与布局参数\",\"path\":\"/99_制作规范与字体参数（隐藏）/字体与布局参数\",\"bounds\":[19,219,1177,746],\"effective_visible\":false,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"{\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123143438_59_2.jpg\\\",\\\"source_sha256\\\":\\\"2d8c4ffc46128de4646c578d7cb25a4649f3340beff3720ce2e4d23904d69dc2\\\",\\\"spec_sha256\\\":\\\"2d22474ca0244c0f3f1825758a78abbe70a8ba8c81f22ab9fa552919d16be608\\\",\\\"layers\\\":[{\\\"id\\\":10,\\\"name\\\":\\\"04_文案（原生可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,169,795,1180],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":38,\\\"name\\\":\\\"Baleno/班尼路（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[485,1135,795,1180],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"font\\\":\\\"MicrosoftYaHei\\\",\\\"size\\\":46.9200325012207,\\\"tracking\\\":0,\\\"leading\\\":52.5504379272461,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":36,\\\"name\\\":\\\"柔软亲肤（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,986,194,1018],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"柔软亲肤\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":32.8274917602539,\\\"tracking\\\":-23,\\\"leading\\\":36.2114601135254,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":34,\\\"name\\\":\\\"防风抗寒（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[67,769,194,800],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"防风抗寒\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":30.999792098999,\\\"tracking\\\":41,\\\"leading\\\":35.2984275817871,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":32,\\\"name\\\":\\\"蓄热保暖（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[66,557,194,590],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"蓄热保暖\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":32.5769004821777,\\\"tracking\\\":-33,\\\"leading\\\":35.9350357055664,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":30,\\\"name\\\":\\\"内里加绒加厚（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[67,330,289,361],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"内里加绒加厚\\\",\\\"font\\\":\\\"SimHei\\\",\\\"size\\\":32.429370880127,\\\"tracking\\\":164,\\\"leading\\\":35.7350730895996,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":28,\\\"name\\\":\\\"潮牌外套（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,234,303,291],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"潮牌外套\\\",\\\"font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"size\\\":56.1623611450195,\\\"tracking\\\":54,\\\"leading\\\":62.8476181030273,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":26,\\\"name\\\":\\\"warm+（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[143,169,270,192],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"warm+\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":40.1813545227051,\\\"tracking\\\":0,\\\"leading\\\":45.003116607666,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":8,\\\"name\\\":\\\"03_装饰图标与底板（独立可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[30,25,1125,1095],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":24,\\\"name\\\":\\\"标题右下引号横\\\",\\\"visible\\\":true,\\\"bounds\\\":[299,299,323,303],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":23,\\\"name\\\":\\\"标题右下引号竖\\\",\\\"visible\\\":true,\\\"bounds\\\":[318,265,323,303],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":22,\\\"name\\\":\\\"标题左上引号横\\\",\\\"visible\\\":true,\\\"bounds\\\":[41,223,63,228],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":21,\\\"name\\\":\\\"标题左上引号竖\\\",\\\"visible\\\":true,\\\"bounds\\\":[41,223,46,261],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":20,\\\"name\\\":\\\"warm标签白底与橙色圆角边框\\\",\\\"visible\\\":true,\\\"bounds\\\":[126,152,286,211],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":19,\\\"name\\\":\\\"内里加绒加厚_橙红渐变底板\\\",\\\"visible\\\":true,\\\"bounds\\\":[48,318,306,374],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SOLIDFILL\\\"},{\\\"id\\\":18,\\\"name\\\":\\\"柔软亲肤图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[54,828,199,973],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":17,\\\"name\\\":\\\"防风抗寒图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[53,610,200,755],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":16,\\\"name\\\":\\\"蓄热保暖图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[53,403,200,546],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":15,\\\"name\\\":\\\"warm火焰图标_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[65,152,124,212],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":14,\\\"name\\\":\\\"品牌标识_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[30,25,213,149],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":12,\\\"name\\\":\\\"主商品_双击替换图片_独立装饰\\\",\\\"visible\\\":true,\\\"bounds\\\":[276,83,1125,1095],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":6,\\\"name\\\":\\\"02_独立图片与固定窗口\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,0,0],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":4,\\\"name\\\":\\\"01B_小图底板（独立可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,0,0],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":3,\\\"name\\\":\\\"01_主图像与背景（嵌入智能对象）\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,1200,1200],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"spec\\\":{\\\"key\\\":\\\"brown-jacket\\\",\\\"folder\\\":\\\"brown-jacket\\\",\\\"stem\\\":\\\"加绒夹克模板\\\",\\\"width\\\":1200,\\\"height\\\":1200,\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123143438_59_2.jpg\\\",\\\"source_sha256\\\":\\\"2d8c4ffc46128de4646c578d7cb25a4649f3340beff3720ce2e4d23904d69dc2\\\",\\\"photograph\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/white.png\\\",\\\"photograph_sha256\\\":\\\"b986d545e983fa0599154ec5f3903ddadb3fd58eafe1006bfe87377c7f9bf821\\\",\\\"stage_dir\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/stage\\\",\\\"elements\\\":[{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"主商品_双击替换图片\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/main-garment.png\\\",\\\"box\\\":[0,0,1200,1200],\\\"source_mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/main-garment-mask-square.png\\\"},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"品牌标识\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/品牌标识.png\\\",\\\"box\\\":[27.5409836065574,24.5901639344262,212.459016393443,148.524590163934]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"warm火焰图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/warm火焰图标.png\\\",\\\"box\\\":[64.9180327868852,152.459016393443,123.934426229508,212.459016393443]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"蓄热保暖图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/蓄热保暖图标.png\\\",\\\"box\\\":[53.1147540983607,403.27868852459,199.672131147541,545.901639344262]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"防风抗寒图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/防风抗寒图标.png\\\",\\\"box\\\":[53.1147540983607,609.83606557377,199.672131147541,754.426229508197]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"柔软亲肤图标\\\",\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/brown-jacket-template-20261123/assets/柔软亲肤图标.png\\\",\\\"box\\\":[54.0983606557377,828.196721311475,199.672131147541,972.786885245902]},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"内里加绒加厚_橙红渐变底板\\\",\\\"box\\\":[48.1967213114754,318.688524590164,305.901639344262,373.770491803279],\\\"radius\\\":8.85245901639344,\\\"color\\\":[248,112,48],\\\"gradient\\\":{\\\"colors\\\":[[249,141,50],[246,70,46]],\\\"angle\\\":0}},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"warm标签白底与橙色圆角边框\\\",\\\"box\\\":[132.786885245902,158.360655737705,279.344262295082,204.590163934426],\\\"radius\\\":11.8032786885246,\\\"color\\\":[255,255,255],\\\"stroke\\\":{\\\"width\\\":3.9344262295082,\\\"color\\\":[225,115,78]}},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题左上引号竖\\\",\\\"box\\\":[41.3114754098361,223.27868852459,45.2459016393443,260.655737704918],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题左上引号横\\\",\\\"box\\\":[41.3114754098361,223.27868852459,62.9508196721311,227.213114754098],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题右下引号竖\\\",\\\"box\\\":[318.688524590164,265.573770491803,322.622950819672,302.950819672131],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"shape\\\",\\\"name\\\":\\\"标题右下引号横\\\",\\\"box\\\":[299.016393442623,299.016393442623,322.622950819672,302.950819672131],\\\"color\\\":[0,0,0],\\\"radius\\\":null},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"warm+\\\",\\\"text\\\":\\\"warm+\\\",\\\"box\\\":[143.606557377049,168.196721311475,270.491803278689,193.770491803279],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"color\\\":[224,111,76],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"潮牌外套\\\",\\\"text\\\":\\\"潮牌外套\\\",\\\"box\\\":[64.9180327868852,234.098360655738,302.950819672131,291.147540983607],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":true,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"内里加绒加厚\\\",\\\"text\\\":\\\"内里加绒加厚\\\",\\\"box\\\":[66.8852459016393,330.491803278689,289.180327868852,360.983606557377],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"color\\\":[255,255,255],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"蓄热保暖\\\",\\\"text\\\":\\\"蓄热保暖\\\",\\\"box\\\":[65.9016393442623,557.704918032787,193.770491803279,589.180327868852],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"防风抗寒\\\",\\\"text\\\":\\\"防风抗寒\\\",\\\"box\\\":[66.8852459016393,769.180327868852,193.770491803279,800.655737704918],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"柔软亲肤\\\",\\\"text\\\":\\\"柔软亲肤\\\",\\\"box\\\":[64.9180327868852,986.55737704918,193.770491803279,1018.03278688525],\\\"preferred_font\\\":\\\"MicrosoftYaHei-Bold\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"Baleno/班尼路\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"box\\\":[484.918032786885,1134.09836065574,794.754098360656,1181.31147540984],\\\"preferred_font\\\":\\\"MicrosoftYaHei\\\",\\\"fauxBold\\\":false,\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0}],\\\"source_crop\\\":[0,715,1220,1935],\\\"scale\\\":0.98360655737705,\\\"mask_revision\\\":1,\\\"spec_sha256\\\":\\\"2d22474ca0244c0f3f1825758a78abbe70a8ba8c81f22ab9fa552919d16be608\\\"}}\",\"font\":\"ArialMT\",\"size\":8,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":42,\"name\":\"使用说明与素材边界\",\"path\":\"/99_制作规范与字体参数（隐藏）/使用说明与素材边界\",\"bounds\":[20,24,926,142],\"effective_visible\":false,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"分层重建模板 / brown-jacket / 1200×1200px / 72 PPI\\r文字为原生可编辑图层；主图、辅图和图标为嵌入式智能对象。\\r小图只替换/移动/缩放窗口内的图片，外层显示蒙版与边框固定。\\r照片来自原合成JPG可见像素；被原图文覆盖的相机原始像素不可恢复。\\r中文和warm+按原图重建；品牌标识与三图标保留原始笔画和颜色。\\r先裁截图到[0,715,1220,1935]1220方形，再等比1200；去找同款UI。商品采用原始像素智能对象与可编辑蒙版。字体、字号、字距、边界与源SHA记录在下一隐藏文字层。\",\"font\":\"MicrosoftYaHei\",\"size\":12,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":39,\"name\":\"99_制作规范与字体参数（隐藏）\",\"path\":\"/99_制作规范与字体参数（隐藏）\",\"bounds\":[19,24,1177,746],\"effective_visible\":false,\"type\":\"LayerSet\"},{\"id\":38,\"name\":\"Baleno/班尼路（可编辑）\",\"path\":\"/04_文案（原生可编辑）/Baleno/班尼路（可编辑）\",\"bounds\":[445,1690,755,1735],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":46.9200286865234,\"tracking\":0,\"leading\":52.5504417419434,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":36,\"name\":\"柔软亲肤（可编辑）\",\"path\":\"/04_文案（原生可编辑）/柔软亲肤（可编辑）\",\"bounds\":[65,1448,194,1480],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"柔软亲肤\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":32.8274917602539,\"tracking\":-23,\"leading\":36.2114601135254,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":34,\"name\":\"防风抗寒（可编辑）\",\"path\":\"/04_文案（原生可编辑）/防风抗寒（可编辑）\",\"bounds\":[67,1149,194,1180],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"防风抗寒\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":30.9997901916504,\"tracking\":41,\"leading\":35.2984313964844,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":32,\"name\":\"蓄热保暖（可编辑）\",\"path\":\"/04_文案（原生可编辑）/蓄热保暖（可编辑）\",\"bounds\":[66,844,194,877],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"蓄热保暖\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":32.5769004821777,\"tracking\":-33,\"leading\":35.9350395202637,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":30,\"name\":\"内里加绒加厚（可编辑）\",\"path\":\"/04_文案（原生可编辑）/内里加绒加厚（可编辑）\",\"bounds\":[67,482,289,513],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"内里加绒加厚\",\"font\":\"SimHei\",\"size\":32.429370880127,\"tracking\":164,\"leading\":35.7350692749023,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":28,\"name\":\"潮牌外套（可编辑）\",\"path\":\"/04_文案（原生可编辑）/潮牌外套（可编辑）\",\"bounds\":[65,376,303,433],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"潮牌外套\",\"font\":\"MicrosoftYaHei-Bold\",\"size\":56.1623611450195,\"tracking\":54,\"leading\":62.8476219177246,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":26,\"name\":\"warm+（可编辑）\",\"path\":\"/04_文案（原生可编辑）/warm+（可编辑）\",\"bounds\":[143,232,270,255],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"hasUserMask\":false,\"maskLinked\":false,\"text\":\"warm+\",\"font\":\"Arial-BoldMT\",\"size\":40.1813507080078,\"tracking\":0,\"leading\":45.0031204223633,\"horizontalScale\":100,\"verticalScale\":100,\"textTransform\":{\"xx\":1,\"xy\":0,\"yx\":0,\"yy\":1}},{\"id\":10,\"name\":\"04_文案（原生可编辑）\",\"path\":\"/04_文案（原生可编辑）\",\"bounds\":[65,232,755,1735],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":24,\"name\":\"标题右下引号横\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题右下引号横\",\"bounds\":[299,441,323,445],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":23,\"name\":\"标题右下引号竖\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题右下引号竖\",\"bounds\":[318,407,323,445],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":22,\"name\":\"标题左上引号横\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题左上引号横\",\"bounds\":[41,365,63,370],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":21,\"name\":\"标题左上引号竖\",\"path\":\"/03_装饰图标与底板（独立可编辑）/标题左上引号竖\",\"bounds\":[41,365,46,403],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":20,\"name\":\"warm标签白底与橙色圆角边框\",\"path\":\"/03_装饰图标与底板（独立可编辑）/warm标签白底与橙色圆角边框\",\"bounds\":[127,216,285,273],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":19,\"name\":\"内里加绒加厚_橙红渐变底板\",\"path\":\"/03_装饰图标与底板（独立可编辑）/内里加绒加厚_橙红渐变底板\",\"bounds\":[48,470,306,526],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SOLIDFILL\",\"hasUserMask\":false,\"maskLinked\":false},{\"id\":18,\"name\":\"柔软亲肤图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/柔软亲肤图标_独立装饰\",\"bounds\":[54,1290,199,1435],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[54,1290,200,1290,200,1435,54,1435],\"embeddedSize\":{\"width\":148,\"height\":147},\"linked\":false},{\"id\":17,\"name\":\"防风抗寒图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/防风抗寒图标_独立装饰\",\"bounds\":[53,990,200,1135],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[53,990,200,990,200,1135,53,1135],\"embeddedSize\":{\"width\":149,\"height\":147},\"linked\":false},{\"id\":16,\"name\":\"蓄热保暖图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/蓄热保暖图标_独立装饰\",\"bounds\":[53,690,200,833],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[53,690,200,690,200,833,53,833],\"embeddedSize\":{\"width\":149,\"height\":145},\"linked\":false},{\"id\":15,\"name\":\"warm火焰图标_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/warm火焰图标_独立装饰\",\"bounds\":[65,215,124,275],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[65,215,124,215,124,275,65,275],\"embeddedSize\":{\"width\":60,\"height\":61},\"linked\":false},{\"id\":14,\"name\":\"品牌标识_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/品牌标识_独立装饰\",\"bounds\":[40,45,223,169],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[38,45,223,45,223,169,38,169],\"embeddedSize\":{\"width\":188,\"height\":126},\"linked\":false},{\"id\":12,\"name\":\"主商品_双击替换图片_独立装饰\",\"path\":\"/03_装饰图标与底板（独立可编辑）/主商品_双击替换图片_独立装饰\",\"bounds\":[275,375,1166,1438],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":true,\"maskLinked\":true,\"transform\":[-15,288,1245,288,1245,1548,-15,1548],\"embeddedSize\":{\"width\":1220,\"height\":1220},\"linked\":false},{\"id\":8,\"name\":\"03_装饰图标与底板（独立可编辑）\",\"path\":\"/03_装饰图标与底板（独立可编辑）\",\"bounds\":[40,45,1166,1438],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":6,\"name\":\"02_独立图片与固定窗口\",\"path\":\"/02_独立图片与固定窗口\",\"bounds\":[0,0,0,0],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":4,\"name\":\"01B_小图底板（独立可编辑）\",\"path\":\"/01B_小图底板（独立可编辑）\",\"bounds\":[0,0,0,0],\"effective_visible\":true,\"type\":\"LayerSet\"},{\"id\":3,\"name\":\"01_主图像与背景（嵌入智能对象）\",\"path\":\"/01_主图像与背景（嵌入智能对象）\",\"bounds\":[0,0,1200,1800],\"effective_visible\":true,\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"hasUserMask\":false,\"maskLinked\":false,\"transform\":[0,0,1200,0,1200,1800,0,1800],\"embeddedSize\":{\"width\":1200,\"height\":1200},\"linked\":false}]}",
+   "font": "ArialMT",
+   "size": "8",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）/使用说明与素材边界",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    20.0,
+    25.0,
+    492.0,
+    100.0
+   ],
+   "text": "基于1200方版夹克PSD适配的2比3版本 / 1200×1800px / 72 PPI\n商品和蒙版等比适配并完整保留，文字和图标独立，字体字号和字距行距保持原方版样式。\n所有商品原始像素保留在嵌入式智能对象中；仅白色背景按新画布延展。\n具体来源、最终四角、可见范围与文字前后参数记录在下一层。",
+   "font": "MicrosoftYaHei",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/Baleno/班尼路（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    445.0,
+    1690.0,
+    755.0,
+    1735.0
+   ],
+   "text": "Baleno/班尼路",
+   "font": "MicrosoftYaHei",
+   "size": "46.92",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/柔软亲肤（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    72.0,
+    1184.0,
+    202.0,
+    1216.0
+   ],
+   "text": "柔软亲肤",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "32.83",
+   "track": "-23",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/防风抗寒（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    69.0,
+    953.0,
+    195.0,
+    984.0
+   ],
+   "text": "防风抗寒",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "31",
+   "track": "41",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/蓄热保暖（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    73.0,
+    733.0,
+    200.0,
+    766.0
+   ],
+   "text": "蓄热保暖",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "32.58",
+   "track": "-33",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/内里加绒加厚（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    67.0,
+    482.0,
+    289.0,
+    513.0
+   ],
+   "text": "内里加绒加厚",
+   "font": "SimHei",
+   "size": "32.43",
+   "track": "164",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/潮牌外套（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    65.0,
+    376.0,
+    303.0,
+    433.0
+   ],
+   "text": "潮牌外套",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "56.16",
+   "track": "54",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原生可编辑）/warm+（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    143.0,
+    232.0,
+    270.0,
+    255.0
+   ],
+   "text": "warm+",
+   "font": "Arial-BoldMT",
+   "size": "40.18",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "E06F4C",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "01_主图像与背景（嵌入智能对象）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1800.0
+   ],
+   "soCanvas": "1200x1200",
+   "corners": "0,0,1200,0,1200,1800,0,1800"
+  },
+  {
+   "path": "SK/标牌层_黑",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    409.0,
+    577.0,
+    576.0,
+    779.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "491.59,537.51,645.74,616.05,539.96,823.66,385.81,745.11"
+  },
+  {
+   "path": "BO/标牌层_白",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    408.0,
+    580.0,
+    544.0,
+    776.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "461.23,549.25,614.4,605,539.84,809.85,386.67,754.1"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/柔软亲肤图标_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    53.0,
+    1022.0,
+    198.0,
+    1167.0
+   ],
+   "soCanvas": "148x147",
+   "corners": "53,1022,199,1022,199,1167,53,1167"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/防风抗寒图标_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    53.0,
+    794.0,
+    200.0,
+    939.0
+   ],
+   "soCanvas": "149x147",
+   "corners": "53,794,200,794,200,939,53,939"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/蓄热保暖图标_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    56.0,
+    577.0,
+    203.0,
+    720.0
+   ],
+   "soCanvas": "149x145",
+   "corners": "56,577,203,577,203,720,56,720"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/warm火焰图标_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    65.0,
+    215.0,
+    124.0,
+    275.0
+   ],
+   "soCanvas": "60x61",
+   "corners": "65,215,124,215,124,275,65,275"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/品牌标识_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    40.0,
+    45.0,
+    223.0,
+    169.0
+   ],
+   "soCanvas": "188x126",
+   "corners": "38,45,223,45,223,169,38,169"
+  },
+  {
+   "path": "03_装饰图标与底板（独立可编辑）/主商品_双击替换图片_独立装饰",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    275.0,
+    375.0,
+    1166.0,
+    1438.0
+   ],
+   "soCanvas": "1220x1220",
+   "corners": "-15,288,1245,288,1245,1548,-15,1548"
+  }
+ ],
+ "doc_name": "S16_2比3.psd",
+ "master": "G:/3.PS模板/AI模板/psd母版/上衣模板/主图1/S16_2比3.psd"
+}

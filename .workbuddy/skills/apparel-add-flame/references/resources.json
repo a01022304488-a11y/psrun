@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "fire_reference_root": "C:/Users/Administrator/Desktop/1/有火焰",
+  "plain_reference_root": "C:/Users/Administrator/Desktop/1/无火焰",
+  "raw_flame_root": "C:/ceshi/psd/psd组件",
+  "fleece_root": "C:/ceshi/psd/绒毛图片/各种绒毛集合",
+  "preferred_raw_flame_files": ["组件4源文件.psd", "组件7源文件.psd"],
+  "default_text_style": "F04",
+  "verified_2026_10_24": {
+    "raw_flame_root_exists": true,
+    "fleece_root_exists": true,
+    "fire_reference_root_exists": true,
+    "plain_reference_root_exists": true,
+    "note": "四个路径已在本机逐个确认存在；psd组件 目录含 组件1-8 源文件.psd 及同名预览 JPG。"
+  },
+  "workbuddy_scaffold": {
+    "ps_channel": "C:/Users/Administrator/WorkBuddy/2026-10-16-13-28-36/ps-suite-mcp/src",
+    "run_dir": "C:/tmp/psrun",
+    "python": "C:/Users/Administrator/.workbuddy/binaries/python/envs/default/Scripts/python.exe",
+    "output_dir_rule": "C:/ceshi/输出/<款号>/（属 C:/ceshi/**，写入前需用户放行）",
+    "note": "ps/** 与 C:/ceshi/psd/** 对 bash/python 拒读写，脚本只在 run_dir 跑。"
+  },
+  "notes": "本次指定路径优先。路径只用于读取资源，不是默认输出目录；移机后更新本配置。这里记录原始特效与文字样式，未预制或声称存在可直接贴用的完整透明徽章。"
+}

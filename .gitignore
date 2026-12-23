@@ -1,0 +1,147 @@
+# ===== 资产与体积大户（不进 git，靠共享盘/网盘 + manifest 版本号）=====
+02_母版库/
+03_模板源/
+05_工作数据/
+99_软删除/
+01_部署包/
+
+# ===== 目录联接（Junction）：跟进去会把 2.8G 母版算进来 =====
+07_运行区/masters/
+07_运行区/psd/
+07_运行区/zhutu/
+
+# ===== 运行期产物 / 缓存 =====
+07_运行区/输出/
+07_运行区/psrun/_tmp/
+07_运行区/psrun/derived/
+07_运行区/psrun/bbox_cache/
+07_运行区/psrun/crop/
+07_运行区/psrun/mat/
+07_运行区/psrun/out/
+04_旧世代_psrun/
+
+# ===== 业务数据（含面料/文案，不入库）=====
+*.jsonl
+07_运行区/psrun/feishu_rows*
+
+# ===== 打包实验（含 venv 282M）=====
+06_工具/_poc/
+06_工具/_scan_out.txt
+
+# ===== Python / 编辑器 / 系统 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ===== 日志 =====
+*.log
+!00_文档/**/*.log
+
+# ===== 临时/备份 =====
+*.bak
+*.bak_*
+*.tmp
+~$*
+
+# 临时 pip 下载目录
+_piptest/
+
+# bundle 备份产物（本地快照，不入库）
+06_工具/_bundle/
+
+# 前端构建产物与依赖
+07_运行区/web-ui/node_modules/
+07_运行区/web-ui/dist/
+
+# 前端工程
+07_运行区/web-ui/node_modules/
+07_运行区/web-ui/dist/
+
+# 诊断脚本产物
+07_运行区/web-ui/dist-dev/
+07_运行区/_shot.png
+
+# 打包缓存（可重建，一单约 500MB）
+07_运行区/_pack/
+
+# 迁移工作区（清单/差异报告/备份）
+_迁移/
+
+# 归档区（5.1G，仅本地保留）；只跟踪还原索引
+90_归档/*
+!90_归档/RESTORE.md
+
+# 迁移工作区
+_迁移/
+
+# ===== 2026-11-23 本地库 / 大模型密钥 / 运行数据（绝不进 git）=====
+07_运行区/data/
+07_运行区/psrun/plans/
+07_运行区/psrun/jobs/
+07_运行区/psrun/feishu_rows.jsonl
+07_运行区/_日志/
+07_运行区/_回收站/
+07_运行区/_pack/
+
+# ===== 2026-11-24 多人开发清理（详见 00_文档/仓库提交规范.md）=====
+
+# 飞书导出中间产物：磁盘上 834 个，全部是运行期垃圾
+tbl*_*.ndjson
+tbl*_*.manifest.json
+*.ndjson
+
+# 一次性排查脚本（单人排障残留；要留存就提成正式模块，别放这里）
+07_运行区/psrun/_*.py
+07_运行区/_*.py
+07_运行区/_slots*.png
+
+# 规格备份目录
+07_运行区/psrun/specs_bak_*/
+
+# 运行缓存目录
+07_运行区/_归档/
+07_运行区/_cache/
+07_运行区/_fix_ops/
+07_运行区/tmp_view/
+07_运行区/api/_thumbs/
+07_运行区/api/_*.log
+
+# 个人工作记忆（不进团队库）
+.workbuddy/memory/
+
+# 密钥 / 本机环境变量
+.env
+*.env
+!*.env.example
+
+# 本机配置（含飞书 app_token / table_id / node 路径）；只提交脱敏模板 psrun.example.json
+07_运行区/config/psrun.json
+
+# ===== 2026-12-23 初始化仓库补规则（备份/缓存/资产，绝不入库）=====
+# 成品/同步/退回备份（约 47 GB）
+07_运行区/_成品备份/
+07_运行区/_成品备份_psd/
+07_运行区/_同步备份/
+07_运行区/_退回备份-*/
+*.bak-*
+*.bak2*
+07_运行区/psrun/specs/_bak*
+# 模板 PSD 资产（245 MB）
+07_运行区/templates/
+# PS 出图临时件
+07_运行区/psrun/_top_tmp/
+# 杂项临时
+07_运行区/_tmp/
+# 个人记忆历史
+.workbuddy/memory_历史/
+
+# 根临时目录
+/_tmp/

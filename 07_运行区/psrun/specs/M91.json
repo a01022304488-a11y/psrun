@@ -1,0 +1,615 @@
+{
+ "canvas": [
+  1200,
+  1200
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "99_制作说明与字体参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    25.0,
+    33.0,
+    464.0,
+    168.0
+   ]
+  },
+  {
+   "path": "98_原始截图参考（隐藏_不参与合成）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1179.0,
+    2560.0
+   ]
+  },
+  {
+   "path": "04_文案（全部原生可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    830.0,
+    165.0,
+    1145.0,
+    1026.0
+   ]
+  },
+  {
+   "path": "03_蓝色底条_白色边框_标签底（独立）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    818.0,
+    254.0,
+    1146.0,
+    1033.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    829.0,
+    346.0,
+    1141.0,
+    966.0
+   ]
+  },
+  {
+   "path": "01_主摄影场景（完整嵌入_双击可替换）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "00_不透明画布底色",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "99_制作说明与字体参数（隐藏）/使用说明（可编辑）",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    25.0,
+    33.0,
+    464.0,
+    168.0
+   ],
+   "text": "来源：用户提供截图；截图黑边与手机界面已裁除。\n左上logo、左下标识及旧图文仅在局部修补蒙版内清理。\n主照片双击其智能对象可替换；内嵌清理PSD保留原像素和局部修补。\n细节图仅替换固定窗口内的独立智能对象，外蒙版不随图片移动。\n文案、蓝条、白色边框、标签底和斜线均分别保留。\n本模板摄影素材是截图可见画幅，无法恢复截图未提供的相机原始画面。\n中文及英文按给定原图保留。三比例人物为等比变换，非整图拉长。",
+   "font": "MicrosoftYaHei",
+   "size": "14",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "98_原始截图参考（隐藏_不参与合成）/原始手机截图（隐藏_仅供对照）",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1179.0,
+    2560.0
+   ],
+   "soCanvas": "1179x2560",
+   "corners": "0,0,1179,0,1179,2560,0,2560"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/后袋标签（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    911.0,
+    995.0,
+    1058.0,
+    1026.0
+   ],
+   "text": "#时尚后袋",
+   "font": "MicrosoftYaHei",
+   "size": "31.66",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/前袋标签（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    906.0,
+    640.0,
+    1063.0,
+    673.0
+   ],
+   "text": "#弧形前袋",
+   "font": "MicrosoftYaHei",
+   "size": "33.67",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/英文说明（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    830.0,
+    319.0,
+    1145.0,
+    331.0
+   ],
+   "text": "SELECTED FABRIC,SOFT AND COMFORTABLE",
+   "font": "Arial-BoldMT",
+   "size": "13.89",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/副标题_立体裁剪帅气百搭（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    855.0,
+    267.0,
+    1110.0,
+    298.0
+   ],
+   "text": "立体裁剪 帅气百搭",
+   "font": "MicrosoftYaHei",
+   "size": "30.73",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/主标题_设计亮点（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    845.0,
+    165.0,
+    1131.0,
+    235.0
+   ],
+   "text": "设计亮点",
+   "font": "MicrosoftYaHei",
+   "size": "72.46",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_蓝色底条_白色边框_标签底（独立）/后袋标签白色底",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    863.0,
+    987.0,
+    1105.0,
+    1033.0
+   ]
+  },
+  {
+   "path": "03_蓝色底条_白色边框_标签底（独立）/后袋白色圆角边框",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    830.0,
+    699.0,
+    1140.0,
+    966.0
+   ]
+  },
+  {
+   "path": "03_蓝色底条_白色边框_标签底（独立）/前袋标签白色底",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    863.0,
+    633.0,
+    1105.0,
+    680.0
+   ]
+  },
+  {
+   "path": "03_蓝色底条_白色边框_标签底（独立）/前袋白色圆角边框",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    830.0,
+    346.0,
+    1140.0,
+    611.0
+   ]
+  },
+  {
+   "path": "03_蓝色底条_白色边框_标签底（独立）/蓝色圆角副标题底",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    818.0,
+    254.0,
+    1146.0,
+    311.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口/后袋细节_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    829.0,
+    699.0,
+    1141.0,
+    966.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口/前袋细节_固定显示窗口",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    829.0,
+    346.0,
+    1141.0,
+    611.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口/后袋细节_固定显示窗口/后袋细节_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    829.0,
+    699.0,
+    1141.0,
+    966.0
+   ],
+   "soCanvas": "300x257",
+   "corners": "829,699,1141,699,1141,966,829,966"
+  },
+  {
+   "path": "02_独立图片固定窗口/前袋细节_固定显示窗口/前袋细节_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    829.0,
+    346.0,
+    1141.0,
+    611.0
+   ],
+   "soCanvas": "300x255",
+   "corners": "829,346,1141,346,1141,611,829,611"
+  },
+  {
+   "path": "01_主摄影场景（完整嵌入_双击可替换）/主照片_清理底图（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ],
+   "soCanvas": "1200x1200",
+   "corners": "0,0,1200,0,1200,1200,0,1200"
+  }
+ ],
+ "sets": [
+  {
+   "path": "99_制作说明与字体参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    25.0,
+    33.0,
+    464.0,
+    168.0
+   ]
+  },
+  {
+   "path": "98_原始截图参考（隐藏_不参与合成）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1179.0,
+    2560.0
+   ]
+  },
+  {
+   "path": "04_文案（全部原生可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    830.0,
+    165.0,
+    1145.0,
+    1026.0
+   ]
+  },
+  {
+   "path": "03_蓝色底条_白色边框_标签底（独立）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    818.0,
+    254.0,
+    1146.0,
+    1033.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    829.0,
+    346.0,
+    1141.0,
+    966.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口/后袋细节_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    829.0,
+    699.0,
+    1141.0,
+    966.0
+   ]
+  },
+  {
+   "path": "02_独立图片固定窗口/前袋细节_固定显示窗口",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    829.0,
+    346.0,
+    1141.0,
+    611.0
+   ]
+  },
+  {
+   "path": "01_主摄影场景（完整嵌入_双击可替换）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "99_制作说明与字体参数（隐藏）/使用说明（可编辑）",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    25.0,
+    33.0,
+    464.0,
+    168.0
+   ],
+   "text": "来源：用户提供截图；截图黑边与手机界面已裁除。\n左上logo、左下标识及旧图文仅在局部修补蒙版内清理。\n主照片双击其智能对象可替换；内嵌清理PSD保留原像素和局部修补。\n细节图仅替换固定窗口内的独立智能对象，外蒙版不随图片移动。\n文案、蓝条、白色边框、标签底和斜线均分别保留。\n本模板摄影素材是截图可见画幅，无法恢复截图未提供的相机原始画面。\n中文及英文按给定原图保留。三比例人物为等比变换，非整图拉长。",
+   "font": "MicrosoftYaHei",
+   "size": "14",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/后袋标签（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    911.0,
+    995.0,
+    1058.0,
+    1026.0
+   ],
+   "text": "#时尚后袋",
+   "font": "MicrosoftYaHei",
+   "size": "31.66",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/前袋标签（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    906.0,
+    640.0,
+    1063.0,
+    673.0
+   ],
+   "text": "#弧形前袋",
+   "font": "MicrosoftYaHei",
+   "size": "33.67",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/英文说明（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    830.0,
+    319.0,
+    1145.0,
+    331.0
+   ],
+   "text": "SELECTED FABRIC,SOFT AND COMFORTABLE",
+   "font": "Arial-BoldMT",
+   "size": "13.89",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/副标题_立体裁剪帅气百搭（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    855.0,
+    267.0,
+    1110.0,
+    298.0
+   ],
+   "text": "立体裁剪 帅气百搭",
+   "font": "MicrosoftYaHei",
+   "size": "30.73",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（全部原生可编辑）/主标题_设计亮点（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    845.0,
+    165.0,
+    1131.0,
+    235.0
+   ],
+   "text": "设计亮点",
+   "font": "MicrosoftYaHei",
+   "size": "72.46",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "98_原始截图参考（隐藏_不参与合成）/原始手机截图（隐藏_仅供对照）",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    1179.0,
+    2560.0
+   ],
+   "soCanvas": "1179x2560",
+   "corners": "0,0,1179,0,1179,2560,0,2560"
+  },
+  {
+   "path": "02_独立图片固定窗口/后袋细节_固定显示窗口/后袋细节_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    829.0,
+    699.0,
+    1141.0,
+    966.0
+   ],
+   "soCanvas": "300x257",
+   "corners": "829,699,1141,699,1141,966,829,966"
+  },
+  {
+   "path": "02_独立图片固定窗口/前袋细节_固定显示窗口/前袋细节_图片（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    829.0,
+    346.0,
+    1141.0,
+    611.0
+   ],
+   "soCanvas": "300x255",
+   "corners": "829,346,1141,346,1141,611,829,611"
+  },
+  {
+   "path": "01_主摄影场景（完整嵌入_双击可替换）/主照片_清理底图（双击独立替换）",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1200.0
+   ],
+   "soCanvas": "1200x1200",
+   "corners": "0,0,1200,0,1200,1200,0,1200"
+  }
+ ],
+ "doc_name": "M91_1比1.psd",
+ "master": "E:/ceshi/psd/psd母版/主图1/M91_1比1.psd"
+}

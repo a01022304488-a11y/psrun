@@ -1,0 +1,718 @@
+{
+ "canvas": [
+  1200,
+  1600
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    830.0,
+    354.0
+   ]
+  },
+  {
+   "path": "01_可编辑标题与英文",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    771.0,
+    276.0,
+    1134.0,
+    726.0
+   ]
+  },
+  {
+   "path": "02_火焰环与加绒标识",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    720.0,
+    955.0,
+    1124.0,
+    1353.0
+   ]
+  },
+  {
+   "path": "03_圆形面料（双击智能对象替换）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    792.0,
+    1047.0,
+    1052.0,
+    1307.0
+   ]
+  },
+  {
+   "path": "04_商品主图（双击智能对象替换）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    28.0,
+    400.0,
+    599.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "05_灰墙与地面背景",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "99_原图参考（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    -42.0,
+    -600.0,
+    1242.0,
+    1800.0
+   ]
+  },
+  {
+   "path": "背景",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "00_制作规范与字体参数（隐藏）/注释_先读PS制作规则_字号与分层",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    830.0,
+    354.0
+   ],
+   "text": "PS制作规则 2026-10-09-r2\n仅缩放组内图片；固定窗口蒙版和边框/火焰分离。\n小图等比铺满，服装视觉居中。字体字号不变，字数减少可增加字间距。\n完整原图保留于智能对象；同色细节优先。\n源字体参数（Pt/PPI/原变换）:\n主标题01_美式（可编辑） | MicrosoftYaHei-Bold | 168pt | 72ppi | {\"xx\":1.0933734939759,\"xy\":0,\"yx\":0,\"yy\":1.00609756097561}\n主标题02_束脚（可编辑） | MicrosoftYaHeiLight | 168pt | 72ppi | {\"xx\":1.125,\"xy\":0,\"yx\":0,\"yy\":1.0125}\n手写英文_Design（可编辑） | SegoeScript-Bold | 38pt | 72ppi | {\"xx\":1.01470588235294,\"xy\":0,\"yx\":0,\"yy\":0.92307692307692}\n英文说明01（可编辑） | ArialMT | 12pt | 72ppi | {\"xx\":1.03424657534247,\"xy\":0,\"yx\":0,\"yy\":1.1}\n英文说明02（可编辑） | ArialMT | 12pt | 72ppi | {\"xx\":1.15827338129496,\"xy\":0,\"yx\":0,\"yy\":1.1}\n保暖标识02_加绒可选（可编辑） | MicrosoftYaHei-Bold | 70pt | 72ppi | {\"xx\":0.93639575971732,\"xy\":0,\"yx\":0,\"yy\":0.88405797101449}\n保暖标识01_常规（可编辑） | MicrosoftYaHei-Bold | 78pt | 72ppi | {\"xx\":0.8258064516129,\"xy\":0,\"yx\":0,\"yy\":0.80263157894737}",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/主标题01_美式（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    771.0,
+    276.0,
+    1134.0,
+    441.0
+   ],
+   "text": "美式",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "168",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/主标题02_束脚（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    771.0,
+    481.0,
+    1131.0,
+    642.0
+   ],
+   "text": "束脚",
+   "font": "MicrosoftYaHeiLight",
+   "size": "168",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/手写英文_Design（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    972.0,
+    660.0,
+    1111.0,
+    696.0
+   ],
+   "text": "Design",
+   "font": "SegoeScript-Bold",
+   "size": "38",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/英文说明01（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    787.0,
+    696.0,
+    938.0,
+    707.0
+   ],
+   "text": "EVERY POINTIS TO",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "200",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/英文说明02（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    787.0,
+    715.0,
+    1109.0,
+    726.0
+   ],
+   "text": "ATTRACT THE ATTENTION OF OTHERS",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "150",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_火焰环与加绒标识/保暖标识02_加绒可选（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    789.0,
+    1265.0,
+    1072.0,
+    1344.0
+   ],
+   "text": "加绒可选",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "70",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFE200",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_火焰环与加绒标识/保暖标识01_常规（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    857.0,
+    1192.0,
+    1003.0,
+    1271.0
+   ],
+   "text": "常规",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "78",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_火焰环与加绒标识/火焰环_独立智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    753.0,
+    955.0,
+    1124.0,
+    1293.0
+   ],
+   "soCanvas": "285x282",
+   "corners": "735,939,1161,939,1161,1360,735,1360"
+  },
+  {
+   "path": "02_火焰环与加绒标识/火焰下缘补全_独立装饰_不受图片窗口影响",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    720.0,
+    1015.0,
+    1091.0,
+    1353.0
+   ]
+  },
+  {
+   "path": "02_火焰环与加绒标识/火焰下缘补全_独立装饰_不受图片窗口影响/火焰下缘_独立智能对象_保持完整可编辑",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    720.0,
+    1015.0,
+    1091.0,
+    1353.0
+   ],
+   "soCanvas": "285x282",
+   "corners": "1109,1369,683,1369,683,948,1109,948"
+  },
+  {
+   "path": "03_圆形面料（双击智能对象替换）/固定显示窗口_仅缩放组内图片_圆内面料_替换此智能对象",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    792.0,
+    1047.0,
+    1052.0,
+    1307.0
+   ]
+  },
+  {
+   "path": "03_圆形面料（双击智能对象替换）/固定显示窗口_仅缩放组内图片_圆内面料_替换此智能对象/圆内面料_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    792.0,
+    1047.0,
+    1052.0,
+    1307.0
+   ],
+   "soCanvas": "173x173",
+   "corners": "792,1047,1052,1047,1052,1307,792,1307"
+  },
+  {
+   "path": "04_商品主图（双击智能对象替换）/商品主图_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    28.0,
+    400.0,
+    599.0,
+    1200.0
+   ],
+   "soCanvas": "856x1600",
+   "corners": "0,0,856,0,856,1600,0,1600"
+  },
+  {
+   "path": "05_灰墙与地面背景/摄影背景_替换智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "99_原图参考（隐藏）/原图参考_隐藏",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    -42.0,
+    -600.0,
+    1242.0,
+    1800.0
+   ],
+   "soErr": "错误: 发生了常规 Photoshop 错误。该功能可能无法在这个版本的 Photoshop 中使用。\n- 命令\"选择\"当前不可用。",
+   "corners": "-42,-600,1242,-600,1242,1800,-42,1800"
+  }
+ ],
+ "sets": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    830.0,
+    354.0
+   ]
+  },
+  {
+   "path": "01_可编辑标题与英文",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    771.0,
+    276.0,
+    1134.0,
+    726.0
+   ]
+  },
+  {
+   "path": "02_火焰环与加绒标识",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    720.0,
+    955.0,
+    1124.0,
+    1353.0
+   ]
+  },
+  {
+   "path": "02_火焰环与加绒标识/火焰下缘补全_独立装饰_不受图片窗口影响",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    720.0,
+    1015.0,
+    1091.0,
+    1353.0
+   ]
+  },
+  {
+   "path": "03_圆形面料（双击智能对象替换）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    792.0,
+    1047.0,
+    1052.0,
+    1307.0
+   ]
+  },
+  {
+   "path": "03_圆形面料（双击智能对象替换）/固定显示窗口_仅缩放组内图片_圆内面料_替换此智能对象",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    792.0,
+    1047.0,
+    1052.0,
+    1307.0
+   ]
+  },
+  {
+   "path": "04_商品主图（双击智能对象替换）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    28.0,
+    400.0,
+    599.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "05_灰墙与地面背景",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ]
+  },
+  {
+   "path": "99_原图参考（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    -42.0,
+    -600.0,
+    1242.0,
+    1800.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）/注释_先读PS制作规则_字号与分层",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    120.0,
+    110.0,
+    830.0,
+    354.0
+   ],
+   "text": "PS制作规则 2026-10-09-r2\n仅缩放组内图片；固定窗口蒙版和边框/火焰分离。\n小图等比铺满，服装视觉居中。字体字号不变，字数减少可增加字间距。\n完整原图保留于智能对象；同色细节优先。\n源字体参数（Pt/PPI/原变换）:\n主标题01_美式（可编辑） | MicrosoftYaHei-Bold | 168pt | 72ppi | {\"xx\":1.0933734939759,\"xy\":0,\"yx\":0,\"yy\":1.00609756097561}\n主标题02_束脚（可编辑） | MicrosoftYaHeiLight | 168pt | 72ppi | {\"xx\":1.125,\"xy\":0,\"yx\":0,\"yy\":1.0125}\n手写英文_Design（可编辑） | SegoeScript-Bold | 38pt | 72ppi | {\"xx\":1.01470588235294,\"xy\":0,\"yx\":0,\"yy\":0.92307692307692}\n英文说明01（可编辑） | ArialMT | 12pt | 72ppi | {\"xx\":1.03424657534247,\"xy\":0,\"yx\":0,\"yy\":1.1}\n英文说明02（可编辑） | ArialMT | 12pt | 72ppi | {\"xx\":1.15827338129496,\"xy\":0,\"yx\":0,\"yy\":1.1}\n保暖标识02_加绒可选（可编辑） | MicrosoftYaHei-Bold | 70pt | 72ppi | {\"xx\":0.93639575971732,\"xy\":0,\"yx\":0,\"yy\":0.88405797101449}\n保暖标识01_常规（可编辑） | MicrosoftYaHei-Bold | 78pt | 72ppi | {\"xx\":0.8258064516129,\"xy\":0,\"yx\":0,\"yy\":0.80263157894737}",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/主标题01_美式（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    771.0,
+    276.0,
+    1134.0,
+    441.0
+   ],
+   "text": "美式",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "168",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/主标题02_束脚（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    771.0,
+    481.0,
+    1131.0,
+    642.0
+   ],
+   "text": "束脚",
+   "font": "MicrosoftYaHeiLight",
+   "size": "168",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/手写英文_Design（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    972.0,
+    660.0,
+    1111.0,
+    696.0
+   ],
+   "text": "Design",
+   "font": "SegoeScript-Bold",
+   "size": "38",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/英文说明01（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    787.0,
+    696.0,
+    938.0,
+    707.0
+   ],
+   "text": "EVERY POINTIS TO",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "200",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑标题与英文/英文说明02（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    787.0,
+    715.0,
+    1109.0,
+    726.0
+   ],
+   "text": "ATTRACT THE ATTENTION OF OTHERS",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "150",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_火焰环与加绒标识/保暖标识02_加绒可选（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    789.0,
+    1265.0,
+    1072.0,
+    1344.0
+   ],
+   "text": "加绒可选",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "70",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFE200",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_火焰环与加绒标识/保暖标识01_常规（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    857.0,
+    1192.0,
+    1003.0,
+    1271.0
+   ],
+   "text": "常规",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "78",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "02_火焰环与加绒标识/火焰环_独立智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    753.0,
+    955.0,
+    1124.0,
+    1293.0
+   ],
+   "soCanvas": "285x282",
+   "corners": "735,939,1161,939,1161,1360,735,1360"
+  },
+  {
+   "path": "02_火焰环与加绒标识/火焰下缘补全_独立装饰_不受图片窗口影响/火焰下缘_独立智能对象_保持完整可编辑",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    720.0,
+    1015.0,
+    1091.0,
+    1353.0
+   ],
+   "soCanvas": "285x282",
+   "corners": "1109,1369,683,1369,683,948,1109,948"
+  },
+  {
+   "path": "03_圆形面料（双击智能对象替换）/固定显示窗口_仅缩放组内图片_圆内面料_替换此智能对象/圆内面料_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    792.0,
+    1047.0,
+    1052.0,
+    1307.0
+   ],
+   "soCanvas": "173x173",
+   "corners": "792,1047,1052,1047,1052,1307,792,1307"
+  },
+  {
+   "path": "04_商品主图（双击智能对象替换）/商品主图_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    28.0,
+    400.0,
+    599.0,
+    1200.0
+   ],
+   "soCanvas": "856x1600",
+   "corners": "0,0,856,0,856,1600,0,1600"
+  },
+  {
+   "path": "05_灰墙与地面背景/摄影背景_替换智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "99_原图参考（隐藏）/原图参考_隐藏",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    -42.0,
+    -600.0,
+    1242.0,
+    1800.0
+   ],
+   "soErr": "错误: 发生了常规 Photoshop 错误。该功能可能无法在这个版本的 Photoshop 中使用。\n- 命令\"选择\"当前不可用。",
+   "corners": "-42,-600,1242,-600,1242,1800,-42,1800"
+  }
+ ],
+ "doc_name": "M04_34.psd",
+ "master": "D:/psrun/07_运行区/psrun/derived/M04_34.psd"
+}

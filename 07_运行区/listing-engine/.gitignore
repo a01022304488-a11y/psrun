@@ -1,0 +1,13 @@
+.python/
+.venv/
+__pycache__/
+*.py[cod]
+data/*
+!data/.gitkeep
+runtime/*
+!runtime/.gitkeep
+private/*
+!private/baleno_api.example.json
+tests/.tmp/
+.env
+*.log

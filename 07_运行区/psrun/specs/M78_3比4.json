@@ -1,0 +1,1380 @@
+{
+ "canvas": [
+  750,
+  1000
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "sku火焰加绒-4",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    483.0,
+    534.0,
+    692.0,
+    771.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-3",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    486.0,
+    540.0,
+    694.0,
+    776.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-2",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-1",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    487.0,
+    524.0,
+    687.0,
+    774.0
+   ]
+  },
+  {
+   "path": "99_使用说明与素材边界（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    21.0,
+    21.0,
+    577.0,
+    171.0
+   ]
+  },
+  {
+   "path": "直简竹节纹",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    777.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "已选 (2)",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    -254.0,
+    0.0,
+    871.0,
+    1003.0
+   ]
+  },
+  {
+   "path": "背景",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-4/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    534.0,
+    709.0,
+    640.0,
+    771.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-4/e454f94204c82c319ddd96c5cdbc89f475cbaf9f408d7-cNHp1x",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    532.0,
+    556.0,
+    647.0,
+    758.0
+   ],
+   "soCanvas": "393x696",
+   "corners": "532,556,647,556,647,759,532,759"
+  },
+  {
+   "path": "sku火焰加绒-4/e454f94204c82c319ddd96c5cdbc89f475cbaf9f408d7-cNHp1x 拷贝",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    532.0,
+    549.0,
+    647.0,
+    751.0
+   ],
+   "soCanvas": "393x696",
+   "corners": "532,549,647,549,647,752,532,752"
+  },
+  {
+   "path": "sku火焰加绒-4/图层 5",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    540.0,
+    571.0,
+    645.0,
+    672.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-4/图层 4",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    530.0,
+    571.0,
+    661.0,
+    719.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-4/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    517.0,
+    627.0,
+    652.0,
+    765.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "517,627,652,627,652,766,517,766"
+  },
+  {
+   "path": "sku火焰加绒-4/火球",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    483.0,
+    560.0,
+    692.0,
+    770.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-4/火球",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    483.0,
+    560.0,
+    692.0,
+    770.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-4/66597d5cd50093f1bbfaa8e3a43d940e 副本",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    531.0,
+    534.0,
+    648.0,
+    735.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-4/组 1",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-4/椭圆 2",
+   "kind": "SOLIDFILL",
+   "visible": false,
+   "bounds": [
+    536.0,
+    649.0,
+    638.0,
+    751.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-3/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    523.0,
+    666.0,
+    654.0,
+    735.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-3/加绒 加厚",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    551.0,
+    665.0,
+    629.0,
+    741.0
+   ],
+   "text": "加绒\n加厚",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-3/图层 3",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    543.0,
+    575.0,
+    648.0,
+    677.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-3/图层 2",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    533.0,
+    575.0,
+    665.0,
+    724.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-3/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    520.0,
+    633.0,
+    655.0,
+    771.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "520,633,655,633,655,772,520,772"
+  },
+  {
+   "path": "sku火焰加绒-3/火球",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    486.0,
+    566.0,
+    694.0,
+    776.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-3/火球",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    486.0,
+    566.0,
+    694.0,
+    776.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-3/66597d5cd50093f1bbfaa8e3a43d940e 副本",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    534.0,
+    540.0,
+    652.0,
+    740.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-3/组 1",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-3/黑色对色",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    543.0,
+    653.0,
+    641.0,
+    751.0
+   ],
+   "soCanvas": "4480x4480",
+   "corners": "543,653,641,653,641,751,543,751"
+  },
+  {
+   "path": "sku火焰加绒-3/椭圆 2",
+   "kind": "SOLIDFILL",
+   "visible": false,
+   "bounds": [
+    539.0,
+    655.0,
+    641.0,
+    757.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-2/加绒 保暖",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    544.0,
+    664.0,
+    627.0,
+    746.0
+   ],
+   "text": "加绒\n保暖",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-2/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    517.0,
+    668.0,
+    656.0,
+    747.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-2/加绒加厚",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    525.0,
+    730.0,
+    650.0,
+    778.0
+   ],
+   "text": "加绒加厚",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-2/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    513.0,
+    634.0,
+    657.0,
+    780.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "513,634,657,634,657,781,513,781"
+  },
+  {
+   "path": "sku火焰加绒-2/组 6 拷贝",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    478.0,
+    598.0,
+    699.0,
+    828.0
+   ],
+   "soCanvas": "535x517",
+   "corners": "470.75,823.98,479.91,595.81,700.55,604.66,691.39,832.84"
+  },
+  {
+   "path": "sku火焰加绒-2/亮度/对比度 1",
+   "kind": "BRIGHTNESSCONTRAST",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-2/图层 0 副本",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    524.0,
+    574.0,
+    707.0,
+    773.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-2/深灰绒",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    510.0,
+    655.0,
+    668.0,
+    760.0
+   ],
+   "soCanvas": "5722x3814",
+   "corners": "510,655,668,655,668,760,510,760"
+  },
+  {
+   "path": "sku火焰加绒-2/椭圆 641",
+   "kind": "SOLIDFILL",
+   "visible": false,
+   "bounds": [
+    531.0,
+    652.0,
+    639.0,
+    760.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-2/图层 0 副本",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    474.0,
+    569.0,
+    729.0,
+    822.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-1/加绒加厚｜可编辑文案",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    522.0,
+    724.0,
+    661.0,
+    768.0
+   ],
+   "text": "加绒加厚",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "38",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFE91E",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-1/组件7_完整透明火焰_独立智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    516.0,
+    524.0,
+    666.0,
+    768.0
+   ],
+   "soCanvas": "658x658",
+   "corners": "455,517,722,517,722,784,455,784"
+  },
+  {
+   "path": "sku火焰加绒-1/绒毛圆窗_固定圆形蒙版_159px",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    487.0,
+    641.0,
+    687.0,
+    774.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-1/绒毛圆窗_固定圆形蒙版_159px/黑色超柔绒_1_完整3000×2000原图_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    487.0,
+    641.0,
+    687.0,
+    774.0
+   ],
+   "soCanvas": "3000x2000",
+   "corners": "487,641,687,641,687,774,487,774"
+  },
+  {
+   "path": "99_使用说明与素材边界（隐藏）/使用说明",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    21.0,
+    21.0,
+    577.0,
+    171.0
+   ],
+   "text": "分层复原PSD / M68_3比4 / 750×1000px\n文字为原生可编辑图层；图片为嵌入式智能对象。\n小图仅选择窗口内智能对象缩放、移动或替换；外层窗口与边框固定。\n来源为本文件夹原始合成JPG；照片素材仅有该JPG可见像素，非相机原始文件。\n主摄影底图已在图文区域复原干净背景；商品本体未重绘。\n隐藏参考组仅作对照，不参与导出。\n原图SHA256: 806ca58222fe63d2d3b52fe329ec9f42bdb3c9075bbc1b41bd6af7fa7bea805d",
+   "font": "MicrosoftYaHei",
+   "size": "13",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "直简竹节纹/图层 1",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    534.0,
+    613.0,
+    599.0,
+    694.0
+   ]
+  },
+  {
+   "path": "直简竹节纹/加绒加厚",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    466.0,
+    712.0,
+    665.0,
+    768.0
+   ],
+   "text": "加绒加厚",
+   "font": "SourceHanSansSC-Medium",
+   "size": "25",
+   "track": "-20",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "直简竹节纹/针织垂顺·休闲百搭",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    453.0,
+    434.0,
+    683.0,
+    459.0
+   ],
+   "text": "针织垂顺·休闲百搭",
+   "font": "SourceHanSansSC-Medium",
+   "size": "25",
+   "track": "-20",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "直简竹节纹/矩形 1235",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    439.0,
+    424.0,
+    696.0,
+    469.0
+   ]
+  },
+  {
+   "path": "直简竹节纹/组 184",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    777.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "直简竹节纹/组 184/MODERN AND POPULAR CASUAL PANTS COMFORTABLEANDEASY",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    448.0,
+    478.0,
+    690.0,
+    505.0
+   ],
+   "text": "MODERN AND POPULAR CASUAL PANTS\nCOMFORTABLEANDEASY",
+   "font": "SourceHanSansSC-Bold",
+   "size": "129.26",
+   "track": "120",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "直简竹节纹/组 184/直筒 竹节纹",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    437.0,
+    197.0,
+    699.0,
+    404.0
+   ],
+   "text": "直筒\n竹节纹",
+   "font": "SourceHanSansSC-Bold",
+   "size": "129.26",
+   "track": "120",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "直简竹节纹/组 184/火球新",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    777.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "直简竹节纹/组 184/绒毛-替换图片",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    440.0,
+    490.0,
+    683.0,
+    813.0
+   ],
+   "soCanvas": "4160x5536",
+   "corners": "440,490,683,490,683,813,440,813"
+  },
+  {
+   "path": "直简竹节纹/组 184/椭圆 2343",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    463.0,
+    559.0,
+    650.0,
+    746.0
+   ]
+  },
+  {
+   "path": "直简竹节纹/组 184/Gemini_Generated_Image_pl5hzcpl5hzcpl5h",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    443.0,
+    515.0,
+    699.0,
+    776.0
+   ],
+   "soCanvas": "1051x1024",
+   "corners": "440,511,723,511,723,787,440,787"
+  },
+  {
+   "path": "直简竹节纹/组 184/火球新/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    431.0,
+    516.0,
+    687.0,
+    771.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "431,516,687,516,687,773,431,773"
+  },
+  {
+   "path": "直简竹节纹/组 184/火球新/组 6 拷贝",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    369.0,
+    455.0,
+    763.0,
+    856.0
+   ],
+   "soCanvas": "535x517",
+   "corners": "355.83,850.2,372.16,450.32,765.47,465.84,749.15,865.72"
+  },
+  {
+   "path": "直简竹节纹/组 184/火球新/亮度/对比度 1",
+   "kind": "BRIGHTNESSCONTRAST",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "直简竹节纹/组 184/火球新/图层 0 副本",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    448.0,
+    411.0,
+    777.0,
+    760.0
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "path": "sku火焰加绒-4",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    483.0,
+    534.0,
+    692.0,
+    771.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-4/组 1",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-3",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    486.0,
+    540.0,
+    694.0,
+    776.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-3/组 1",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-2",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-1",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    487.0,
+    524.0,
+    687.0,
+    774.0
+   ]
+  },
+  {
+   "path": "sku火焰加绒-1/绒毛圆窗_固定圆形蒙版_159px",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    487.0,
+    641.0,
+    687.0,
+    774.0
+   ]
+  },
+  {
+   "path": "99_使用说明与素材边界（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    21.0,
+    21.0,
+    577.0,
+    171.0
+   ]
+  },
+  {
+   "path": "直简竹节纹",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    777.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "直简竹节纹/组 184",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    777.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "直简竹节纹/组 184/火球新",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    777.0,
+    1000.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "sku火焰加绒-4/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    534.0,
+    709.0,
+    640.0,
+    771.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-3/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    523.0,
+    666.0,
+    654.0,
+    735.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-3/加绒 加厚",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    551.0,
+    665.0,
+    629.0,
+    741.0
+   ],
+   "text": "加绒\n加厚",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-2/加绒 保暖",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    544.0,
+    664.0,
+    627.0,
+    746.0
+   ],
+   "text": "加绒\n保暖",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-2/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    517.0,
+    668.0,
+    656.0,
+    747.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-2/加绒加厚",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    525.0,
+    730.0,
+    650.0,
+    778.0
+   ],
+   "text": "加绒加厚",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "sku火焰加绒-1/加绒加厚｜可编辑文案",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    522.0,
+    724.0,
+    661.0,
+    768.0
+   ],
+   "text": "加绒加厚",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "38",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFE91E",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "99_使用说明与素材边界（隐藏）/使用说明",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    21.0,
+    21.0,
+    577.0,
+    171.0
+   ],
+   "text": "分层复原PSD / M68_3比4 / 750×1000px\n文字为原生可编辑图层；图片为嵌入式智能对象。\n小图仅选择窗口内智能对象缩放、移动或替换；外层窗口与边框固定。\n来源为本文件夹原始合成JPG；照片素材仅有该JPG可见像素，非相机原始文件。\n主摄影底图已在图文区域复原干净背景；商品本体未重绘。\n隐藏参考组仅作对照，不参与导出。\n原图SHA256: 806ca58222fe63d2d3b52fe329ec9f42bdb3c9075bbc1b41bd6af7fa7bea805d",
+   "font": "MicrosoftYaHei",
+   "size": "13",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "直简竹节纹/加绒加厚",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    466.0,
+    712.0,
+    665.0,
+    768.0
+   ],
+   "text": "加绒加厚",
+   "font": "SourceHanSansSC-Medium",
+   "size": "25",
+   "track": "-20",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "直简竹节纹/针织垂顺·休闲百搭",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    453.0,
+    434.0,
+    683.0,
+    459.0
+   ],
+   "text": "针织垂顺·休闲百搭",
+   "font": "SourceHanSansSC-Medium",
+   "size": "25",
+   "track": "-20",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "直简竹节纹/组 184/MODERN AND POPULAR CASUAL PANTS COMFORTABLEANDEASY",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    448.0,
+    478.0,
+    690.0,
+    505.0
+   ],
+   "text": "MODERN AND POPULAR CASUAL PANTS\nCOMFORTABLEANDEASY",
+   "font": "SourceHanSansSC-Bold",
+   "size": "129.26",
+   "track": "120",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "直简竹节纹/组 184/直筒 竹节纹",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    437.0,
+    197.0,
+    699.0,
+    404.0
+   ],
+   "text": "直筒\n竹节纹",
+   "font": "SourceHanSansSC-Bold",
+   "size": "129.26",
+   "track": "120",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "sku火焰加绒-4/e454f94204c82c319ddd96c5cdbc89f475cbaf9f408d7-cNHp1x",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    532.0,
+    556.0,
+    647.0,
+    758.0
+   ],
+   "soCanvas": "393x696",
+   "corners": "532,556,647,556,647,759,532,759"
+  },
+  {
+   "path": "sku火焰加绒-4/e454f94204c82c319ddd96c5cdbc89f475cbaf9f408d7-cNHp1x 拷贝",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    532.0,
+    549.0,
+    647.0,
+    751.0
+   ],
+   "soCanvas": "393x696",
+   "corners": "532,549,647,549,647,752,532,752"
+  },
+  {
+   "path": "sku火焰加绒-4/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    517.0,
+    627.0,
+    652.0,
+    765.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "517,627,652,627,652,766,517,766"
+  },
+  {
+   "path": "sku火焰加绒-3/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    520.0,
+    633.0,
+    655.0,
+    771.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "520,633,655,633,655,772,520,772"
+  },
+  {
+   "path": "sku火焰加绒-3/黑色对色",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    543.0,
+    653.0,
+    641.0,
+    751.0
+   ],
+   "soCanvas": "4480x4480",
+   "corners": "543,653,641,653,641,751,543,751"
+  },
+  {
+   "path": "sku火焰加绒-2/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    513.0,
+    634.0,
+    657.0,
+    780.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "513,634,657,634,657,781,513,781"
+  },
+  {
+   "path": "sku火焰加绒-2/组 6 拷贝",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    478.0,
+    598.0,
+    699.0,
+    828.0
+   ],
+   "soCanvas": "535x517",
+   "corners": "470.75,823.98,479.91,595.81,700.55,604.66,691.39,832.84"
+  },
+  {
+   "path": "sku火焰加绒-2/深灰绒",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    510.0,
+    655.0,
+    668.0,
+    760.0
+   ],
+   "soCanvas": "5722x3814",
+   "corners": "510,655,668,655,668,760,510,760"
+  },
+  {
+   "path": "sku火焰加绒-1/组件7_完整透明火焰_独立智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    516.0,
+    524.0,
+    666.0,
+    768.0
+   ],
+   "soCanvas": "658x658",
+   "corners": "455,517,722,517,722,784,455,784"
+  },
+  {
+   "path": "sku火焰加绒-1/绒毛圆窗_固定圆形蒙版_159px/黑色超柔绒_1_完整3000×2000原图_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    487.0,
+    641.0,
+    687.0,
+    774.0
+   ],
+   "soCanvas": "3000x2000",
+   "corners": "487,641,687,641,687,774,487,774"
+  },
+  {
+   "path": "直简竹节纹/组 184/绒毛-替换图片",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    440.0,
+    490.0,
+    683.0,
+    813.0
+   ],
+   "soCanvas": "4160x5536",
+   "corners": "440,490,683,490,683,813,440,813"
+  },
+  {
+   "path": "直简竹节纹/组 184/Gemini_Generated_Image_pl5hzcpl5hzcpl5h",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    443.0,
+    515.0,
+    699.0,
+    776.0
+   ],
+   "soCanvas": "1051x1024",
+   "corners": "440,511,723,511,723,787,440,787"
+  },
+  {
+   "path": "直简竹节纹/组 184/火球新/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    431.0,
+    516.0,
+    687.0,
+    771.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "431,516,687,516,687,773,431,773"
+  },
+  {
+   "path": "直简竹节纹/组 184/火球新/组 6 拷贝",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    369.0,
+    455.0,
+    763.0,
+    856.0
+   ],
+   "soCanvas": "535x517",
+   "corners": "355.83,850.2,372.16,450.32,765.47,465.84,749.15,865.72"
+  }
+ ],
+ "doc_name": "M78_3比4.psd",
+ "master": "E:/ceshi/psd/psd母版/主图1/M78_3比4.psd"
+}

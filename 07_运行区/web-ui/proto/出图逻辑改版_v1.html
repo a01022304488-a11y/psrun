@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>出图逻辑改版 · 原型 v1</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#fff; --line:#e8ebf0; --text:#1f2329; --sub:#8a9099;
+    --brand:#1677ff; --brand-soft:#e8f2ff; --ok:#16a34a; --warn:#d97706;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:14px/1.6 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;}
+  .wrap{max-width:1180px;margin:0 auto;padding:24px 20px 60px}
+  h1{font-size:20px;margin:0 0 4px}
+  .lead{color:var(--sub);font-size:13px;margin-bottom:18px}
+  .tabs{display:flex;gap:6px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+  .tab{padding:9px 16px;cursor:pointer;border-bottom:2px solid transparent;color:var(--sub);font-size:14px}
+  .tab.on{color:var(--brand);border-bottom-color:var(--brand);font-weight:600}
+  .panel{display:none}.panel.on{display:block}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:14px}
+  .card h3{font-size:15px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+  .tag{font-size:11px;padding:1px 7px;border-radius:10px;background:#f2f4f7;color:var(--sub);font-weight:400}
+  .tag.new{background:var(--brand-soft);color:var(--brand)}
+  .tag.ok{background:#e9f7ef;color:var(--ok)}
+  .tag.warn{background:#fdf3e3;color:var(--warn)}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+  th{color:var(--sub);font-weight:500;font-size:12px;background:#fafbfc}
+  tr:last-child td{border-bottom:none}
+  .pick{border:1px solid var(--line);border-radius:7px;padding:5px 9px;background:#fff;
+    font-size:13px;color:var(--text);min-width:120px;display:inline-flex;justify-content:space-between;
+    align-items:center;gap:10px;cursor:pointer}
+  .pick.empty{color:var(--sub)}
+  .pick i{font-style:normal;color:#c2c7d0;font-size:10px}
+  .thumb{width:46px;height:46px;border-radius:6px;border:1px solid var(--line);object-fit:cover;
+    background:linear-gradient(135deg,#eef1f5,#e2e7ee);display:block}
+  .thumb.wide{width:100%;height:118px;border-radius:8px}
+  .ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+    color:#aab1bb;font-size:11px;background:
+      repeating-linear-gradient(45deg,#f1f4f8,#f1f4f8 8px,#e9edf3 8px,#e9edf3 16px)}
+  .row{display:flex;gap:14px;align-items:flex-start}
+  .grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .mini{background:#fbfcfd;border:1px solid var(--line);border-radius:8px;padding:8px}
+  .mini .cap{font-size:12px;color:var(--sub);margin-top:6px;display:flex;justify-content:space-between}
+  .auto{color:var(--brand);font-size:11px}
+  .btn{border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:7px;
+    padding:7px 16px;font-size:13px;cursor:pointer}
+  .btn.ghost{background:#fff;color:var(--brand)}
+  .btn.plain{border-color:var(--line);background:#fff;color:var(--text)}
+  .hint{color:var(--sub);font-size:12px}
+  .flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:#4b5563}
+  .pill{background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 12px}
+  .arrow{color:#c2c7d0}
+  .kv{display:grid;grid-template-columns:96px 1fr;gap:8px 12px;font-size:13px}
+  .kv div:nth-child(odd){color:var(--sub)}
+  .q{border-left:3px solid var(--warn);background:#fffdf7;padding:10px 14px;border-radius:6px;margin-bottom:10px}
+  .q b{display:block;margin-bottom:2px}
+  .page2{display:grid;grid-template-columns:1fr 1.35fr;gap:14px}
+  .drop{border:1.5px dashed #cfd6e0;border-radius:10px;padding:22px;text-align:center;color:var(--sub);
+    background:#fbfcfe}
+  .tplgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .tpl{border:1px solid var(--line);border-radius:8px;padding:6px;cursor:pointer;background:#fff}
+  .tpl.on{border-color:var(--brand);box-shadow:0 0 0 3px rgba(22,119,255,.12)}
+  .tpl .n{font-size:12px;margin-top:5px;display:flex;justify-content:space-between;color:#4b5563}
+  .radio{display:flex;gap:8px;margin-top:6px}
+  .radio span{border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer}
+  .radio span.on{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+  .foot{color:var(--sub);font-size:12px;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>出图逻辑改版 · 原型 v1</h1>
+  <div class="lead">按您说的三点做的示意（还没写代码）。三块：现状对照 / 整套出图新版 / 单张出图新页面。底部是 4 个需要您拍板的点。</div>
+
+  <div class="tabs">
+    <div class="tab on" data-p="p1">① 现状 → 新逻辑</div>
+    <div class="tab" data-p="p2">② 整套出图（新版）</div>
+    <div class="tab" data-p="p3">③ 单张出图（新页面）</div>
+  </div>
+
+  <!-- ========== ① 对照 ========== -->
+  <div class="panel on" id="p1">
+    <div class="card">
+      <h3>现在的逻辑 <span class="tag">只读，供对照</span></h3>
+      <table>
+        <tr><th style="width:110px">产出</th><th style="width:220px">素材来源</th><th>用模板？</th><th style="width:120px">比例</th></tr>
+        <tr><td>主图1</td><td>主图素材/主图1</td><td>是（主图1模板）</td><td>1:1</td></tr>
+        <tr><td>主图2–5</td><td>主图素材/主图2…5</td><td><b>否</b>（PIL 裁切缩放）</td><td>1:1</td></tr>
+        <tr><td>视频图1</td><td>同主图1</td><td>是（主图1模板的 3:4 版）</td><td>3:4</td></tr>
+        <tr><td>视频图2</td><td>视频图素材/视频图2</td><td>是（<b>单独的</b>视频图2模板 M11/M58）</td><td>3:4</td></tr>
+        <tr><td>视频图3</td><td>视频图素材/视频图3</td><td>是（<b>单独的</b>视频图3模板 M01/02/03）</td><td>3:4</td></tr>
+        <tr><td>视频图4</td><td>各色素材拼格</td><td>是（内置拼图模板，按颜色数自动选）</td><td>3:4</td></tr>
+        <tr><td>视频图5</td><td>主图2–5 四格细节</td><td>是（内置四格模板）</td><td>3:4</td></tr>
+        <tr><td>长图</td><td>同主图1</td><td>是（主图1模板的 2:3 版）</td><td>2:3</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>您要的新逻辑 <span class="tag new">改这三处</span></h3>
+      <div class="flow">
+        <span class="pill">主图1–5 <b>各选一个模板</b></span><span class="arrow">→</span>
+        <span class="pill">1:1 出 主图1–5</span><span class="arrow">+</span>
+        <span class="pill">同一套模板 3:4 出 视频图1–5</span><span class="arrow">→</span>
+        <span class="pill">不选模板 = <b>原图直出</b></span>
+      </div>
+      <div class="kv" style="margin-top:14px">
+        <div>① 主图2–5</div><div>也走模板（现在只裁切）；不选模板就原图输出</div>
+        <div>② 视频图2–5</div><div>不再用独立模板，改成「主图N 的 3:4 版」，和视频图1↔主图1 一样</div>
+        <div>③ 新增</div><div>单张出图页面：一张素材 + 一个模板 + 一个比例，直接出</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== ② 整套出图 ========== -->
+  <div class="panel" id="p2">
+    <div class="card">
+      <h3>需求 226 · 3815-1 · 观朗 <span class="tag">整套出图 · 模板配置</span></h3>
+      <div class="hint" style="margin-bottom:10px">
+        一行一个位。模板留空 = 该位「原图直出」（不套版、不位移、不换字）；右侧视频图自动跟随左侧模板，只换比例。
+      </div>
+      <table>
+        <tr>
+          <th style="width:96px">主图位</th><th style="width:64px">素材</th><th style="width:230px">模板（1:1）</th>
+          <th style="width:150px">视频图（3:4）</th><th>说明</th>
+        </tr>
+        <tr>
+          <td><b>主图1</b></td>
+          <td><div class="thumb"><div class="ph">图1</div></div></td>
+          <td><span class="pick">M66 · 弯刀裤主图 <i>▾</i></span></td>
+          <td><span class="auto">自动 · 同 M66 的 3:4 版</span></td>
+          <td class="hint">标题 2 行、左图右字</td>
+        </tr>
+        <tr>
+          <td><b>主图2</b></td>
+          <td><div class="thumb"><div class="ph">图2</div></div></td>
+          <td><span class="pick">M66-详情位 <i>▾</i></span></td>
+          <td><span class="auto">自动 · 同 M66-详情位 3:4</span></td>
+          <td class="hint">后袋 + 铆钉特写</td>
+        </tr>
+        <tr>
+          <td><b>主图3</b></td>
+          <td><div class="thumb"><div class="ph">图3</div></div></td>
+          <td><span class="pick empty">不选模板（原图直出） <i>▾</i></span></td>
+          <td><span class="auto">自动 · 原图裁 3:4</span></td>
+          <td class="hint">这一位不出套版图，直接给原片</td>
+        </tr>
+        <tr>
+          <td><b>主图4</b></td>
+          <td><div class="thumb"><div class="ph">图4</div></div></td>
+          <td><span class="pick">M66-细节A <i>▾</i></span></td>
+          <td><span class="auto">自动 · 同 M66-细节A 3:4</span></td>
+          <td class="hint">侧缝双明线</td>
+        </tr>
+        <tr>
+          <td><b>主图5</b></td>
+          <td><div class="thumb"><div class="ph">图5</div></div></td>
+          <td><span class="pick empty">不选模板（原图直出） <i>▾</i></span></td>
+          <td><span class="auto">自动 · 原图裁 3:4</span></td>
+          <td class="hint">—</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>会出这些图 <span class="tag ok">10 张</span></h3>
+      <div class="grid5">
+        <div class="mini"><div class="thumb wide"><div class="ph">主图1 1:1</div></div><div class="cap"><span>主图1</span><span class="auto">M66</span></div></div>
+        <div class="mini"><div class="thumb wide"><div class="ph">视频图1 3:4</div></div><div class="cap"><span>视频图1</span><span class="auto">跟随</span></div></div>
+        <div class="mini"><div class="thumb wide"><div class="ph">主图2 1:1</div></div><div class="cap"><span>主图2</span><span class="auto">M66-详情位</span></div></div>
+        <div class="mini"><div class="thumb wide"><div class="ph">视频图2 3:4</div></div><div class="cap"><span>视频图2</span><span class="auto">跟随</span></div></div>
+        <div class="mini"><div class="thumb wide"><div class="ph">主图3 原图</div></div><div class="cap"><span>主图3</span><span class="tag warn" style="font-size:10px">原图</span></div></div>
+        <div class="mini"><div class="thumb wide"><div class="ph">视频图3 3:4</div></div><div class="cap"><span>视频图3</span><span class="auto">裁剪</span></div></div>
+        <div class="mini"><div class="thumb wide"><div class="ph">主图4 1:1</div></div><div class="cap"><span>主图4</span><span class="auto">M66-细节A</span></div></div>
+        <div class="mini"><div class="thumb wide"><div class="ph">视频图4 3:4</div></div><div class="cap"><span>视频图4</span><span class="auto">跟随</span></div></div>
+        <div class="mini"><div class="thumb wide"><div class="ph">主图5 原图</div></div><div class="cap"><span>主图5</span><span class="tag warn" style="font-size:10px">原图</span></div></div>
+        <div class="mini"><div class="thumb wide"><div class="ph">视频图5 3:4</div></div><div class="cap"><span>视频图5</span><span class="auto">裁剪</span></div></div>
+      </div>
+      <div class="hint" style="margin-top:10px">
+        另外照旧：吊牌、800 白底、800 透明、SKU 图、长图。长图仍按主图1 的 2:3 版出。
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== ③ 单张出图 ========== -->
+  <div class="panel" id="p3">
+    <div class="card">
+      <h3>单张出图 <span class="tag new">新页面</span></h3>
+      <div class="page2">
+        <div>
+          <div class="drop">
+            <div style="font-size:26px;color:#cfd6e0">＋</div>
+            拖一张图进来，或点这里选文件<br />
+            <span style="font-size:12px">支持 jpg / png / webp，一次一张</span>
+          </div>
+          <div class="mini" style="margin-top:12px">
+            <div class="row" style="align-items:center">
+              <div class="thumb"><div class="ph">已选</div></div>
+              <div style="font-size:12px">
+                <div><b>主图 (1).jpg</b></div>
+                <div class="hint">2853 × 2852 · 2.4 MB</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="hint" style="margin-bottom:6px">选模板（点缩略图；第一个是“不要模板”）</div>
+          <div class="tplgrid">
+            <div class="tpl on"><div class="thumb wide"><div class="ph">原图直出</div></div><div class="n"><span>不用模板</span><span>—</span></div></div>
+            <div class="tpl"><div class="thumb wide"><div class="ph">M66</div></div><div class="n"><span>弯刀裤主图</span><span>M66</span></div></div>
+            <div class="tpl"><div class="thumb wide"><div class="ph">M40</div></div><div class="n"><span>基础主图</span><span>M40</span></div></div>
+            <div class="tpl"><div class="thumb wide"><div class="ph">M36</div></div><div class="n"><span>基础主图 B</span><span>M36</span></div></div>
+          </div>
+
+          <div style="margin-top:14px">
+            <div class="hint">输出比例（决定用哪个衍生版）</div>
+            <div class="radio">
+              <span class="on">1:1 · 1200×1200</span><span>3:4 · 750×1000</span>
+              <span>2:3 · 800×1200</span><span>4:5 · 960×1200</span>
+            </div>
+          </div>
+
+          <div style="margin-top:14px" class="kv">
+            <div>文件名</div><div><span class="pick" style="min-width:220px">26616_主图1.jpg</span></div>
+            <div>存到</div><div class="hint">输出/观朗/26616/（可改）</div>
+          </div>
+
+          <div style="margin-top:16px;display:flex;gap:10px">
+            <button class="btn">出这一张</button>
+            <button class="btn ghost">预览（不出图）</button>
+            <button class="btn plain">清空</button>
+          </div>
+          <div class="hint" style="margin-top:10px">
+            只出这一张，不动任何已有成品；不建需求、不跑整套、不占队列（或占一个短任务）。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>它和「整套出图」的区别</h3>
+      <table>
+        <tr><th style="width:150px"></th><th>整套出图</th><th>单张出图</th></tr>
+        <tr><td>要准备什么</td><td>素材目录齐全、需求建好</td><td>一张图就够</td></tr>
+        <tr><td>产出</td><td>吊牌/白底/透明/SKU/主图1-5/视频图1-5/长图</td><td>只有你指定的那一张</td></tr>
+        <tr><td>典型用途</td><td>正常接单</td><td>补一张、试模板、临时改一张</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>需要您拍板的 4 个点 <span class="tag warn">确认后我才动代码</span></h3>
+    <div class="q"><b>Q1 视频图4 / 视频图5 现在不是“单张”</b>
+      它们是拼图：视频图4 按颜色数把各色并排（1–8 格），视频图5 是主图2–5 的四格细节。
+      改成“主图4/5 的 3:4 版”后，这两种拼图就不要了？还是保留拼图、只是模板可选？</div>
+    <div class="q"><b>Q2 视频图2 / 视频图3 的独立模板要不要废掉</b>
+      现在 M11/M58（视频图2）、M01/02/03（视频图3）是专门设计的 3:4 卡片版式，和主图模板不是一个东西。
+      按新逻辑，它们会被“主图2/3 模板的 3:4 版”取代 —— 视觉会变，确认可以？</div>
+    <div class="q"><b>Q3 一个模板要对应 1:1 / 3:4 / 2:3 三个文件</b>
+      现在母版确实有 M66 / M66_3比4 / M66_2比3 三份。但不是每个都有衍生版。
+      缺衍生版时：①自动用 1:1 裁切（能马上出，构图可能不好）②报缺料不让你选 ③只给有衍生版的模板 —— 选哪个？</div>
+    <div class="q"><b>Q4 单张出图要不要留记录</b>
+      只是出个文件（不建需求、不进台账），还是也记一条（谁、什么时候、什么模板），方便回溯？</div>
+  </div>
+
+  <div class="foot">原型 v1 · 仅示意布局与逻辑，未改动线上代码。确认后我可以先改后端数据模型，再重做这两个页面。</div>
+</div>
+
+<script>
+  document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+    document.querySelectorAll('.tab').forEach(x => x.classList.remove('on'))
+    document.querySelectorAll('.panel').forEach(x => x.classList.remove('on'))
+    t.classList.add('on')
+    document.getElementById(t.dataset.p).classList.add('on')
+  })
+</script>
+</body>
+</html>

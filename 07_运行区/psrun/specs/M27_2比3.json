@@ -1,0 +1,1535 @@
+{
+ "canvas": [
+  800,
+  1200
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "93_火焰加绒_4",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    509.0,
+    802.0,
+    751.0,
+    1076.0
+   ]
+  },
+  {
+   "path": "92_火焰加绒_3",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    512.0,
+    808.0,
+    755.0,
+    1082.0
+   ]
+  },
+  {
+   "path": "91_火焰加绒_2",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    800.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "90_火焰加绒_1",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    513.0,
+    789.0,
+    746.0,
+    1082.0
+   ]
+  },
+  {
+   "path": "M27文案",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "M27标题",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    498.0,
+    281.0,
+    733.0,
+    533.0
+   ]
+  },
+  {
+   "path": "04_文案（原图文字逐层可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    528.0,
+    576.0,
+    729.0,
+    668.0
+   ]
+  },
+  {
+   "path": "03_色块边框与装饰（独立可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    509.0,
+    566.0,
+    748.0,
+    638.0
+   ]
+  },
+  {
+   "path": "小图组件",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    481.0,
+    684.0,
+    778.0,
+    921.0
+   ]
+  },
+  {
+   "path": "01B_小图底板（独立可编辑）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "M27大图素材",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    800.0,
+    1200.0
+   ],
+   "soCanvas": "800x1200",
+   "corners": "0,0,800,0,800,1200,0,1200"
+  },
+  {
+   "path": "93_火焰加绒_4/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    569.0,
+    1006.0,
+    689.0,
+    1075.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "93_火焰加绒_4/e454f94204c82c319ddd96c5cdbc89f475cbaf9f408d7-cNHp1x",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    566.0,
+    828.0,
+    700.0,
+    1063.0
+   ],
+   "soCanvas": "393x696",
+   "corners": "566,828,700,828,700,1064,566,1064"
+  },
+  {
+   "path": "93_火焰加绒_4/e454f94204c82c319ddd96c5cdbc89f475cbaf9f408d7-cNHp1x 拷贝",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    566.0,
+    819.0,
+    700.0,
+    1054.0
+   ],
+   "soCanvas": "393x696",
+   "corners": "566,819,700,819,700,1055,566,1055"
+  },
+  {
+   "path": "93_火焰加绒_4/图层 4",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    575.0,
+    844.0,
+    697.0,
+    961.0
+   ]
+  },
+  {
+   "path": "93_火焰加绒_4/图层 3",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    563.0,
+    844.0,
+    716.0,
+    1017.0
+   ]
+  },
+  {
+   "path": "93_火焰加绒_4/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    549.0,
+    910.0,
+    706.0,
+    1070.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "549,910,706,910,706,1071,549,1071"
+  },
+  {
+   "path": "93_火焰加绒_4/火球",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    509.0,
+    832.0,
+    751.0,
+    1076.0
+   ]
+  },
+  {
+   "path": "93_火焰加绒_4/火球",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    509.0,
+    832.0,
+    751.0,
+    1076.0
+   ]
+  },
+  {
+   "path": "93_火焰加绒_4/66597d5cd50093f1bbfaa8e3a43d940e 副本",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    565.0,
+    802.0,
+    700.0,
+    1035.0
+   ]
+  },
+  {
+   "path": "93_火焰加绒_4/组 1",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "93_火焰加绒_4/椭圆 2",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    570.0,
+    936.0,
+    688.0,
+    1054.0
+   ]
+  },
+  {
+   "path": "92_火焰加绒_3/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    557.0,
+    956.0,
+    707.0,
+    1035.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "92_火焰加绒_3/加绒 加厚",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    590.0,
+    955.0,
+    677.0,
+    1041.0
+   ],
+   "text": "加绒\n加厚",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "92_火焰加绒_3/图层 2",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    578.0,
+    850.0,
+    700.0,
+    969.0
+   ]
+  },
+  {
+   "path": "92_火焰加绒_3/图层 1",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    567.0,
+    850.0,
+    719.0,
+    1023.0
+   ]
+  },
+  {
+   "path": "92_火焰加绒_3/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    552.0,
+    916.0,
+    709.0,
+    1076.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "552,916,709,916,709,1077,552,1077"
+  },
+  {
+   "path": "92_火焰加绒_3/火球",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    512.0,
+    839.0,
+    755.0,
+    1082.0
+   ]
+  },
+  {
+   "path": "92_火焰加绒_3/火球",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    512.0,
+    839.0,
+    755.0,
+    1082.0
+   ]
+  },
+  {
+   "path": "92_火焰加绒_3/66597d5cd50093f1bbfaa8e3a43d940e 副本",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    568.0,
+    808.0,
+    704.0,
+    1041.0
+   ]
+  },
+  {
+   "path": "92_火焰加绒_3/组 1",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "92_火焰加绒_3/黑色对色",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    578.0,
+    940.0,
+    691.0,
+    1053.0
+   ],
+   "soCanvas": "4480x4480",
+   "corners": "578,940,691,940,691,1053,578,1053"
+  },
+  {
+   "path": "92_火焰加绒_3/椭圆 2",
+   "kind": "SOLIDFILL",
+   "visible": false,
+   "bounds": [
+    574.0,
+    942.0,
+    692.0,
+    1060.0
+   ]
+  },
+  {
+   "path": "91_火焰加绒_2/加绒 保暖",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    581.0,
+    954.0,
+    675.0,
+    1047.0
+   ],
+   "text": "加绒\n保暖",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "91_火焰加绒_2/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    550.0,
+    958.0,
+    708.0,
+    1048.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "91_火焰加绒_2/加绒加厚",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    560.0,
+    1031.0,
+    701.0,
+    1084.0
+   ],
+   "text": "加绒加厚",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "91_火焰加绒_2/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    545.0,
+    917.0,
+    712.0,
+    1086.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "545,917,712,917,712,1087,545,1087"
+  },
+  {
+   "path": "91_火焰加绒_2/组 6 拷贝",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    503.0,
+    876.0,
+    760.0,
+    1143.0
+   ],
+   "soCanvas": "535x517",
+   "corners": "494.69,1138.45,505.32,873.52,761.5,883.8,750.87,1148.73"
+  },
+  {
+   "path": "91_火焰加绒_2/亮度/对比度 1",
+   "kind": "BRIGHTNESSCONTRAST",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    800.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "91_火焰加绒_2/图层 0 副本",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    555.0,
+    848.0,
+    769.0,
+    1079.0
+   ]
+  },
+  {
+   "path": "91_火焰加绒_2/深灰绒",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    540.0,
+    941.0,
+    723.0,
+    1063.0
+   ],
+   "soCanvas": "5722x3814",
+   "corners": "540,941,723,941,723,1063,540,1063"
+  },
+  {
+   "path": "91_火焰加绒_2/椭圆 641",
+   "kind": "SOLIDFILL",
+   "visible": false,
+   "bounds": [
+    565.0,
+    940.0,
+    690.0,
+    1064.0
+   ]
+  },
+  {
+   "path": "91_火焰加绒_2/图层 0 副本",
+   "kind": "NORMAL",
+   "visible": false,
+   "bounds": [
+    498.0,
+    843.0,
+    795.0,
+    1136.0
+   ]
+  },
+  {
+   "path": "90_火焰加绒_1/加绒加厚｜可编辑文案",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    555.0,
+    1023.0,
+    715.0,
+    1072.0
+   ],
+   "text": "加绒加厚",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "38",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFE91E",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "90_火焰加绒_1/组件7_完整透明火焰_独立智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    549.0,
+    789.0,
+    722.0,
+    1074.0
+   ],
+   "soCanvas": "658x658",
+   "corners": "477,782,787,782,787,1092,477,1092"
+  },
+  {
+   "path": "90_火焰加绒_1/绒毛圆窗_固定圆形蒙版_159px",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    513.0,
+    927.0,
+    746.0,
+    1082.0
+   ]
+  },
+  {
+   "path": "90_火焰加绒_1/绒毛圆窗_固定圆形蒙版_159px/黑色超柔绒_1_完整3000×2000原图_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    513.0,
+    927.0,
+    746.0,
+    1082.0
+   ],
+   "soCanvas": "3000x2000",
+   "corners": "513,927,746,927,746,1082,513,1082"
+  },
+  {
+   "path": "M27标题/M27-标题-04",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    613.0,
+    423.0,
+    719.0,
+    533.0
+   ],
+   "text": "棉",
+   "font": "DengXian-Light",
+   "size": "117.02",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "M27标题/M27-标题-03",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    498.0,
+    424.0,
+    603.0,
+    528.0
+   ],
+   "text": "纯",
+   "font": "DengXian-Light",
+   "size": "117.02",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "M27标题/M27-标题-02",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    618.0,
+    281.0,
+    733.0,
+    396.0
+   ],
+   "text": "牌",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "118.37",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "M27标题/M27-标题-01",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    501.0,
+    282.0,
+    612.0,
+    397.0
+   ],
+   "text": "潮",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "118.37",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原图文字逐层可编辑）/A VERSATILE （可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    550.0,
+    661.0,
+    705.0,
+    668.0
+   ],
+   "text": "A VERSATILE LOOK FOR EVERY DAY",
+   "font": "ArialMT",
+   "size": "8.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原图文字逐层可编辑）/COMFORTABLE （可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    565.0,
+    650.0,
+    692.0,
+    656.0
+   ],
+   "text": "COMFORTABLE EVERYDAY PANTS",
+   "font": "ArialMT",
+   "size": "7.6",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原图文字逐层可编辑）/VOGUE PANTS（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    559.0,
+    618.0,
+    689.0,
+    631.0
+   ],
+   "text": "VOGUE PANTS",
+   "font": "ArialMT",
+   "size": "18.24",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原图文字逐层可编辑）/挺括/柔软/百搭（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    528.0,
+    576.0,
+    729.0,
+    605.0
+   ],
+   "text": "挺括/柔软/百搭",
+   "font": "MicrosoftYaHei",
+   "size": "27.55",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_色块边框与装饰（独立可编辑）/英文黑底",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    542.0,
+    608.0,
+    716.0,
+    638.0
+   ]
+  },
+  {
+   "path": "03_色块边框与装饰（独立可编辑）/黄色标语底",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    509.0,
+    566.0,
+    748.0,
+    623.0
+   ]
+  },
+  {
+   "path": "小图组件/小图组件1",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    634.0,
+    684.0,
+    778.0,
+    921.0
+   ]
+  },
+  {
+   "path": "小图组件/小图组件2",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    481.0,
+    684.0,
+    627.0,
+    921.0
+   ]
+  },
+  {
+   "path": "小图组件/小图组件1/小图边框1",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    634.0,
+    684.0,
+    778.0,
+    921.0
+   ]
+  },
+  {
+   "path": "小图组件/小图组件1/小图素材1",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    634.0,
+    684.0,
+    778.0,
+    921.0
+   ],
+   "soCanvas": "144x237",
+   "corners": "634,684,778,684,778,921,634,921"
+  },
+  {
+   "path": "小图组件/小图组件2/小图边框2",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    481.0,
+    684.0,
+    627.0,
+    921.0
+   ]
+  },
+  {
+   "path": "小图组件/小图组件2/小图素材2",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    481.0,
+    684.0,
+    627.0,
+    921.0
+   ],
+   "soCanvas": "146x237",
+   "corners": "481,684,627,684,627,921,481,921"
+  }
+ ],
+ "sets": [
+  {
+   "path": "93_火焰加绒_4",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    509.0,
+    802.0,
+    751.0,
+    1076.0
+   ]
+  },
+  {
+   "path": "93_火焰加绒_4/组 1",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "92_火焰加绒_3",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    512.0,
+    808.0,
+    755.0,
+    1082.0
+   ]
+  },
+  {
+   "path": "92_火焰加绒_3/组 1",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "91_火焰加绒_2",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    800.0,
+    1200.0
+   ]
+  },
+  {
+   "path": "90_火焰加绒_1",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    513.0,
+    789.0,
+    746.0,
+    1082.0
+   ]
+  },
+  {
+   "path": "90_火焰加绒_1/绒毛圆窗_固定圆形蒙版_159px",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    513.0,
+    927.0,
+    746.0,
+    1082.0
+   ]
+  },
+  {
+   "path": "M27文案",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "M27标题",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    498.0,
+    281.0,
+    733.0,
+    533.0
+   ]
+  },
+  {
+   "path": "04_文案（原图文字逐层可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    528.0,
+    576.0,
+    729.0,
+    668.0
+   ]
+  },
+  {
+   "path": "03_色块边框与装饰（独立可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    509.0,
+    566.0,
+    748.0,
+    638.0
+   ]
+  },
+  {
+   "path": "小图组件",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    481.0,
+    684.0,
+    778.0,
+    921.0
+   ]
+  },
+  {
+   "path": "小图组件/小图组件1",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    634.0,
+    684.0,
+    778.0,
+    921.0
+   ]
+  },
+  {
+   "path": "小图组件/小图组件2",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    481.0,
+    684.0,
+    627.0,
+    921.0
+   ]
+  },
+  {
+   "path": "01B_小图底板（独立可编辑）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "93_火焰加绒_4/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    569.0,
+    1006.0,
+    689.0,
+    1075.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "92_火焰加绒_3/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    557.0,
+    956.0,
+    707.0,
+    1035.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "92_火焰加绒_3/加绒 加厚",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    590.0,
+    955.0,
+    677.0,
+    1041.0
+   ],
+   "text": "加绒\n加厚",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "91_火焰加绒_2/加绒 保暖",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    581.0,
+    954.0,
+    675.0,
+    1047.0
+   ],
+   "text": "加绒\n保暖",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "91_火焰加绒_2/    常规 加绒可选",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    550.0,
+    958.0,
+    708.0,
+    1048.0
+   ],
+   "text": "    常规\n加绒可选",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "91_火焰加绒_2/加绒加厚",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    560.0,
+    1031.0,
+    701.0,
+    1084.0
+   ],
+   "text": "加绒加厚",
+   "font": "SourceHanSansCN-Heavy",
+   "size": "41.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFF000",
+   "fauxB": "true",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "90_火焰加绒_1/加绒加厚｜可编辑文案",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    555.0,
+    1023.0,
+    715.0,
+    1072.0
+   ],
+   "text": "加绒加厚",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "38",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFE91E",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "M27标题/M27-标题-04",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    613.0,
+    423.0,
+    719.0,
+    533.0
+   ],
+   "text": "棉",
+   "font": "DengXian-Light",
+   "size": "117.02",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "M27标题/M27-标题-03",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    498.0,
+    424.0,
+    603.0,
+    528.0
+   ],
+   "text": "纯",
+   "font": "DengXian-Light",
+   "size": "117.02",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "M27标题/M27-标题-02",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    618.0,
+    281.0,
+    733.0,
+    396.0
+   ],
+   "text": "牌",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "118.37",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "M27标题/M27-标题-01",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    501.0,
+    282.0,
+    612.0,
+    397.0
+   ],
+   "text": "潮",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "118.37",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原图文字逐层可编辑）/A VERSATILE （可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    550.0,
+    661.0,
+    705.0,
+    668.0
+   ],
+   "text": "A VERSATILE LOOK FOR EVERY DAY",
+   "font": "ArialMT",
+   "size": "8.67",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原图文字逐层可编辑）/COMFORTABLE （可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    565.0,
+    650.0,
+    692.0,
+    656.0
+   ],
+   "text": "COMFORTABLE EVERYDAY PANTS",
+   "font": "ArialMT",
+   "size": "7.6",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原图文字逐层可编辑）/VOGUE PANTS（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    559.0,
+    618.0,
+    689.0,
+    631.0
+   ],
+   "text": "VOGUE PANTS",
+   "font": "ArialMT",
+   "size": "18.24",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_文案（原图文字逐层可编辑）/挺括/柔软/百搭（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    528.0,
+    576.0,
+    729.0,
+    605.0
+   ],
+   "text": "挺括/柔软/百搭",
+   "font": "MicrosoftYaHei",
+   "size": "27.55",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "M27大图素材",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    800.0,
+    1200.0
+   ],
+   "soCanvas": "800x1200",
+   "corners": "0,0,800,0,800,1200,0,1200"
+  },
+  {
+   "path": "93_火焰加绒_4/e454f94204c82c319ddd96c5cdbc89f475cbaf9f408d7-cNHp1x",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    566.0,
+    828.0,
+    700.0,
+    1063.0
+   ],
+   "soCanvas": "393x696",
+   "corners": "566,828,700,828,700,1064,566,1064"
+  },
+  {
+   "path": "93_火焰加绒_4/e454f94204c82c319ddd96c5cdbc89f475cbaf9f408d7-cNHp1x 拷贝",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    566.0,
+    819.0,
+    700.0,
+    1054.0
+   ],
+   "soCanvas": "393x696",
+   "corners": "566,819,700,819,700,1055,566,1055"
+  },
+  {
+   "path": "93_火焰加绒_4/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    549.0,
+    910.0,
+    706.0,
+    1070.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "549,910,706,910,706,1071,549,1071"
+  },
+  {
+   "path": "92_火焰加绒_3/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    552.0,
+    916.0,
+    709.0,
+    1076.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "552,916,709,916,709,1077,552,1077"
+  },
+  {
+   "path": "92_火焰加绒_3/黑色对色",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    578.0,
+    940.0,
+    691.0,
+    1053.0
+   ],
+   "soCanvas": "4480x4480",
+   "corners": "578,940,691,940,691,1053,578,1053"
+  },
+  {
+   "path": "91_火焰加绒_2/50a58d8b5102fa19b1317619c079bde5",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    545.0,
+    917.0,
+    712.0,
+    1086.0
+   ],
+   "soCanvas": "2563x2640",
+   "corners": "545,917,712,917,712,1087,545,1087"
+  },
+  {
+   "path": "91_火焰加绒_2/组 6 拷贝",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    503.0,
+    876.0,
+    760.0,
+    1143.0
+   ],
+   "soCanvas": "535x517",
+   "corners": "494.69,1138.45,505.32,873.52,761.5,883.8,750.87,1148.73"
+  },
+  {
+   "path": "91_火焰加绒_2/深灰绒",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    540.0,
+    941.0,
+    723.0,
+    1063.0
+   ],
+   "soCanvas": "5722x3814",
+   "corners": "540,941,723,941,723,1063,540,1063"
+  },
+  {
+   "path": "90_火焰加绒_1/组件7_完整透明火焰_独立智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    549.0,
+    789.0,
+    722.0,
+    1074.0
+   ],
+   "soCanvas": "658x658",
+   "corners": "477,782,787,782,787,1092,477,1092"
+  },
+  {
+   "path": "90_火焰加绒_1/绒毛圆窗_固定圆形蒙版_159px/黑色超柔绒_1_完整3000×2000原图_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    513.0,
+    927.0,
+    746.0,
+    1082.0
+   ],
+   "soCanvas": "3000x2000",
+   "corners": "513,927,746,927,746,1082,513,1082"
+  },
+  {
+   "path": "小图组件/小图组件1/小图素材1",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    634.0,
+    684.0,
+    778.0,
+    921.0
+   ],
+   "soCanvas": "144x237",
+   "corners": "634,684,778,684,778,921,634,921"
+  },
+  {
+   "path": "小图组件/小图组件2/小图素材2",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    481.0,
+    684.0,
+    627.0,
+    921.0
+   ],
+   "soCanvas": "146x237",
+   "corners": "481,684,627,684,627,921,481,921"
+  }
+ ],
+ "doc_name": "M27_2比3.psd",
+ "master": "C:/ceshi/psd/psd母版/主图1/M27_2比3.psd"
+}

@@ -1,0 +1,583 @@
+{
+ "canvas": [
+  1200,
+  1600
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "SK",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    382.0,
+    470.0,
+    549.0,
+    672.0
+   ]
+  },
+  {
+   "path": "BO",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    381.0,
+    473.0,
+    517.0,
+    669.0
+   ]
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    19.0,
+    24.0,
+    1179.0,
+    1576.0
+   ]
+  },
+  {
+   "path": "03_底部文字_原生可编辑",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    210.0,
+    1512.0,
+    990.0,
+    1585.0
+   ]
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    998.0,
+    48.0,
+    1152.0,
+    358.0
+   ]
+  },
+  {
+   "path": "01_上衣商品_双击内层图片替换",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    95.0,
+    210.0,
+    1105.0,
+    1459.0
+   ]
+  },
+  {
+   "path": "00_白色背景",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1200",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "SK/标牌层_黑",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    382.0,
+    470.0,
+    549.0,
+    672.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "464.59,430.51,618.74,509.05,512.96,716.66,358.81,638.11"
+  },
+  {
+   "path": "BO/标牌层_白",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    381.0,
+    473.0,
+    517.0,
+    669.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "434.23,442.25,587.4,498,512.84,702.85,359.67,647.1"
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）/说明与参数",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    19.0,
+    24.0,
+    1179.0,
+    1576.0
+   ],
+   "text": "上衣专用组件模板 / 双节温度FLEECE_加棉加厚 / 1200×1200 /72PPI\n组件统一右上角，名称与文件名对应；仅替换主商品智能对象即可套版。\n商品带可编辑轮廓蒙版，组件外组为固定显示蒙版，组件内文字与图案独立。\n顶部版面商标和截图UI已清理，底部品牌与英文文字按源保留并为原生文字。\n底板由源组件清除旧文字/图案恢复，真实底火纹理作为背景保留。\n{\"spec\":{\"id\":5,\"name\":\"双节温度FLEECE_加棉加厚\",\"box\":[1005,784,1151,1077],\"radius\":0,\"texts\":[{\"type\":\"text\",\"name\":\"°C+++\",\"text\":\"°C+++\",\"box\":[1038,870,1110,890],\"color\":[172,111,61],\"preferred_font\":\"Arial-BoldMT\",\"fauxBold\":false,\"align\":\"center\",\"match_width\":false,\"tracking\":0},{\"type\":\"text\",\"name\":\"FLEECE\",\"text\":\"FLEECE\",\"box\":[1024,994,1127,1017],\"color\":[255,255,255],\"preferred_font\":\"Arial-BoldMT\",\"fauxBold\":false,\"align\":\"center\",\"match_width\":false,\"tracking\":0},{\"type\":\"text\",\"name\":\"加棉加厚\",\"text\":\"加棉加厚\",\"box\":[1018,1020,1136,1049],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true}],\"icons\":[{\"name\":\"温度计圆环\",\"box\":[1011,785,1145,868],\"mode\":\"whitebg\"},{\"name\":\"白色火焰圆环\",\"box\":[1032,910,1118,992],\"mode\":\"white\"}],\"source\":\"C:/Users/Administrator/Downloads/微信图片_20261123164825_63_2.jpg\",\"source_sha256\":\"061d3bc7884e19a13c8e785feb7a75a4e42ebd7ede83988f889a897acc59589a\",\"crop\":[0,715,1220,1935],\"mask\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/hero-mask-full.png\",\"hero_bbox\":[219,821,1033,1828],\"assets\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5\",\"elements\":[{\"type\":\"graphic\",\"name\":\"温度计圆环\",\"box\":[1003.8771331058,49.0580204778157,1145.65187713311,136.873720136519],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/温度计圆环.png\",\"source_box\":[1011,785,1145,868]},{\"type\":\"graphic\",\"name\":\"白色火焰圆环\",\"box\":[1026.09556313993,181.310580204778,1117.08532423208,268.068259385666],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/白色火焰圆环.png\",\"source_box\":[1032,910,1118,992]},{\"type\":\"text\",\"name\":\"°C+++\",\"text\":\"°C+++\",\"box\":[1032.44368600683,138.98976109215,1108.62116040956,160.150170648464],\"color\":[172,111,61],\"preferred_font\":\"Arial-BoldMT\",\"fauxBold\":false,\"align\":\"center\",\"match_width\":false,\"tracking\":0,\"source_box\":[1038,870,1110,890]},{\"type\":\"text\",\"name\":\"FLEECE\",\"text\":\"FLEECE\",\"box\":[1017.63139931741,270.184300341297,1126.60750853242,294.518771331058],\"color\":[255,255,255],\"preferred_font\":\"Arial-BoldMT\",\"fauxBold\":false,\"align\":\"center\",\"match_width\":false,\"tracking\":0,\"source_box\":[1024,994,1127,1017]},{\"type\":\"text\",\"name\":\"加棉加厚\",\"text\":\"加棉加厚\",\"box\":[1011.28327645051,297.692832764505,1136.12969283276,328.37542662116],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true,\"source_box\":[1018,1020,1136,1049]}],\"cleanup_mask\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/component-cleanup-mask.png\",\"mask_square\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/main-mask-square.png\",\"input\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/input.jpg\",\"key\":\"tops-5\",\"stem\":\"上衣05_双节温度FLEECE_加棉加厚\",\"stage_dir\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/stage\",\"component_scale\":1.0580204778157,\"component_target\":[997.529010238908,48,1152,358],\"component_radius\":0,\"main\":{\"scale\":0.99304865938431,\"quad\":[-51.6484607745779,-25.2631578947368,1159.87090367428,1186.25620655412],\"visible_box\":[165.829195630586,80,974.170804369414,1080],\"overlap_pixels\":0},\"ratio_main\":{\"2比3\":{\"scale\":1.31449631449631,\"quad\":[-222.874692874693,196.965601965602,1380.81081081081,1800.65110565111],\"visible_box\":[65,336.302211302211,1135,1660],\"overlap_pixels\":0},\"3比4\":{\"scale\":1.24131082423039,\"quad\":[-177.060575968222,78.421052631579,1337.33862959285,1592.82025819265],\"visible_box\":[94.7864945382324,210,1105.21350546177,1460],\"overlap_pixels\":0}},\"fills\":[{\"box\":[1005,784,1151,897],\"color\":[255,255,255]}],\"cleanup_present\":true,\"background_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/component-background.png\",\"main_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/main-clean.png\",\"footer\":[{\"type\":\"text\",\"name\":\"底部品牌文字\",\"text\":\"Baleno/班尼路\",\"box\":[440,1112,760,1153],\"preferred_font\":\"MicrosoftYaHei\",\"color\":[0,0,0],\"align\":\"center\",\"match_width\":false},{\"type\":\"text\",\"name\":\"底部英文说明\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"box\":[210,1167,990,1185],\"preferred_font\":\"Arial-BoldMT\",\"color\":[0,0,0],\"align\":\"center\",\"match_width\":false}],\"spec_sha256\":\"8fe202baa47e2747f1f9779a51160915d79643db96b2cd727271e0b479c57286\"},\"layers\":[{\"id\":19,\"name\":\"03_底部文字_原生可编辑\",\"visible\":true,\"bounds\":[210,1112,990,1185],\"type\":\"LayerSet\",\"layers\":[{\"id\":24,\"name\":\"底部英文说明（可编辑）\",\"visible\":true,\"bounds\":[210,1168,990,1185],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"font\":\"Arial-BoldMT\",\"size\":22.1786937713623,\"tracking\":0,\"leading\":24.8401374816895,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":22,\"name\":\"底部品牌文字（可编辑）\",\"visible\":true,\"bounds\":[465,1112,735,1153],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":40.8406219482422,\"tracking\":0,\"leading\":45.7414970397949,\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":8,\"name\":\"02_组件_双节温度FLEECE_加棉加厚\",\"visible\":true,\"bounds\":[998,48,1152,358],\"type\":\"LayerSet\",\"layers\":[{\"id\":18,\"name\":\"加棉加厚（可编辑）\",\"visible\":true,\"bounds\":[1011,298,1136,328],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加棉加厚\",\"font\":\"SimHei\",\"size\":31.7239246368408,\"tracking\":-24,\"leading\":34.7403450012207,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":16,\"name\":\"FLEECE（可编辑）\",\"visible\":true,\"bounds\":[1017,272,1126,292],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"FLEECE\",\"font\":\"Arial-BoldMT\",\"size\":28.372974395752,\"tracking\":0,\"leading\":31.7777309417725,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":14,\"name\":\"°C+++（可编辑）\",\"visible\":true,\"bounds\":[1032,140,1109,160],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"°C+++\",\"font\":\"Arial-BoldMT\",\"size\":27.0763702392578,\"tracking\":0,\"leading\":30.3255348205566,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":12,\"name\":\"白色火焰圆环_独立图案\",\"visible\":true,\"bounds\":[1026,181,1117,268],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":11,\"name\":\"温度计圆环_独立图案\",\"visible\":true,\"bounds\":[1004,49,1145,137],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":10,\"name\":\"面料与装饰底图_双击替换\",\"visible\":true,\"bounds\":[998,48,1152,358],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":4,\"name\":\"01_上衣商品_双击内层图片替换\",\"visible\":true,\"bounds\":[166,81,974,1080],\"type\":\"LayerSet\",\"layers\":[{\"id\":6,\"name\":\"主商品_双击替换\",\"visible\":true,\"bounds\":[166,81,974,1080],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":3,\"name\":\"00_白色背景\",\"visible\":true,\"bounds\":[0,0,1200,1200],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}]}\n派生比例3比4，1200×1600；由对应方版PSD直接适配，商品等比缩放与移位，组件保持右上固定坐标，底部文字整体下移。\n{\"ratio\":\"3比4\",\"hero_target\":[-177.060575968222,78.421052631579,1337.33862959285,1592.82025819265],\"hero_quad\":[-177,78,1337,1592],\"hero_bounds\":[95,210,1105,1459],\"layers\":[{\"id\":25,\"name\":\"99_制作规范与字体参数（隐藏）\",\"visible\":false,\"bounds\":[19,24,1178,806],\"type\":\"LayerSet\",\"layers\":[{\"id\":28,\"name\":\"说明与参数\",\"visible\":false,\"bounds\":[19,24,1178,806],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"上衣专用组件模板 / 双节温度FLEECE_加棉加厚 / 1200×1200 /72PPI\\r组件统一右上角，名称与文件名对应；仅替换主商品智能对象即可套版。\\r商品带可编辑轮廓蒙版，组件外组为固定显示蒙版，组件内文字与图案独立。\\r顶部版面商标和截图UI已清理，底部品牌与英文文字按源保留并为原生文字。\\r底板由源组件清除旧文字/图案恢复，真实底火纹理作为背景保留。\\r{\\\"spec\\\":{\\\"id\\\":5,\\\"name\\\":\\\"双节温度FLEECE_加棉加厚\\\",\\\"box\\\":[1005,784,1151,1077],\\\"radius\\\":0,\\\"texts\\\":[{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"°C+++\\\",\\\"text\\\":\\\"°C+++\\\",\\\"box\\\":[1038,870,1110,890],\\\"color\\\":[172,111,61],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"FLEECE\\\",\\\"text\\\":\\\"FLEECE\\\",\\\"box\\\":[1024,994,1127,1017],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加棉加厚\\\",\\\"text\\\":\\\"加棉加厚\\\",\\\"box\\\":[1018,1020,1136,1049],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true}],\\\"icons\\\":[{\\\"name\\\":\\\"温度计圆环\\\",\\\"box\\\":[1011,785,1145,868],\\\"mode\\\":\\\"whitebg\\\"},{\\\"name\\\":\\\"白色火焰圆环\\\",\\\"box\\\":[1032,910,1118,992],\\\"mode\\\":\\\"white\\\"}],\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123164825_63_2.jpg\\\",\\\"source_sha256\\\":\\\"061d3bc7884e19a13c8e785feb7a75a4e42ebd7ede83988f889a897acc59589a\\\",\\\"crop\\\":[0,715,1220,1935],\\\"mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/hero-mask-full.png\\\",\\\"hero_bbox\\\":[219,821,1033,1828],\\\"assets\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5\\\",\\\"elements\\\":[{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"温度计圆环\\\",\\\"box\\\":[1003.8771331058,49.0580204778157,1145.65187713311,136.873720136519],\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/温度计圆环.png\\\",\\\"source_box\\\":[1011,785,1145,868]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"白色火焰圆环\\\",\\\"box\\\":[1026.09556313993,181.310580204778,1117.08532423208,268.068259385666],\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/白色火焰圆环.png\\\",\\\"source_box\\\":[1032,910,1118,992]},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"°C+++\\\",\\\"text\\\":\\\"°C+++\\\",\\\"box\\\":[1032.44368600683,138.98976109215,1108.62116040956,160.150170648464],\\\"color\\\":[172,111,61],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0,\\\"source_box\\\":[1038,870,1110,890]},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"FLEECE\\\",\\\"text\\\":\\\"FLEECE\\\",\\\"box\\\":[1017.63139931741,270.184300341297,1126.60750853242,294.518771331058],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0,\\\"source_box\\\":[1024,994,1127,1017]},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加棉加厚\\\",\\\"text\\\":\\\"加棉加厚\\\",\\\"box\\\":[1011.28327645051,297.692832764505,1136.12969283276,328.37542662116],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"source_box\\\":[1018,1020,1136,1049]}],\\\"cleanup_mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/component-cleanup-mask.png\\\",\\\"mask_square\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/main-mask-square.png\\\",\\\"input\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/input.jpg\\\",\\\"key\\\":\\\"tops-5\\\",\\\"stem\\\":\\\"上衣05_双节温度FLEECE_加棉加厚\\\",\\\"stage_dir\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/stage\\\",\\\"component_scale\\\":1.0580204778157,\\\"component_target\\\":[997.529010238908,48,1152,358],\\\"component_radius\\\":0,\\\"main\\\":{\\\"scale\\\":0.99304865938431,\\\"quad\\\":[-51.6484607745779,-25.2631578947368,1159.87090367428,1186.25620655412],\\\"visible_box\\\":[165.829195630586,80,974.170804369414,1080],\\\"overlap_pixels\\\":0},\\\"ratio_main\\\":{\\\"2比3\\\":{\\\"scale\\\":1.31449631449631,\\\"quad\\\":[-222.874692874693,196.965601965602,1380.81081081081,1800.65110565111],\\\"visible_box\\\":[65,336.302211302211,1135,1660],\\\"overlap_pixels\\\":0},\\\"3比4\\\":{\\\"scale\\\":1.24131082423039,\\\"quad\\\":[-177.060575968222,78.421052631579,1337.33862959285,1592.82025819265],\\\"visible_box\\\":[94.7864945382324,210,1105.21350546177,1460],\\\"overlap_pixels\\\":0}},\\\"fills\\\":[{\\\"box\\\":[1005,784,1151,897],\\\"color\\\":[255,255,255]}],\\\"cleanup_present\\\":true,\\\"background_asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/component-background.png\\\",\\\"main_asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/main-clean.png\\\",\\\"footer\\\":[{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"底部品牌文字\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"box\\\":[440,1112,760,1153],\\\"preferred_font\\\":\\\"MicrosoftYaHei\\\",\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"底部英文说明\\\",\\\"text\\\":\\\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\\\",\\\"box\\\":[210,1167,990,1185],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false}],\\\"spec_sha256\\\":\\\"8fe202baa47e2747f1f9779a51160915d79643db96b2cd727271e0b479c57286\\\"},\\\"layers\\\":[{\\\"id\\\":19,\\\"name\\\":\\\"03_底部文字_原生可编辑\\\",\\\"visible\\\":true,\\\"bounds\\\":[210,1112,990,1185],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":24,\\\"name\\\":\\\"底部英文说明（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[210,1168,990,1185],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":22.1786937713623,\\\"tracking\\\":0,\\\"leading\\\":24.8401374816895,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":22,\\\"name\\\":\\\"底部品牌文字（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[465,1112,735,1153],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"font\\\":\\\"MicrosoftYaHei\\\",\\\"size\\\":40.8406219482422,\\\"tracking\\\":0,\\\"leading\\\":45.7414970397949,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":8,\\\"name\\\":\\\"02_组件_双节温度FLEECE_加棉加厚\\\",\\\"visible\\\":true,\\\"bounds\\\":[998,48,1152,358],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":18,\\\"name\\\":\\\"加棉加厚（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[1011,298,1136,328],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"加棉加厚\\\",\\\"font\\\":\\\"SimHei\\\",\\\"size\\\":31.7239246368408,\\\"tracking\\\":-24,\\\"leading\\\":34.7403450012207,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":16,\\\"name\\\":\\\"FLEECE（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[1017,272,1126,292],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"FLEECE\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":28.372974395752,\\\"tracking\\\":0,\\\"leading\\\":31.7777309417725,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":14,\\\"name\\\":\\\"°C+++（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[1032,140,1109,160],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"°C+++\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":27.0763702392578,\\\"tracking\\\":0,\\\"leading\\\":30.3255348205566,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":12,\\\"name\\\":\\\"白色火焰圆环_独立图案\\\",\\\"visible\\\":true,\\\"bounds\\\":[1026,181,1117,268],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":11,\\\"name\\\":\\\"温度计圆环_独立图案\\\",\\\"visible\\\":true,\\\"bounds\\\":[1004,49,1145,137],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":10,\\\"name\\\":\\\"面料与装饰底图_双击替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[998,48,1152,358],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":true,\\\"maskLinked\\\":false},{\\\"id\\\":4,\\\"name\\\":\\\"01_上衣商品_双击内层图片替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[166,81,974,1080],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":6,\\\"name\\\":\\\"主商品_双击替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[166,81,974,1080],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":3,\\\"name\\\":\\\"00_白色背景\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,1200,1200],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}]}\",\"font\":\"MicrosoftYaHei\",\"size\":10,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":19,\"name\":\"03_底部文字_原生可编辑\",\"visible\":true,\"bounds\":[210,1512,990,1585],\"type\":\"LayerSet\",\"layers\":[{\"id\":24,\"name\":\"底部英文说明（可编辑）\",\"visible\":true,\"bounds\":[210,1568,990,1585],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"font\":\"Arial-BoldMT\",\"size\":22.178689956665,\"tracking\":0,\"leading\":24.8401393890381,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":22,\"name\":\"底部品牌文字（可编辑）\",\"visible\":true,\"bounds\":[465,1512,735,1553],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":40.8406219482422,\"tracking\":0,\"leading\":45.7415008544922,\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":8,\"name\":\"02_组件_双节温度FLEECE_加棉加厚\",\"visible\":true,\"bounds\":[998,48,1152,358],\"type\":\"LayerSet\",\"layers\":[{\"id\":18,\"name\":\"加棉加厚（可编辑）\",\"visible\":true,\"bounds\":[1011,298,1136,328],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加棉加厚\",\"font\":\"SimHei\",\"size\":31.7239208221436,\"tracking\":-24,\"leading\":34.740348815918,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":16,\"name\":\"FLEECE（可编辑）\",\"visible\":true,\"bounds\":[1017,272,1126,292],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"FLEECE\",\"font\":\"Arial-BoldMT\",\"size\":28.3729705810547,\"tracking\":0,\"leading\":31.7777290344238,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":14,\"name\":\"°C+++（可编辑）\",\"visible\":true,\"bounds\":[1032,140,1109,160],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"°C+++\",\"font\":\"Arial-BoldMT\",\"size\":27.0763702392578,\"tracking\":0,\"leading\":30.3255290985107,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":12,\"name\":\"白色火焰圆环_独立图案\",\"visible\":true,\"bounds\":[1026,181,1117,268],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":11,\"name\":\"温度计圆环_独立图案\",\"visible\":true,\"bounds\":[1004,49,1145,137],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":10,\"name\":\"面料与装饰底图_双击替换\",\"visible\":true,\"bounds\":[998,48,1152,358],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":4,\"name\":\"01_上衣商品_双击内层图片替换\",\"visible\":true,\"bounds\":[95,210,1105,1459],\"type\":\"LayerSet\",\"layers\":[{\"id\":6,\"name\":\"主商品_双击替换\",\"visible\":true,\"bounds\":[95,210,1105,1459],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":3,\"name\":\"00_白色背景\",\"visible\":true,\"bounds\":[0,0,1200,1600],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}]}",
+   "font": "MicrosoftYaHei",
+   "size": "10",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_底部文字_原生可编辑/底部英文说明（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    210.0,
+    1568.0,
+    990.0,
+    1585.0
+   ],
+   "text": "PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING",
+   "font": "Arial-BoldMT",
+   "size": "22.18",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_底部文字_原生可编辑/底部品牌文字（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    465.0,
+    1512.0,
+    735.0,
+    1553.0
+   ],
+   "text": "Baleno/班尼路",
+   "font": "MicrosoftYaHei",
+   "size": "40.84",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/加棉加厚（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    1011.0,
+    298.0,
+    1136.0,
+    328.0
+   ],
+   "text": "加棉加厚",
+   "font": "SimHei",
+   "size": "31.72",
+   "track": "-24",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/FLEECE（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    1017.0,
+    272.0,
+    1126.0,
+    292.0
+   ],
+   "text": "FLEECE",
+   "font": "Arial-BoldMT",
+   "size": "28.37",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/°C+++（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    1032.0,
+    140.0,
+    1109.0,
+    160.0
+   ],
+   "text": "°C+++",
+   "font": "Arial-BoldMT",
+   "size": "27.08",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "AC6F3D",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/白色火焰圆环_独立图案",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    1026.0,
+    181.0,
+    1117.0,
+    268.0
+   ],
+   "soCanvas": "86x82",
+   "corners": "1026,181,1117,181,1117,268,1026,268"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/温度计圆环_独立图案",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    1004.0,
+    49.0,
+    1145.0,
+    137.0
+   ],
+   "soCanvas": "134x83",
+   "corners": "1004,49,1146,49,1146,137,1004,137"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/面料与装饰底图_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    998.0,
+    48.0,
+    1152.0,
+    358.0
+   ],
+   "soCanvas": "146x293",
+   "corners": "998,48,1152,48,1152,358,998,358"
+  },
+  {
+   "path": "01_上衣商品_双击内层图片替换/主商品_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    95.0,
+    210.0,
+    1105.0,
+    1459.0
+   ],
+   "soCanvas": "1220x1220",
+   "corners": "-177,78,1337,78,1337,1592,-177,1592"
+  }
+ ],
+ "sets": [
+  {
+   "path": "SK",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    382.0,
+    470.0,
+    549.0,
+    672.0
+   ]
+  },
+  {
+   "path": "BO",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    381.0,
+    473.0,
+    517.0,
+    669.0
+   ]
+  },
+  {
+   "path": "99_制作规范与字体参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    19.0,
+    24.0,
+    1179.0,
+    1576.0
+   ]
+  },
+  {
+   "path": "03_底部文字_原生可编辑",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    210.0,
+    1512.0,
+    990.0,
+    1585.0
+   ]
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    998.0,
+    48.0,
+    1152.0,
+    358.0
+   ]
+  },
+  {
+   "path": "01_上衣商品_双击内层图片替换",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    95.0,
+    210.0,
+    1105.0,
+    1459.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "99_制作规范与字体参数（隐藏）/说明与参数",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    19.0,
+    24.0,
+    1179.0,
+    1576.0
+   ],
+   "text": "上衣专用组件模板 / 双节温度FLEECE_加棉加厚 / 1200×1200 /72PPI\n组件统一右上角，名称与文件名对应；仅替换主商品智能对象即可套版。\n商品带可编辑轮廓蒙版，组件外组为固定显示蒙版，组件内文字与图案独立。\n顶部版面商标和截图UI已清理，底部品牌与英文文字按源保留并为原生文字。\n底板由源组件清除旧文字/图案恢复，真实底火纹理作为背景保留。\n{\"spec\":{\"id\":5,\"name\":\"双节温度FLEECE_加棉加厚\",\"box\":[1005,784,1151,1077],\"radius\":0,\"texts\":[{\"type\":\"text\",\"name\":\"°C+++\",\"text\":\"°C+++\",\"box\":[1038,870,1110,890],\"color\":[172,111,61],\"preferred_font\":\"Arial-BoldMT\",\"fauxBold\":false,\"align\":\"center\",\"match_width\":false,\"tracking\":0},{\"type\":\"text\",\"name\":\"FLEECE\",\"text\":\"FLEECE\",\"box\":[1024,994,1127,1017],\"color\":[255,255,255],\"preferred_font\":\"Arial-BoldMT\",\"fauxBold\":false,\"align\":\"center\",\"match_width\":false,\"tracking\":0},{\"type\":\"text\",\"name\":\"加棉加厚\",\"text\":\"加棉加厚\",\"box\":[1018,1020,1136,1049],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true}],\"icons\":[{\"name\":\"温度计圆环\",\"box\":[1011,785,1145,868],\"mode\":\"whitebg\"},{\"name\":\"白色火焰圆环\",\"box\":[1032,910,1118,992],\"mode\":\"white\"}],\"source\":\"C:/Users/Administrator/Downloads/微信图片_20261123164825_63_2.jpg\",\"source_sha256\":\"061d3bc7884e19a13c8e785feb7a75a4e42ebd7ede83988f889a897acc59589a\",\"crop\":[0,715,1220,1935],\"mask\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/hero-mask-full.png\",\"hero_bbox\":[219,821,1033,1828],\"assets\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5\",\"elements\":[{\"type\":\"graphic\",\"name\":\"温度计圆环\",\"box\":[1003.8771331058,49.0580204778157,1145.65187713311,136.873720136519],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/温度计圆环.png\",\"source_box\":[1011,785,1145,868]},{\"type\":\"graphic\",\"name\":\"白色火焰圆环\",\"box\":[1026.09556313993,181.310580204778,1117.08532423208,268.068259385666],\"asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/白色火焰圆环.png\",\"source_box\":[1032,910,1118,992]},{\"type\":\"text\",\"name\":\"°C+++\",\"text\":\"°C+++\",\"box\":[1032.44368600683,138.98976109215,1108.62116040956,160.150170648464],\"color\":[172,111,61],\"preferred_font\":\"Arial-BoldMT\",\"fauxBold\":false,\"align\":\"center\",\"match_width\":false,\"tracking\":0,\"source_box\":[1038,870,1110,890]},{\"type\":\"text\",\"name\":\"FLEECE\",\"text\":\"FLEECE\",\"box\":[1017.63139931741,270.184300341297,1126.60750853242,294.518771331058],\"color\":[255,255,255],\"preferred_font\":\"Arial-BoldMT\",\"fauxBold\":false,\"align\":\"center\",\"match_width\":false,\"tracking\":0,\"source_box\":[1024,994,1127,1017]},{\"type\":\"text\",\"name\":\"加棉加厚\",\"text\":\"加棉加厚\",\"box\":[1011.28327645051,297.692832764505,1136.12969283276,328.37542662116],\"color\":[255,255,255],\"preferred_font\":\"SimHei\",\"fauxBold\":true,\"align\":\"center\",\"match_width\":true,\"source_box\":[1018,1020,1136,1049]}],\"cleanup_mask\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/component-cleanup-mask.png\",\"mask_square\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/main-mask-square.png\",\"input\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/input.jpg\",\"key\":\"tops-5\",\"stem\":\"上衣05_双节温度FLEECE_加棉加厚\",\"stage_dir\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/stage\",\"component_scale\":1.0580204778157,\"component_target\":[997.529010238908,48,1152,358],\"component_radius\":0,\"main\":{\"scale\":0.99304865938431,\"quad\":[-51.6484607745779,-25.2631578947368,1159.87090367428,1186.25620655412],\"visible_box\":[165.829195630586,80,974.170804369414,1080],\"overlap_pixels\":0},\"ratio_main\":{\"2比3\":{\"scale\":1.31449631449631,\"quad\":[-222.874692874693,196.965601965602,1380.81081081081,1800.65110565111],\"visible_box\":[65,336.302211302211,1135,1660],\"overlap_pixels\":0},\"3比4\":{\"scale\":1.24131082423039,\"quad\":[-177.060575968222,78.421052631579,1337.33862959285,1592.82025819265],\"visible_box\":[94.7864945382324,210,1105.21350546177,1460],\"overlap_pixels\":0}},\"fills\":[{\"box\":[1005,784,1151,897],\"color\":[255,255,255]}],\"cleanup_present\":true,\"background_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/component-background.png\",\"main_asset\":\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/main-clean.png\",\"footer\":[{\"type\":\"text\",\"name\":\"底部品牌文字\",\"text\":\"Baleno/班尼路\",\"box\":[440,1112,760,1153],\"preferred_font\":\"MicrosoftYaHei\",\"color\":[0,0,0],\"align\":\"center\",\"match_width\":false},{\"type\":\"text\",\"name\":\"底部英文说明\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"box\":[210,1167,990,1185],\"preferred_font\":\"Arial-BoldMT\",\"color\":[0,0,0],\"align\":\"center\",\"match_width\":false}],\"spec_sha256\":\"8fe202baa47e2747f1f9779a51160915d79643db96b2cd727271e0b479c57286\"},\"layers\":[{\"id\":19,\"name\":\"03_底部文字_原生可编辑\",\"visible\":true,\"bounds\":[210,1112,990,1185],\"type\":\"LayerSet\",\"layers\":[{\"id\":24,\"name\":\"底部英文说明（可编辑）\",\"visible\":true,\"bounds\":[210,1168,990,1185],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"font\":\"Arial-BoldMT\",\"size\":22.1786937713623,\"tracking\":0,\"leading\":24.8401374816895,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":22,\"name\":\"底部品牌文字（可编辑）\",\"visible\":true,\"bounds\":[465,1112,735,1153],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":40.8406219482422,\"tracking\":0,\"leading\":45.7414970397949,\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":8,\"name\":\"02_组件_双节温度FLEECE_加棉加厚\",\"visible\":true,\"bounds\":[998,48,1152,358],\"type\":\"LayerSet\",\"layers\":[{\"id\":18,\"name\":\"加棉加厚（可编辑）\",\"visible\":true,\"bounds\":[1011,298,1136,328],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加棉加厚\",\"font\":\"SimHei\",\"size\":31.7239246368408,\"tracking\":-24,\"leading\":34.7403450012207,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":16,\"name\":\"FLEECE（可编辑）\",\"visible\":true,\"bounds\":[1017,272,1126,292],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"FLEECE\",\"font\":\"Arial-BoldMT\",\"size\":28.372974395752,\"tracking\":0,\"leading\":31.7777309417725,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":14,\"name\":\"°C+++（可编辑）\",\"visible\":true,\"bounds\":[1032,140,1109,160],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"°C+++\",\"font\":\"Arial-BoldMT\",\"size\":27.0763702392578,\"tracking\":0,\"leading\":30.3255348205566,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":12,\"name\":\"白色火焰圆环_独立图案\",\"visible\":true,\"bounds\":[1026,181,1117,268],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":11,\"name\":\"温度计圆环_独立图案\",\"visible\":true,\"bounds\":[1004,49,1145,137],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":10,\"name\":\"面料与装饰底图_双击替换\",\"visible\":true,\"bounds\":[998,48,1152,358],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":4,\"name\":\"01_上衣商品_双击内层图片替换\",\"visible\":true,\"bounds\":[166,81,974,1080],\"type\":\"LayerSet\",\"layers\":[{\"id\":6,\"name\":\"主商品_双击替换\",\"visible\":true,\"bounds\":[166,81,974,1080],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":3,\"name\":\"00_白色背景\",\"visible\":true,\"bounds\":[0,0,1200,1200],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}]}\n派生比例3比4，1200×1600；由对应方版PSD直接适配，商品等比缩放与移位，组件保持右上固定坐标，底部文字整体下移。\n{\"ratio\":\"3比4\",\"hero_target\":[-177.060575968222,78.421052631579,1337.33862959285,1592.82025819265],\"hero_quad\":[-177,78,1337,1592],\"hero_bounds\":[95,210,1105,1459],\"layers\":[{\"id\":25,\"name\":\"99_制作规范与字体参数（隐藏）\",\"visible\":false,\"bounds\":[19,24,1178,806],\"type\":\"LayerSet\",\"layers\":[{\"id\":28,\"name\":\"说明与参数\",\"visible\":false,\"bounds\":[19,24,1178,806],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"上衣专用组件模板 / 双节温度FLEECE_加棉加厚 / 1200×1200 /72PPI\\r组件统一右上角，名称与文件名对应；仅替换主商品智能对象即可套版。\\r商品带可编辑轮廓蒙版，组件外组为固定显示蒙版，组件内文字与图案独立。\\r顶部版面商标和截图UI已清理，底部品牌与英文文字按源保留并为原生文字。\\r底板由源组件清除旧文字/图案恢复，真实底火纹理作为背景保留。\\r{\\\"spec\\\":{\\\"id\\\":5,\\\"name\\\":\\\"双节温度FLEECE_加棉加厚\\\",\\\"box\\\":[1005,784,1151,1077],\\\"radius\\\":0,\\\"texts\\\":[{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"°C+++\\\",\\\"text\\\":\\\"°C+++\\\",\\\"box\\\":[1038,870,1110,890],\\\"color\\\":[172,111,61],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"FLEECE\\\",\\\"text\\\":\\\"FLEECE\\\",\\\"box\\\":[1024,994,1127,1017],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加棉加厚\\\",\\\"text\\\":\\\"加棉加厚\\\",\\\"box\\\":[1018,1020,1136,1049],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true}],\\\"icons\\\":[{\\\"name\\\":\\\"温度计圆环\\\",\\\"box\\\":[1011,785,1145,868],\\\"mode\\\":\\\"whitebg\\\"},{\\\"name\\\":\\\"白色火焰圆环\\\",\\\"box\\\":[1032,910,1118,992],\\\"mode\\\":\\\"white\\\"}],\\\"source\\\":\\\"C:/Users/Administrator/Downloads/微信图片_20261123164825_63_2.jpg\\\",\\\"source_sha256\\\":\\\"061d3bc7884e19a13c8e785feb7a75a4e42ebd7ede83988f889a897acc59589a\\\",\\\"crop\\\":[0,715,1220,1935],\\\"mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/hero-mask-full.png\\\",\\\"hero_bbox\\\":[219,821,1033,1828],\\\"assets\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5\\\",\\\"elements\\\":[{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"温度计圆环\\\",\\\"box\\\":[1003.8771331058,49.0580204778157,1145.65187713311,136.873720136519],\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/温度计圆环.png\\\",\\\"source_box\\\":[1011,785,1145,868]},{\\\"type\\\":\\\"graphic\\\",\\\"name\\\":\\\"白色火焰圆环\\\",\\\"box\\\":[1026.09556313993,181.310580204778,1117.08532423208,268.068259385666],\\\"asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/白色火焰圆环.png\\\",\\\"source_box\\\":[1032,910,1118,992]},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"°C+++\\\",\\\"text\\\":\\\"°C+++\\\",\\\"box\\\":[1032.44368600683,138.98976109215,1108.62116040956,160.150170648464],\\\"color\\\":[172,111,61],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0,\\\"source_box\\\":[1038,870,1110,890]},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"FLEECE\\\",\\\"text\\\":\\\"FLEECE\\\",\\\"box\\\":[1017.63139931741,270.184300341297,1126.60750853242,294.518771331058],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"fauxBold\\\":false,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false,\\\"tracking\\\":0,\\\"source_box\\\":[1024,994,1127,1017]},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"加棉加厚\\\",\\\"text\\\":\\\"加棉加厚\\\",\\\"box\\\":[1011.28327645051,297.692832764505,1136.12969283276,328.37542662116],\\\"color\\\":[255,255,255],\\\"preferred_font\\\":\\\"SimHei\\\",\\\"fauxBold\\\":true,\\\"align\\\":\\\"center\\\",\\\"match_width\\\":true,\\\"source_box\\\":[1018,1020,1136,1049]}],\\\"cleanup_mask\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/component-cleanup-mask.png\\\",\\\"mask_square\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/main-mask-square.png\\\",\\\"input\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/input.jpg\\\",\\\"key\\\":\\\"tops-5\\\",\\\"stem\\\":\\\"上衣05_双节温度FLEECE_加棉加厚\\\",\\\"stage_dir\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/stage\\\",\\\"component_scale\\\":1.0580204778157,\\\"component_target\\\":[997.529010238908,48,1152,358],\\\"component_radius\\\":0,\\\"main\\\":{\\\"scale\\\":0.99304865938431,\\\"quad\\\":[-51.6484607745779,-25.2631578947368,1159.87090367428,1186.25620655412],\\\"visible_box\\\":[165.829195630586,80,974.170804369414,1080],\\\"overlap_pixels\\\":0},\\\"ratio_main\\\":{\\\"2比3\\\":{\\\"scale\\\":1.31449631449631,\\\"quad\\\":[-222.874692874693,196.965601965602,1380.81081081081,1800.65110565111],\\\"visible_box\\\":[65,336.302211302211,1135,1660],\\\"overlap_pixels\\\":0},\\\"3比4\\\":{\\\"scale\\\":1.24131082423039,\\\"quad\\\":[-177.060575968222,78.421052631579,1337.33862959285,1592.82025819265],\\\"visible_box\\\":[94.7864945382324,210,1105.21350546177,1460],\\\"overlap_pixels\\\":0}},\\\"fills\\\":[{\\\"box\\\":[1005,784,1151,897],\\\"color\\\":[255,255,255]}],\\\"cleanup_present\\\":true,\\\"background_asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/component-background.png\\\",\\\"main_asset\\\":\\\"C:/Users/Administrator/.codex/.chatgpt-projects/g-p-6acd88dd6bf0819180ddbcadacbe7b64/work/tops-component-library-20261123/assets/5/main-clean.png\\\",\\\"footer\\\":[{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"底部品牌文字\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"box\\\":[440,1112,760,1153],\\\"preferred_font\\\":\\\"MicrosoftYaHei\\\",\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false},{\\\"type\\\":\\\"text\\\",\\\"name\\\":\\\"底部英文说明\\\",\\\"text\\\":\\\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\\\",\\\"box\\\":[210,1167,990,1185],\\\"preferred_font\\\":\\\"Arial-BoldMT\\\",\\\"color\\\":[0,0,0],\\\"align\\\":\\\"center\\\",\\\"match_width\\\":false}],\\\"spec_sha256\\\":\\\"8fe202baa47e2747f1f9779a51160915d79643db96b2cd727271e0b479c57286\\\"},\\\"layers\\\":[{\\\"id\\\":19,\\\"name\\\":\\\"03_底部文字_原生可编辑\\\",\\\"visible\\\":true,\\\"bounds\\\":[210,1112,990,1185],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":24,\\\"name\\\":\\\"底部英文说明（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[210,1168,990,1185],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":22.1786937713623,\\\"tracking\\\":0,\\\"leading\\\":24.8401374816895,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":22,\\\"name\\\":\\\"底部品牌文字（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[465,1112,735,1153],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"Baleno/班尼路\\\",\\\"font\\\":\\\"MicrosoftYaHei\\\",\\\"size\\\":40.8406219482422,\\\"tracking\\\":0,\\\"leading\\\":45.7414970397949,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":8,\\\"name\\\":\\\"02_组件_双节温度FLEECE_加棉加厚\\\",\\\"visible\\\":true,\\\"bounds\\\":[998,48,1152,358],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":18,\\\"name\\\":\\\"加棉加厚（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[1011,298,1136,328],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"加棉加厚\\\",\\\"font\\\":\\\"SimHei\\\",\\\"size\\\":31.7239246368408,\\\"tracking\\\":-24,\\\"leading\\\":34.7403450012207,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":16,\\\"name\\\":\\\"FLEECE（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[1017,272,1126,292],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"FLEECE\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":28.372974395752,\\\"tracking\\\":0,\\\"leading\\\":31.7777309417725,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":14,\\\"name\\\":\\\"°C+++（可编辑）\\\",\\\"visible\\\":true,\\\"bounds\\\":[1032,140,1109,160],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.TEXT\\\",\\\"text\\\":\\\"°C+++\\\",\\\"font\\\":\\\"Arial-BoldMT\\\",\\\"size\\\":27.0763702392578,\\\"tracking\\\":0,\\\"leading\\\":30.3255348205566,\\\"horizontalScale\\\":100,\\\"verticalScale\\\":100},{\\\"id\\\":12,\\\"name\\\":\\\"白色火焰圆环_独立图案\\\",\\\"visible\\\":true,\\\"bounds\\\":[1026,181,1117,268],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":11,\\\"name\\\":\\\"温度计圆环_独立图案\\\",\\\"visible\\\":true,\\\"bounds\\\":[1004,49,1145,137],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false},{\\\"id\\\":10,\\\"name\\\":\\\"面料与装饰底图_双击替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[998,48,1152,358],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":true,\\\"maskLinked\\\":false},{\\\"id\\\":4,\\\"name\\\":\\\"01_上衣商品_双击内层图片替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[166,81,974,1080],\\\"type\\\":\\\"LayerSet\\\",\\\"layers\\\":[{\\\"id\\\":6,\\\"name\\\":\\\"主商品_双击替换\\\",\\\"visible\\\":true,\\\"bounds\\\":[166,81,974,1080],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}],\\\"hasUserMask\\\":false,\\\"maskLinked\\\":false},{\\\"id\\\":3,\\\"name\\\":\\\"00_白色背景\\\",\\\"visible\\\":true,\\\"bounds\\\":[0,0,1200,1200],\\\"type\\\":\\\"ArtLayer\\\",\\\"kind\\\":\\\"LayerKind.SMARTOBJECT\\\",\\\"linked\\\":false}]}\",\"font\":\"MicrosoftYaHei\",\"size\":10,\"tracking\":0,\"leading\":\"auto\",\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":19,\"name\":\"03_底部文字_原生可编辑\",\"visible\":true,\"bounds\":[210,1512,990,1585],\"type\":\"LayerSet\",\"layers\":[{\"id\":24,\"name\":\"底部英文说明（可编辑）\",\"visible\":true,\"bounds\":[210,1568,990,1585],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING\",\"font\":\"Arial-BoldMT\",\"size\":22.178689956665,\"tracking\":0,\"leading\":24.8401393890381,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":22,\"name\":\"底部品牌文字（可编辑）\",\"visible\":true,\"bounds\":[465,1512,735,1553],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"Baleno/班尼路\",\"font\":\"MicrosoftYaHei\",\"size\":40.8406219482422,\"tracking\":0,\"leading\":45.7415008544922,\"horizontalScale\":100,\"verticalScale\":100}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":8,\"name\":\"02_组件_双节温度FLEECE_加棉加厚\",\"visible\":true,\"bounds\":[998,48,1152,358],\"type\":\"LayerSet\",\"layers\":[{\"id\":18,\"name\":\"加棉加厚（可编辑）\",\"visible\":true,\"bounds\":[1011,298,1136,328],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"加棉加厚\",\"font\":\"SimHei\",\"size\":31.7239208221436,\"tracking\":-24,\"leading\":34.740348815918,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":16,\"name\":\"FLEECE（可编辑）\",\"visible\":true,\"bounds\":[1017,272,1126,292],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"FLEECE\",\"font\":\"Arial-BoldMT\",\"size\":28.3729705810547,\"tracking\":0,\"leading\":31.7777290344238,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":14,\"name\":\"°C+++（可编辑）\",\"visible\":true,\"bounds\":[1032,140,1109,160],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.TEXT\",\"text\":\"°C+++\",\"font\":\"Arial-BoldMT\",\"size\":27.0763702392578,\"tracking\":0,\"leading\":30.3255290985107,\"horizontalScale\":100,\"verticalScale\":100},{\"id\":12,\"name\":\"白色火焰圆环_独立图案\",\"visible\":true,\"bounds\":[1026,181,1117,268],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":11,\"name\":\"温度计圆环_独立图案\",\"visible\":true,\"bounds\":[1004,49,1145,137],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false},{\"id\":10,\"name\":\"面料与装饰底图_双击替换\",\"visible\":true,\"bounds\":[998,48,1152,358],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":true,\"maskLinked\":false},{\"id\":4,\"name\":\"01_上衣商品_双击内层图片替换\",\"visible\":true,\"bounds\":[95,210,1105,1459],\"type\":\"LayerSet\",\"layers\":[{\"id\":6,\"name\":\"主商品_双击替换\",\"visible\":true,\"bounds\":[95,210,1105,1459],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}],\"hasUserMask\":false,\"maskLinked\":false},{\"id\":3,\"name\":\"00_白色背景\",\"visible\":true,\"bounds\":[0,0,1200,1600],\"type\":\"ArtLayer\",\"kind\":\"LayerKind.SMARTOBJECT\",\"linked\":false}]}",
+   "font": "MicrosoftYaHei",
+   "size": "10",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_底部文字_原生可编辑/底部英文说明（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    210.0,
+    1568.0,
+    990.0,
+    1585.0
+   ],
+   "text": "PROVIDE DIVERSIFIED AND HIGH-QUALITY TRENDY CASUAL CLOTHING",
+   "font": "Arial-BoldMT",
+   "size": "22.18",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_底部文字_原生可编辑/底部品牌文字（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    465.0,
+    1512.0,
+    735.0,
+    1553.0
+   ],
+   "text": "Baleno/班尼路",
+   "font": "MicrosoftYaHei",
+   "size": "40.84",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/加棉加厚（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    1011.0,
+    298.0,
+    1136.0,
+    328.0
+   ],
+   "text": "加棉加厚",
+   "font": "SimHei",
+   "size": "31.72",
+   "track": "-24",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "true",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/FLEECE（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    1017.0,
+    272.0,
+    1126.0,
+    292.0
+   ],
+   "text": "FLEECE",
+   "font": "Arial-BoldMT",
+   "size": "28.37",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/°C+++（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    1032.0,
+    140.0,
+    1109.0,
+    160.0
+   ],
+   "text": "°C+++",
+   "font": "Arial-BoldMT",
+   "size": "27.08",
+   "track": "0",
+   "just": "Justification.CENTER",
+   "color": "AC6F3D",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "00_白色背景",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    1200.0,
+    1600.0
+   ],
+   "soCanvas": "1200x1200",
+   "corners": "0,0,1200,0,1200,1600,0,1600"
+  },
+  {
+   "path": "SK/标牌层_黑",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    382.0,
+    470.0,
+    549.0,
+    672.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "464.59,430.51,618.74,509.05,512.96,716.66,358.81,638.11"
+  },
+  {
+   "path": "BO/标牌层_白",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    381.0,
+    473.0,
+    517.0,
+    669.0
+   ],
+   "soCanvas": "1086x1448",
+   "corners": "434.23,442.25,587.4,498,512.84,702.85,359.67,647.1"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/白色火焰圆环_独立图案",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    1026.0,
+    181.0,
+    1117.0,
+    268.0
+   ],
+   "soCanvas": "86x82",
+   "corners": "1026,181,1117,181,1117,268,1026,268"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/温度计圆环_独立图案",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    1004.0,
+    49.0,
+    1145.0,
+    137.0
+   ],
+   "soCanvas": "134x83",
+   "corners": "1004,49,1146,49,1146,137,1004,137"
+  },
+  {
+   "path": "02_组件_双节温度FLEECE_加棉加厚/面料与装饰底图_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    998.0,
+    48.0,
+    1152.0,
+    358.0
+   ],
+   "soCanvas": "146x293",
+   "corners": "998,48,1152,48,1152,358,998,358"
+  },
+  {
+   "path": "01_上衣商品_双击内层图片替换/主商品_双击替换",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    95.0,
+    210.0,
+    1105.0,
+    1459.0
+   ],
+   "soCanvas": "1220x1220",
+   "corners": "-177,78,1337,78,1337,1592,-177,1592"
+  }
+ ],
+ "doc_name": "S13_3比4.psd",
+ "master": "G:/3.PS模板/AI模板/psd母版/上衣模板/主图1/S13_3比4.psd"
+}

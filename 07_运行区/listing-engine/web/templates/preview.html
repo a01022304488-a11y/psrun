@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>{{ title }}</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif; }
+  table { border-collapse: collapse; width: 100%; font-size: 12px; }
+  th, td { border: 1px solid #e5e7eb; padding: 3px 6px; vertical-align: middle; }
+  thead th, thead td { background: #f1f5f9; font-weight: 600; color: #0f172a; position: sticky; top: 0; z-index: 1; }
+  tbody tr:nth-child(even) td { background: #fafbfc; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; }
+  tbody tr:hover td { background: #eff6ff; }
+</style>
+</head>
+<body class="bg-slate-50">
+
+<div class="px-5 py-4">
+  <div class="flex items-center gap-3 mb-3">
+    <h1 class="text-lg font-bold text-slate-800">{{ title }}</h1>
+    {% if meta %}<span class="text-xs text-slate-500">{{ meta }}</span>{% endif %}
+    <div class="ml-auto flex items-center gap-2">
+      <a href="{{ download_url }}" class="text-xs bg-slate-800 text-white px-3 py-1.5 rounded hover:bg-slate-700">下载原文件</a>
+      <a href="{{ back_url }}" onclick="return openInTab('{{ back_url }}','详情 #{{ pid }}',event)"
+         class="text-xs border border-slate-300 text-slate-600 px-3 py-1.5 rounded hover:bg-white">返回详情</a>
+    </div>
+  </div>
+
+  {% if not found %}
+  <div class="card p-8 text-center text-slate-400 bg-white border border-slate-200 rounded">
+    {{ msg or '文件不存在，请先点「一键生成全部」' }}
+  </div>
+  {% else %}
+
+  {% for sh in sheets %}
+  <div class="bg-white border border-slate-200 rounded mb-4 overflow-hidden">
+    <div class="px-3 py-2 bg-slate-100 text-xs text-slate-600 border-b border-slate-200">
+      {{ sh.name }}　<span class="text-slate-400">{{ sh.rows }} 行 × {{ sh.cols }} 列</span>
+    </div>
+    <div class="overflow-auto max-h-[78vh]">
+      <table>{{ sh.thead|safe }}{{ sh.tbody|safe }}</table>
+    </div>
+  </div>
+  {% endfor %}
+
+  {% if pairs %}
+  <div class="bg-white border border-slate-200 rounded mb-4 overflow-hidden">
+    <div class="px-3 py-2 bg-slate-100 text-xs text-slate-600 border-b border-slate-200">参数清单</div>
+    <table>
+      <tbody>
+      {% for k, v in pairs %}
+        <tr><td class="w-48 font-mono text-slate-600">{{ k }}</td><td class="font-mono break-all">{{ v }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+
+  {% endif %}
+</div>
+
+<script>
+function openInTab(url, title, ev) {
+  if (window.parent !== window && window.parent.openTab) {
+    window.parent.openTab(url, title);
+    ev && ev.preventDefault();
+    return false;
+  }
+  return true;
+}
+</script>
+</body>
+</html>

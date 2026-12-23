@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex 上架工作台 · 独立版</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+
+<div class="wb-top">
+  <div class="wb-logo">架</div>
+  <div class="wb-title">Codex 上架工作台</div>
+  <div class="wb-sep"></div>
+  <div class="wb-spacer"></div>
+  <span class="wb-chip"><span class="wb-dot" id="svc-dot"></span><span id="svc-txt">检测中</span></span>
+  <button class="btn primary" onclick="openTab('/new','新建需求')">＋ 新建需求</button>
+</div>
+
+<div class="wb-body">
+  <aside class="wb-side" id="side"></aside>
+  <div class="wb-main">
+    <div class="wb-tabs" id="tabbar"></div>
+    <div class="wb-views" id="views"></div>
+  </div>
+</div>
+
+<script>
+const PINNED = [{ key: 'list', title: '需求清单', url: '/' }];
+const KEY_STORE = 'ddhub.tabs.v2';
+
+// 线性图标（16×16，stroke=currentColor）
+const ICON = {
+  list:   '<path d="M3 4h10M3 8h10M3 12h6"/>',
+  grid:   '<rect x="3" y="3" width="4" height="4" rx=".6"/><rect x="9" y="3" width="4" height="4" rx=".6"/><rect x="3" y="9" width="4" height="4" rx=".6"/><rect x="9" y="9" width="4" height="4" rx=".6"/>',
+  image:  '<rect x="2.5" y="3.5" width="11" height="9" rx="1.2"/><path d="M2.8 11l3.2-3 2 2 1.8-1.8 2.7 2.8"/><circle cx="6" cy="6.2" r=".9"/>',
+  folder: '<path d="M2.5 4.5h4l1.2 1.8h5.8v6.2h-11z"/>',
+  log:    '<circle cx="8" cy="8" r="5.2"/><path d="M8 5.2V8l2 1.6"/>',
+  status: '<path d="M2.5 11.5l3-3.2 2 2 3-4.3 3 5.5"/><path d="M2.5 13.5h11"/>',
+  lock:   '<rect x="3.8" y="7" width="8.4" height="5.8" rx="1.1"/><path d="M5.8 7V5.2a2.2 2.2 0 014.4 0V7"/>',
+};
+const ICON_WRAP = (k) => '<svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" '
+  + 'stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">' + (ICON[k] || '') + '</svg>';
+
+const NAV = [
+  { group: '工作台' },
+  { key: 'list',  text: '需求清单',   url: '/',       ico: 'list' },
+  { key: 'sheet', text: '上架信息表', url: '/sheet',  ico: 'grid' },
+  { group: '系统' },
+  { key: 'logs',   text: '操作日志', url: '/logs',   ico: 'log' },
+  { key: 'status', text: '系统状态', url: '/status', ico: 'status' },
+  { key: 'settings', text: '设置', url: '/settings', ico: 'lock' },
+];
+
+let tabs = [];
+let activeKey = null;
+const frames = {};
+const loaded = {};
+
+function embedUrl(url) {
+  return url + (url.includes('?') ? '&' : '?') + 'embed=1';
+}
+
+function normalizePath(path) {
+  return (path || '/').split('?')[0] || '/';
+}
+
+function keyOfUrl(url) {
+  const p = normalizePath(url);
+  let m;
+  if ((m = p.match(/^\/p\/(\d+)\/preview\/(\w+)/))) return 'prev:' + m[1] + ':' + m[2];
+  if ((m = p.match(/^\/p\/(\d+)\/edit/))) return 'edit:' + m[1];
+  if ((m = p.match(/^\/p\/(\d+)/))) return 'view:' + m[1];
+  if (p === '/new') return 'new';
+  if (p === '/settings') return 'settings';
+  if (p === '/sheet') return 'sheet';
+  if (p === '/logs') return 'logs';
+  if (p === '/status') return 'status';
+  return 'list';
+}
+
+function titleOfPath(path) {
+  const p = normalizePath(path);
+  let m;
+  if ((m = p.match(/^\/p\/(\d+)\/preview\/(\w+)/))) return '表格 #' + m[1] + '-' + m[2];
+  if ((m = p.match(/^\/p\/(\d+)\/edit/))) return '编辑 #' + m[1];
+  if ((m = p.match(/^\/p\/(\d+)/))) return '详情 #' + m[1];
+  if (p === '/new') return '新建需求';
+  if (p === '/settings') return '设置';
+  if (p === '/sheet') return '上架信息表';
+  if (p === '/logs') return '操作日志';
+  if (p === '/status') return '系统状态';
+  return '需求清单';
+}
+
+const isPinned = (key) => PINNED.some(p => p.key === key);
+
+const NAV_KEY_OF_TAB = (key) => {
+  if (key === 'list' || key === 'new' || key === 'settings') return 'list';
+  if (key === 'sheet') return 'sheet';
+  if (key === 'logs') return 'logs';
+  if (key === 'status') return 'status';
+  return '';
+};
+
+function ensureTab(url, title) {
+  const key = keyOfUrl(url);
+  let t = tabs.find(x => x.key === key);
+  if (!t) {
+    t = { key, title: title || titleOfPath(url), url: normalizePath(url), closable: !isPinned(key) };
+    tabs.push(t);
+    persist();
+    render();
+  }
+  return t;
+}
+
+function openTab(url, title) {
+  const t = ensureTab(url, title);
+  activate(t.key, true);
+  return t.key;
+}
+window.openTab = openTab;
+
+function activate(key, forceReload) {
+  activeKey = key;
+  const t = tabs.find(x => x.key === key);
+  if (!t) return;
+  render();
+  const f = frames[key];
+  if (f && (forceReload || loaded[key] !== t.url)) {
+    f.src = embedUrl(t.url);
+    loaded[key] = t.url;
+  }
+  persist();
+}
+
+function closeTab(key) {
+  const t = tabs.find(x => x.key === key);
+  if (!t || !t.closable) return;
+  const i = tabs.findIndex(x => x.key === key);
+  tabs.splice(i, 1);
+  if (frames[key]) { frames[key].remove(); delete frames[key]; }
+  delete loaded[key];
+  if (activeKey === key) {
+    const next = tabs[Math.max(0, i - 1)] || tabs[0];
+    if (next) activate(next.key);
+  }
+  render(); persist();
+}
+window.closeTab = closeTab;
+
+function closeSelf() {
+  if (window.parent !== window) window.parent.closeTab(activeKeyOfSelf());
+}
+window.closeSelf = closeSelf;
+
+function activeKeyOfSelf() { return keyOfUrl(location.pathname); }
+
+function setTitle(key, title) {
+  const t = tabs.find(x => x.key === key);
+  if (t && title && t.title !== title) { t.title = title; render(); persist(); }
+}
+window.setShellTitle = setTitle;
+
+function toast(msg) {
+  const d = document.createElement('div');
+  d.className = 'wb-toast';
+  d.textContent = msg;
+  document.body.appendChild(d);
+  setTimeout(() => d.remove(), 2200);
+}
+window.shellToast = toast;
+
+function renderSide() {
+  const box = document.getElementById('side');
+  const navKey = NAV_KEY_OF_TAB(activeKey);
+  box.innerHTML = '';
+  NAV.forEach(n => {
+    if (n.group) {
+      const g = document.createElement('div');
+      g.className = 'side-group';
+      g.textContent = n.group;
+      box.appendChild(g);
+      return;
+    }
+    const el = document.createElement('div');
+    el.className = 'side-item' + (n.dead ? ' dead' : '') + (!n.dead && n.key === navKey ? ' on' : '');
+    el.innerHTML = ICON_WRAP(n.ico) + '<span>' + n.text + '</span>';
+    el.onclick = () => {
+      if (n.dead) return toast('「' + n.text + '」还没接入');
+      openTab(n.url, n.text);
+    };
+    box.appendChild(el);
+  });
+}
+
+function render() {
+  const bar = document.getElementById('tabbar');
+  bar.innerHTML = '';
+  tabs.forEach(t => {
+    const el = document.createElement('div');
+    el.className = 'tab' + (t.key === activeKey ? ' active' : '') + (t.closable ? '' : ' pinned');
+    el.title = t.url;
+    const txt = document.createElement('span');
+    txt.className = 'txt';
+    txt.textContent = t.title;
+    el.appendChild(txt);
+    const x = document.createElement('span');
+    x.className = 'x';
+    x.textContent = '×';
+    x.onclick = (ev) => { ev.stopPropagation(); closeTab(t.key); };
+    el.appendChild(x);
+    el.onclick = () => activate(t.key);
+    bar.appendChild(el);
+  });
+
+  const box = document.getElementById('views');
+  tabs.forEach(t => {
+    let f = frames[t.key];
+    if (!f) {
+      f = document.createElement('iframe');
+      f.dataset.key = t.key;
+      f.addEventListener('load', () => onFrameLoad(t.key));
+      frames[t.key] = f;
+      box.appendChild(f);
+    }
+    f.classList.toggle('on', t.key === activeKey);
+  });
+
+  renderSide();
+}
+
+function onFrameLoad(key) {
+  const f = frames[key];
+  if (!f) return;
+  let path = '/';
+  try { path = normalizePath(f.contentWindow.location.pathname); } catch (e) { return; }
+
+  const t = tabs.find(x => x.key === key);
+  if (!t) return;
+
+  try {
+    const ttl = (f.contentDocument.title || '').split('·')[0].trim();
+    if (ttl) setTitle(key, ttl.length > 30 ? ttl.slice(0, 30) + '…' : ttl);
+  } catch (e) {}
+
+  if (key === 'new' && /^\/p\/\d+$/.test(path)) {
+    openTab(path, titleOfPath(path));
+    const f2 = frames['new'];
+    if (f2) { f2.src = embedUrl('/new'); loaded['new'] = '/new'; }
+    return;
+  }
+  if (key.startsWith('edit:') && /^\/p\/\d+$/.test(path) && ('/p/' + key.split(':')[1]) === path) {
+    closeTab(key);
+    openTab(path, titleOfPath(path));
+    return;
+  }
+  if (key === 'list') loaded[key] = path;
+}
+
+function persist() {
+  try {
+    sessionStorage.setItem(KEY_STORE, JSON.stringify({
+      tabs: tabs.map(t => ({ key: t.key, title: t.title, url: t.url, closable: t.closable })),
+      active: activeKey,
+    }));
+  } catch (e) {}
+}
+
+function restore() {
+  let saved = null;
+  try { saved = JSON.parse(sessionStorage.getItem(KEY_STORE) || 'null'); } catch (e) {}
+  tabs = PINNED.map(p => ({ ...p, closable: false }));
+  let act = 'list';
+  if (saved && Array.isArray(saved.tabs)) {
+    saved.tabs.forEach(t => {
+      if (isPinned(t.key) || !t.closable) return;
+      tabs.push({ key: t.key, title: t.title, url: t.url, closable: true });
+    });
+    if (saved.active && tabs.some(t => t.key === saved.active)) act = saved.active;
+  }
+  activeKey = act;
+}
+
+// 服务状态点
+(async function ping() {
+  const dot = document.getElementById('svc-dot');
+  const txt = document.getElementById('svc-txt');
+  try {
+    const r = await fetch('/api/settings', { cache: 'no-store' });
+    const ok = r.ok;
+    dot.className = 'wb-dot ' + (ok ? 'on' : 'off');
+    txt.textContent = ok ? '服务正常' : '服务异常';
+  } catch (e) {
+    dot.className = 'wb-dot off';
+    txt.textContent = '服务离线';
+  }
+})();
+
+restore();
+render();
+activate(activeKey);
+</script>
+</body>
+</html>

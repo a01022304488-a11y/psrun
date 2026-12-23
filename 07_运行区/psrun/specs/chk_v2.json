@@ -1,0 +1,751 @@
+{
+ "canvas": [
+  750,
+  1000
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    75.0,
+    68.0,
+    648.0,
+    221.0
+   ]
+  },
+  {
+   "path": "01_可编辑大标题",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    458.0,
+    280.0,
+    710.0,
+    369.0
+   ]
+  },
+  {
+   "path": "02_橙色卖点条",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    482.0,
+    398.0,
+    645.0,
+    466.0
+   ]
+  },
+  {
+   "path": "03_可编辑英文",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    488.0,
+    483.0,
+    668.0,
+    546.0
+   ]
+  },
+  {
+   "path": "04_火焰与绒面材质",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    447.0,
+    566.0,
+    689.0,
+    809.0
+   ]
+  },
+  {
+   "path": "05_主商品（替换智能对象）",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    14.0,
+    249.0,
+    516.0,
+    751.0
+   ]
+  },
+  {
+   "path": "06_白色摄影背景",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "99_原图参考（隐藏）",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    750.0
+   ]
+  },
+  {
+   "path": "背景",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "00_制作规范与字体参数（隐藏）/注释_先读PS制作规则_字号与分层",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    75.0,
+    68.0,
+    648.0,
+    221.0
+   ],
+   "text": "PS制作规则 2026-10-09-r2\n仅缩放组内图片；固定窗口蒙版和边框/火焰分离。\n小图等比铺满，服装视觉居中。字体字号不变，字数减少可增加字间距。\n完整原图保留于智能对象；同色细节优先。\n源字体参数（Pt/PPI/原变换）:\n大标题_加绒加厚（可编辑） | MicrosoftYaHei-Bold | 92pt | 72ppi | {\"xx\":1.09364770229151,\"xy\":-0.14120482506167,\"yx\":0.1537021609504,\"yy\":1.00472453689838}\n卖点文字_舒适抗皱有型（可编辑） | MicrosoftYaHei-Bold | 34pt | 72ppi | {\"xx\":1.04748355715775,\"xy\":-0.13696400411943,\"yx\":0.14721421345998,\"yy\":0.97454952796789}\n英文03（可编辑） | ArialMT | 10pt | 72ppi | {\"xx\":1.07662865613182,\"xy\":-0.1526414655691,\"yx\":0.15131028999728,\"yy\":1.08610046249075}\n英文02（可编辑） | ArialMT | 10pt | 72ppi | {\"xx\":1.10207252811562,\"xy\":-0.1560425677431,\"yx\":0.15488619300394,\"yy\":1.11030056192237}\n英文01（可编辑） | ArialMT | 10pt | 72ppi | {\"xx\":1.10114750500993,\"xy\":-0.15535601967635,\"yx\":0.15475618948455,\"yy\":1.10541551859524}\n火焰文字02_加绒可选（可编辑） | MicrosoftYaHei-Bold | 64pt | 72ppi | {\"xx\":1.01923076923077,\"xy\":0,\"yx\":0,\"yy\":0.93650793650794}\n火焰文字01_常规（可编辑） | MicrosoftYaHei-Bold | 68pt | 72ppi | {\"xx\":0.88970588235294,\"xy\":0,\"yx\":0,\"yy\":0.85074626865672}",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑大标题/大标题_加绒加厚（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    458.0,
+    280.0,
+    710.0,
+    369.0
+   ],
+   "text": "加绒加厚",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "92",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_橙色卖点条/卖点文字_舒适抗皱有型（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    491.0,
+    412.0,
+    640.0,
+    450.0
+   ],
+   "text": "垂顺 抗皱 有型",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "34",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_橙色卖点条/橙色渐变条（可编辑渐变与矢量形状）",
+   "kind": "GRADIENTFILL",
+   "visible": true,
+   "bounds": [
+    482.0,
+    398.0,
+    645.0,
+    466.0
+   ]
+  },
+  {
+   "path": "03_可编辑英文/英文03（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    495.0,
+    524.0,
+    620.0,
+    546.0
+   ],
+   "text": "EASY TO PAIR WITH HOODIES AND TEES",
+   "font": "ArialMT",
+   "size": "7.98",
+   "track": "110",
+   "just": "Justification.LEFT",
+   "color": "191919",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_可编辑英文/英文02（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    491.0,
+    507.0,
+    627.0,
+    530.0
+   ],
+   "text": "WARM FLEECE LINING FOR COLD DAYS",
+   "font": "ArialMT",
+   "size": "8.65",
+   "track": "110",
+   "just": "Justification.LEFT",
+   "color": "191919",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_可编辑英文/英文01（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    488.0,
+    483.0,
+    668.0,
+    514.0
+   ],
+   "text": "SOFT DRAPE FABRIC THAT MOVES WITH YOU",
+   "font": "ArialMT",
+   "size": "10",
+   "track": "110",
+   "just": "Justification.LEFT",
+   "color": "191919",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_火焰与绒面材质/火焰文字02_加绒可选（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    485.0,
+    752.0,
+    670.0,
+    809.0
+   ],
+   "text": "加绒可选",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "64",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFEA00",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_火焰与绒面材质/火焰文字01_常规（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    531.0,
+    712.0,
+    626.0,
+    768.0
+   ],
+   "text": "常规",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "68",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_火焰与绒面材质/火焰_独立透明智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    467.0,
+    566.0,
+    689.0,
+    769.0
+   ],
+   "soCanvas": "285x282",
+   "corners": "456,556,712,556,712,809,456,809"
+  },
+  {
+   "path": "04_火焰与绒面材质/火焰下缘补全_独立装饰_不受图片窗口影响",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    447.0,
+    601.0,
+    669.0,
+    804.0
+   ]
+  },
+  {
+   "path": "04_火焰与绒面材质/固定显示窗口_仅缩放组内图片_绒面材质_替换此智能对象",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    490.0,
+    607.0,
+    646.0,
+    763.0
+   ]
+  },
+  {
+   "path": "04_火焰与绒面材质/火焰下缘补全_独立装饰_不受图片窗口影响/火焰下缘_独立智能对象_保持完整可编辑",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    447.0,
+    601.0,
+    669.0,
+    804.0
+   ],
+   "soCanvas": "285x282",
+   "corners": "680,814,424,814,424,561,680,561"
+  },
+  {
+   "path": "04_火焰与绒面材质/固定显示窗口_仅缩放组内图片_绒面材质_替换此智能对象/绒面材质_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    490.0,
+    607.0,
+    646.0,
+    763.0
+   ],
+   "soCanvas": "173x173",
+   "corners": "487,604,650,604,650,767,487,767"
+  },
+  {
+   "path": "05_主商品（替换智能对象）/主商品_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    14.0,
+    249.0,
+    516.0,
+    751.0
+   ],
+   "soCanvas": "835x1600",
+   "corners": "0,0,750,0,750,1000,0,1000"
+  },
+  {
+   "path": "06_白色摄影背景/摄影背景_替换智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,750,0,750,1000,0,1000"
+  },
+  {
+   "path": "99_原图参考（隐藏）/原图参考_独立智能对象（隐藏）",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    750.0
+   ],
+   "soErr": "错误: 发生了常规 Photoshop 错误。该功能可能无法在这个版本的 Photoshop 中使用。\n- 命令\"选择\"当前不可用。",
+   "corners": "0,0,750,0,750,750,0,750"
+  }
+ ],
+ "sets": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    75.0,
+    68.0,
+    648.0,
+    221.0
+   ]
+  },
+  {
+   "path": "01_可编辑大标题",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    458.0,
+    280.0,
+    710.0,
+    369.0
+   ]
+  },
+  {
+   "path": "02_橙色卖点条",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    482.0,
+    398.0,
+    645.0,
+    466.0
+   ]
+  },
+  {
+   "path": "03_可编辑英文",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    488.0,
+    483.0,
+    668.0,
+    546.0
+   ]
+  },
+  {
+   "path": "04_火焰与绒面材质",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    447.0,
+    566.0,
+    689.0,
+    809.0
+   ]
+  },
+  {
+   "path": "04_火焰与绒面材质/火焰下缘补全_独立装饰_不受图片窗口影响",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    447.0,
+    601.0,
+    669.0,
+    804.0
+   ]
+  },
+  {
+   "path": "04_火焰与绒面材质/固定显示窗口_仅缩放组内图片_绒面材质_替换此智能对象",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    490.0,
+    607.0,
+    646.0,
+    763.0
+   ]
+  },
+  {
+   "path": "05_主商品（替换智能对象）",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    14.0,
+    249.0,
+    516.0,
+    751.0
+   ]
+  },
+  {
+   "path": "06_白色摄影背景",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "99_原图参考（隐藏）",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    750.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "00_制作规范与字体参数（隐藏）/注释_先读PS制作规则_字号与分层",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    75.0,
+    68.0,
+    648.0,
+    221.0
+   ],
+   "text": "PS制作规则 2026-10-09-r2\n仅缩放组内图片；固定窗口蒙版和边框/火焰分离。\n小图等比铺满，服装视觉居中。字体字号不变，字数减少可增加字间距。\n完整原图保留于智能对象；同色细节优先。\n源字体参数（Pt/PPI/原变换）:\n大标题_加绒加厚（可编辑） | MicrosoftYaHei-Bold | 92pt | 72ppi | {\"xx\":1.09364770229151,\"xy\":-0.14120482506167,\"yx\":0.1537021609504,\"yy\":1.00472453689838}\n卖点文字_舒适抗皱有型（可编辑） | MicrosoftYaHei-Bold | 34pt | 72ppi | {\"xx\":1.04748355715775,\"xy\":-0.13696400411943,\"yx\":0.14721421345998,\"yy\":0.97454952796789}\n英文03（可编辑） | ArialMT | 10pt | 72ppi | {\"xx\":1.07662865613182,\"xy\":-0.1526414655691,\"yx\":0.15131028999728,\"yy\":1.08610046249075}\n英文02（可编辑） | ArialMT | 10pt | 72ppi | {\"xx\":1.10207252811562,\"xy\":-0.1560425677431,\"yx\":0.15488619300394,\"yy\":1.11030056192237}\n英文01（可编辑） | ArialMT | 10pt | 72ppi | {\"xx\":1.10114750500993,\"xy\":-0.15535601967635,\"yx\":0.15475618948455,\"yy\":1.10541551859524}\n火焰文字02_加绒可选（可编辑） | MicrosoftYaHei-Bold | 64pt | 72ppi | {\"xx\":1.01923076923077,\"xy\":0,\"yx\":0,\"yy\":0.93650793650794}\n火焰文字01_常规（可编辑） | MicrosoftYaHei-Bold | 68pt | 72ppi | {\"xx\":0.88970588235294,\"xy\":0,\"yx\":0,\"yy\":0.85074626865672}",
+   "font": "ArialMT",
+   "size": "12",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "01_可编辑大标题/大标题_加绒加厚（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    458.0,
+    280.0,
+    710.0,
+    369.0
+   ],
+   "text": "加绒加厚",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "92",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "000000",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "02_橙色卖点条/卖点文字_舒适抗皱有型（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    491.0,
+    412.0,
+    640.0,
+    450.0
+   ],
+   "text": "垂顺 抗皱 有型",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "34",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_可编辑英文/英文03（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    495.0,
+    524.0,
+    620.0,
+    546.0
+   ],
+   "text": "EASY TO PAIR WITH HOODIES AND TEES",
+   "font": "ArialMT",
+   "size": "7.98",
+   "track": "110",
+   "just": "Justification.LEFT",
+   "color": "191919",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_可编辑英文/英文02（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    491.0,
+    507.0,
+    627.0,
+    530.0
+   ],
+   "text": "WARM FLEECE LINING FOR COLD DAYS",
+   "font": "ArialMT",
+   "size": "8.65",
+   "track": "110",
+   "just": "Justification.LEFT",
+   "color": "191919",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "03_可编辑英文/英文01（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    488.0,
+    483.0,
+    668.0,
+    514.0
+   ],
+   "text": "SOFT DRAPE FABRIC THAT MOVES WITH YOU",
+   "font": "ArialMT",
+   "size": "10",
+   "track": "110",
+   "just": "Justification.LEFT",
+   "color": "191919",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_火焰与绒面材质/火焰文字02_加绒可选（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    485.0,
+    752.0,
+    670.0,
+    809.0
+   ],
+   "text": "加绒可选",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "64",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFEA00",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "04_火焰与绒面材质/火焰文字01_常规（可编辑）",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    531.0,
+    712.0,
+    626.0,
+    768.0
+   ],
+   "text": "常规",
+   "font": "MicrosoftYaHei-Bold",
+   "size": "68",
+   "track": "0",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "true",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "04_火焰与绒面材质/火焰_独立透明智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    467.0,
+    566.0,
+    689.0,
+    769.0
+   ],
+   "soCanvas": "285x282",
+   "corners": "456,556,712,556,712,809,456,809"
+  },
+  {
+   "path": "04_火焰与绒面材质/火焰下缘补全_独立装饰_不受图片窗口影响/火焰下缘_独立智能对象_保持完整可编辑",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    447.0,
+    601.0,
+    669.0,
+    804.0
+   ],
+   "soCanvas": "285x282",
+   "corners": "680,814,424,814,424,561,680,561"
+  },
+  {
+   "path": "04_火焰与绒面材质/固定显示窗口_仅缩放组内图片_绒面材质_替换此智能对象/绒面材质_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    490.0,
+    607.0,
+    646.0,
+    763.0
+   ],
+   "soCanvas": "173x173",
+   "corners": "487,604,650,604,650,767,487,767"
+  },
+  {
+   "path": "05_主商品（替换智能对象）/主商品_替换此智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    14.0,
+    249.0,
+    516.0,
+    751.0
+   ],
+   "soCanvas": "835x1600",
+   "corners": "0,0,750,0,750,1000,0,1000"
+  },
+  {
+   "path": "06_白色摄影背景/摄影背景_替换智能对象",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ],
+   "soCanvas": "1200x1600",
+   "corners": "0,0,750,0,750,1000,0,1000"
+  },
+  {
+   "path": "99_原图参考（隐藏）/原图参考_独立智能对象（隐藏）",
+   "kind": "SMARTOBJECT",
+   "visible": false,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    750.0
+   ],
+   "soErr": "错误: 发生了常规 Photoshop 错误。该功能可能无法在这个版本的 Photoshop 中使用。\n- 命令\"选择\"当前不可用。",
+   "corners": "0,0,750,0,750,750,0,750"
+  }
+ ],
+ "doc_name": "视频图2.psd",
+ "master": "D:/psrun/07_运行区/psrun/out/视频图2.psd"
+}

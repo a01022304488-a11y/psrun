@@ -1,0 +1,445 @@
+{% extends "base.html" %}
+{% block title %}#{{ p.id }} {{ p.stall }} · {{ p.style_no }}{% endblock %}
+
+{% block content %}
+<div class="flex items-center gap-3 mb-5">
+  <h1 class="text-xl font-bold text-slate-800">{{ p.stall }} · {{ p.style_no }}</h1>
+  <span class="text-xs text-slate-500">#{{ p.id }}</span>
+  <span class="text-xs px-2 py-0.5 rounded-full
+    {% if p.gen_status=='已生成' %}bg-emerald-100 text-emerald-700
+    {% elif p.gen_status=='生成中' %}bg-blue-100 text-blue-700
+    {% else %}bg-amber-100 text-amber-700{% endif %}">信息表 · {{ p.gen_status }}</span>
+  <span class="text-xs px-2 py-0.5 rounded-full
+    {% if p.status in ['已上架', '已发布（下架）'] %}bg-emerald-100 text-emerald-700
+    {% elif p.status=='上架中' %}bg-blue-100 text-blue-700
+    {% else %}bg-slate-100 text-slate-600{% endif %}" id="detailState">{{ '排队中' if queuing.state == 'queued' else '启动中' if queuing.state == 'launching' else p.status }}</span>
+  {% if p.status=='上架中' and health and health.state=='stuck' %}
+  <span id="launchHealth" class="text-xs px-2 py-0.5 rounded-full bg-rose-100 text-rose-700" title="上架日志 {{ health.text }}">⚠ 卡住 {{ health.text }}</span>
+  {% elif p.status=='上架中' and health and health.age is not none %}
+  <span id="launchHealth" class="text-xs text-slate-400">日志 {{ health.text }}</span>
+  {% endif %}
+  <a href="/p/{{ p.id }}/edit" onclick="return openInTab('/p/{{ p.id }}/edit','编辑 #{{ p.id }}',event)"
+     class="text-sm text-blue-600 hover:underline">编辑</a>
+  <a href="/" onclick="return openInTab('/','项目列表',event)"
+     class="ml-auto text-sm text-slate-500 hover:underline">返回列表</a>
+</div>
+
+<section id="launchIssue" role="status" aria-atomic="true" hidden>
+  <h2 id="launchIssueTitle" class="font-semibold"></h2>
+  <p id="launchIssueReason" class="mt-1 whitespace-pre-wrap break-words"></p>
+  <p id="launchIssueReview" class="mt-1" hidden>请先在抖店商品管理核对发布结果，避免重复发布。</p>
+</section>
+
+<!-- 基本信息卡 -->
+<div class="grid md:grid-cols-3 gap-4 mb-4">
+  <div class="card p-5">
+    <div class="grid grid-cols-2 gap-3 mb-3">
+      <div>
+        <div class="text-xs text-slate-400">档口</div>
+        <div class="text-base font-semibold">{{ p.stall }}</div>
+      </div>
+      <div>
+        <div class="text-xs text-slate-400">款号</div>
+        <div class="text-base font-semibold font-mono">{{ p.style_no }}</div>
+      </div>
+      <div>
+        <div class="text-xs text-slate-400">编码前缀</div>
+        <div class="text-base font-mono">{{ p.pref or '—' }}</div>
+      </div>
+      <div>
+        <div class="text-xs text-slate-400">货号</div>
+        <div class="text-base font-mono">{{ p.pref }}-{{ p.style_no }}</div>
+      </div>
+    </div>
+    <div class="text-xs text-slate-400">素材目录</div>
+    <div class="font-mono text-xs break-all mt-1">{{ p.path_norm }}</div>
+  </div>
+
+  <div class="card p-5">
+    <div class="text-xs text-slate-500 mb-2">价格</div>
+    <div class="space-y-1.5 text-sm">
+      <div class="flex justify-between"><span>常规　成本 {{ p.cost_normal or '—' }}</span><b class="text-rose-600">￥{{ p.price_normal or '—' }}</b></div>
+      <div class="flex justify-between"><span>加绒　成本 {{ p.cost_fleece or '—' }}</span><b class="text-rose-600">￥{{ p.price_fleece or '—' }}</b></div>
+    </div>
+    <div class="text-xs text-slate-400 mt-3">库存 10000/行　共 {{ p.sku_count }} 行</div>
+    <div class="mt-3 flex flex-wrap gap-1 text-xs">
+      <span class="px-1.5 py-0.5 rounded {% if scan.exists %}bg-emerald-50 text-emerald-700{% else %}bg-rose-50 text-rose-700{% endif %}">目录{{ '✓' if scan.exists else '✗' }}</span>
+      <span class="px-1.5 py-0.5 rounded bg-slate-100">主图 {{ scan.main }}</span>
+      <span class="px-1.5 py-0.5 rounded bg-slate-100">3:4 {{ scan.t34 }}</span>
+      <span class="px-1.5 py-0.5 rounded bg-slate-100">详情 {{ scan.detail }}</span>
+      <span class="px-1.5 py-0.5 rounded {% if scan.tag %}bg-emerald-50 text-emerald-700{% else %}bg-rose-50 text-rose-700{% endif %}">吊牌{{ '✓' if scan.tag else '✗' }}</span>
+      <span class="px-1.5 py-0.5 rounded {% if scan.white %}bg-emerald-50 text-emerald-700{% else %}bg-slate-100{% endif %}">白底{{ '✓' if scan.white else '✗' }}</span>
+      <span class="px-1.5 py-0.5 rounded {% if scan.video %}bg-emerald-50 text-emerald-700{% else %}bg-rose-50 text-rose-700{% endif %}">视频{{ '✓' if scan.video else '✗' }}</span>
+      {% set size_labels = {'pending': '待生成资料时识图', 'not_detected': '识图未定位到尺码图', 'unmapped': '已识别尺码数据，原图待核对', 'missing': '无可扫描的详情图'} %}
+      <span class="px-1.5 py-0.5 rounded bg-slate-100">
+        尺码图 {{ ('文件名候选 · ' if scan.size_img_state == 'named' else '') ~ (scan.size_imgs | join('、')) if scan.size_img else size_labels.get(scan.size_img_state, '待识图') }}
+      </span>
+    </div>
+  </div>
+
+  <div class="card p-5">
+    <div class="text-xs text-slate-500 mb-3">生成产物</div>
+
+    <button onclick="genAll()" id="btnAll"
+            class="w-full text-sm py-3 rounded font-medium mb-2
+            {% if llm_ready %}bg-blue-600 text-white hover:bg-blue-500{% else %}bg-slate-200 text-slate-400 cursor-not-allowed{% endif %}">
+      生成全部资料
+    </button>
+
+    <details class="mb-3 text-xs text-slate-500">
+      <summary class="cursor-pointer">单独生成</summary>
+      <div class="flex gap-2 mt-2">
+      <button onclick="genPrice()" class="flex-1 text-xs py-2 rounded border border-slate-300 text-slate-600 hover:bg-slate-50">只生成价格表</button>
+      <button onclick="genInfo()"
+              class="flex-1 text-xs py-2 rounded border border-slate-300 text-slate-600 hover:bg-slate-50
+              {% if not llm_ready %}opacity-50 cursor-not-allowed{% endif %}">
+        只生成三张表
+      </button>
+      </div>
+    </details>
+
+    <div class="border-t border-slate-100 pt-3 mt-1">
+      <button onclick="launch()" id="btnLaunch"
+              class="w-full text-sm py-3 rounded font-medium bg-emerald-600 text-white hover:bg-emerald-500 disabled:bg-emerald-300">
+        {{ '再次加入上架队列' if p.status in ['已发布（下架）', '已上架', '发布待核对'] else '加入上架队列' }}
+      </button>
+      <button onclick="stopLaunch()" id="btnStop"
+              class="w-full text-sm py-2 mt-2 rounded font-medium border border-rose-300 text-rose-600 hover:bg-rose-50 disabled:opacity-50">
+        停止上架
+      </button>
+      <div class="text-[11px] text-slate-400 mt-1.5">资料校验通过后，商品以下架状态发布。</div>
+    </div>
+
+    {% if not llm_ready %}
+    <a href="/settings" onclick="return openInTab('/settings','设置',event)" class="block text-xs text-amber-600 hover:underline text-center mt-2">还没配大模型 → 去设置填 API Key</a>
+    {% endif %}
+    <div id="genMsg" class="text-xs mt-2"></div>
+  </div>
+</div>
+<details class="card p-4 mb-4 text-sm" id="detailTrial">
+  <summary class="cursor-pointer font-medium text-slate-700">测试详情图逐张上传</summary>
+  <p class="mt-3 text-xs text-slate-500">先批量上传 5 张主图，确认齐全后按文件名逐张上传 {{ scan.detail }} 张详情图。测试完成后停在素材页。</p>
+  <div class="flex items-center gap-3 mt-3">
+    <button type="button" id="trialStart" class="btn" disabled>开始上传测试</button>
+    <span id="trialStatus" role="status" class="text-xs text-slate-500"></span>
+  </div>
+  <pre hidden id="trialLog" class="text-xs leading-5 bg-slate-50 p-3 mt-3 max-h-60 overflow-auto whitespace-pre-wrap break-all"></pre>
+</details>
+<!-- 已生成表格 -->
+<div class="card p-4 mb-4">
+  <div class="flex items-center gap-3 mb-2">
+    <div class="text-xs text-slate-500">已生成表格（点击在标签页里查看）</div>
+    <div class="ml-auto text-[11px] text-slate-400">本地文件可直接下载</div>
+  </div>
+  <div class="grid grid-cols-2 md:grid-cols-5 gap-2">
+  {% for kind, a in artifacts.items() %}
+    {% if a.exists %}
+    <a href="/p/{{ p.id }}/preview/{{ kind }}"
+       onclick="return openInTab('/p/{{ p.id }}/preview/{{ kind }}','{{ a.label }}',event)"
+       class="block border border-slate-200 rounded-lg p-3 hover:border-blue-400 hover:bg-blue-50/50 transition">
+      <div class="text-sm font-medium text-slate-700 truncate">{{ a.label }}</div>
+      <div class="text-[11px] text-slate-400 mt-0.5">{{ a.size }} KB · 点击查看</div>
+    </a>
+    {% else %}
+    <div class="border border-dashed border-slate-200 rounded-lg p-3">
+      <div class="text-sm text-slate-300 truncate">{{ a.label }}</div>
+      <div class="text-[11px] text-slate-300 mt-0.5">未生成</div>
+    </div>
+    {% endif %}
+  {% endfor %}
+  </div>
+</div>
+
+<!-- 上架日志 -->
+<div class="card p-4 mb-4 hidden" id="logWrap">
+  <div class="flex items-center gap-3 mb-2">
+    <div class="font-semibold text-sm text-slate-700">上架日志</div>
+    <span id="logState" class="text-xs text-slate-500"></span>
+    <div class="ml-auto flex items-center gap-2">
+      <button onclick="pollLog(true)" class="text-xs text-slate-500 hover:text-blue-600">刷新</button>
+      <button onclick="toggleLaunchLog(this)" aria-expanded="true" aria-controls="logBox" class="text-xs text-slate-500 hover:text-blue-600">收起</button>
+    </div>
+  </div>
+  <pre id="logBox" class="text-[11px] leading-5 bg-slate-900 text-emerald-200 rounded p-3 max-h-80 overflow-auto whitespace-pre-wrap">等待启动…</pre>
+</div>
+
+<!-- 颜色 + SKU -->
+<div class="card overflow-hidden mb-4">
+  <div class="px-4 py-3 border-b border-slate-100 flex items-center gap-3">
+    <div class="font-semibold text-sm text-slate-700">颜色（加绒在前）</div>
+    <div class="flex flex-wrap gap-1">
+      {% for c in p.colors %}
+      <span class="text-xs px-2 py-0.5 rounded {% if c.fleece %}bg-blue-50 text-blue-700{% else %}bg-slate-100 text-slate-600{% endif %}">{{ c.name }}{% if c.fleece %} · 绒{% endif %}</span>
+      {% endfor %}
+    </div>
+    <div class="ml-auto text-xs text-slate-400">尺码 {{ p.sizes|join('/') }}</div>
+  </div>
+  <div class="max-h-[26rem] overflow-auto">
+  <table class="w-full text-sm">
+    <thead class="bg-slate-100 text-slate-600 text-xs sticky top-0">
+      <tr>
+        <th class="px-3 py-2 text-left w-40">颜色</th>
+        <th class="px-3 py-2 text-left w-20">尺码</th>
+        <th class="px-3 py-2 text-center w-20">价格</th>
+        <th class="px-3 py-2 text-center w-24">库存</th>
+        <th class="px-3 py-2 text-left">商家编码</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-slate-100">
+      {% for r in rows %}
+      <tr class="{% if r.fleece %}bg-blue-50/40{% endif %}">
+        <td class="px-3 py-1.5 whitespace-nowrap">{{ r.color }}</td>
+        <td class="px-3 py-1.5">{{ r.size }}</td>
+        <td class="px-3 py-1.5 text-center">{{ r.price }}</td>
+        <td class="px-3 py-1.5 text-center">{{ r.stock }}</td>
+        <td class="px-3 py-1.5 font-mono text-xs text-slate-600 whitespace-nowrap">{{ r.code }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</div>
+
+<form method="post" action="/p/{{ p.id }}/delete" onsubmit="return confirm('确认删除需求 #{{ p.id }}？')" class="text-right">
+  <button class="text-xs text-rose-500 hover:underline">删除此项目</button>
+</form>
+{% endblock %}
+
+{% block script %}
+<script>
+(() => {
+  const trial = document.getElementById('detailTrial');
+  const start = document.getElementById('trialStart');
+  const status = document.getElementById('trialStatus');
+  const log = document.getElementById('trialLog');
+  const product = {project_id:{{ p.id }}, stall:{{ p.stall|tojson }}, style_no:{{ p.style_no|tojson }},
+                   path:{{ p.path_norm|tojson }}, count:{{ scan.detail }}, confirm:'upload-images-only'};
+  const url = '/p/' + product.project_id + '/detail-batch-test';
+  let timer, busy = false;
+  async function refresh() {
+    clearTimeout(timer);
+    if (busy || !trial.open) return;
+    busy = true;
+    try {
+      const data = await (await fetch(url, {cache:'no-store'})).json();
+      if (!data.ok) throw new Error(data.msg);
+      start.disabled = data.active || !product.count;
+      log.hidden = !data.lines.length;
+      const scroll = log.scrollHeight - log.scrollTop - log.clientHeight < 12;
+      log.textContent = data.lines.join('\n');
+      if (scroll) log.scrollTop = log.scrollHeight;
+      status.textContent = data.active ? '测试中 · 自动刷新' : !product.count ? '未找到详情图' :
+        data.lines.length ? '上次测试记录' : '尚无测试记录';
+      if (data.active && trial.open) timer = setTimeout(refresh, 2500);
+    } catch (error) {
+      status.textContent = error.message;
+      if (trial.open) timer = setTimeout(refresh, 5000);
+    } finally { busy = false; }
+  }
+  trial.ontoggle = refresh;
+  start.onclick = async () => {
+    if (busy || !confirm('确认向抖店上传 ' + product.stall + '-' + product.style_no +
+      ' 的 5 张主图，再逐张上传 ' + product.count + ' 张详情图？测试会停在素材页。')) return;
+    start.disabled = busy = true;
+    status.textContent = '正在启动测试…';
+    log.hidden = true;
+    try {
+      const data = await (await fetch(url, {method:'POST', headers:{'Content-Type':'application/json'},
+        body:JSON.stringify(product)})).json();
+      if (!data.ok) throw new Error(data.msg);
+    } catch (error) {
+      status.textContent = error.message;
+      start.disabled = false;
+      return;
+    } finally { busy = false; }
+    refresh();
+  };
+})();
+</script>
+<script>
+async function genPrice(){
+  const box = document.getElementById('genMsg');
+  box.className='text-xs mt-2 text-slate-500'; box.textContent='生成中…';
+  try{
+    const r = await fetch('/p/{{ p.id }}/gen-price', {method:'POST'});
+    const d = await r.json();
+    if(d.ok){ box.className='text-xs mt-2 text-emerald-600';
+      box.innerHTML = `已生成 ${d.rows} 行 → <span class="font-mono break-all">${d.path}</span>`; toast('价格表已生成'); setTimeout(()=>location.reload(), 1500);
+    } else { box.className='text-xs mt-2 text-rose-600'; box.textContent = d.msg || '生成失败'; toast('生成失败', false); }
+  }catch(e){ box.className='text-xs mt-2 text-rose-600'; box.textContent='请求失败 ' + e; }
+}
+
+async function genAll(){
+  const box = document.getElementById('genMsg');
+  const btn = document.getElementById('btnAll');
+  btn.disabled = true;
+  box.className='text-xs mt-2 text-indigo-600'; box.textContent='① 生成价格表 → ② 大模型读 {{ scan.detail }} 张详情图 → ③ 三张表 → ④ manifest，共约 1-2 分钟…';
+  try{
+    const r = await fetch('/p/{{ p.id }}/gen-all', {method:'POST'});
+    const d = await r.json();
+    if(d.ok){
+      const info = d.steps.find(x => x.step === '三张信息表') || {};
+      const man = d.steps.find(x => x.step === 'manifest') || {};
+      box.className='text-xs mt-2 text-emerald-600';
+      box.innerHTML = `全部完成｜尺码表 ${info.chart_found ? '第'+info.chart_idx+'张，'+(info.chart_cols||[]).length+' 列 × '+info.chart_rows+' 码' : '未识别到'}
+        <div class="mt-1 font-mono text-[11px] break-all space-y-0.5">
+          <div>① ${(d.steps[0]||{}).path || ''}</div>
+          <div>② ${info.ai || ''}</div><div>③ ${info.text || ''}</div><div>④ ${info.base || ''}</div>
+          <div class="text-slate-400">manifest: ${man.path || ''}</div>
+        </div>`;
+      toast('四张表已生成');
+      setTimeout(()=>location.reload(), 2500);
+    } else {
+      box.className='text-xs mt-2 text-rose-600';
+      box.innerHTML = (d.msg || '生成失败') + '<div class="mt-1 text-[11px]">' +
+        (d.steps||[]).map(x=>`${x.step}: ${x.ok ? '✓' : '✗ ' + (x.msg||'')}`).join('<br>') + '</div>';
+      toast('生成失败', false);
+    }
+  }catch(e){ box.className='text-xs mt-2 text-rose-600'; box.textContent='请求失败 ' + e; }
+  finally { btn.disabled = false; }
+}
+
+
+let logTimer = null;
+let logRequest = 0;
+const launchButton = document.getElementById('btnLaunch');
+const stopButton = document.getElementById('btnStop');
+const launchIssue = document.getElementById('launchIssue');
+function showLaunchIssue(kind, stage, reason) {
+  const styles = {
+    failed:['上架失败', 'bg-rose-50 border-rose-200 text-rose-800'],
+    review:['发布待核对', 'bg-amber-50 border-amber-200 text-amber-900'],
+    canceled:['已取消', 'bg-slate-50 border-slate-200 text-slate-700'],
+    submit:['提交上架任务遇到问题', 'bg-rose-50 border-rose-200 text-rose-800']
+  };
+  const style = styles[kind];
+  launchIssue.hidden = !style;
+  if (!style) return;
+  launchIssue.className = 'mb-4 rounded-lg border p-4 text-sm break-words ' + style[1];
+  document.getElementById('launchIssueTitle').textContent = [style[0], stage].filter(Boolean).join(' · ');
+  document.getElementById('launchIssueReason').textContent = reason ||
+    (kind === 'failed' ? '未收到具体原因，请查看本次上架日志。' : '');
+  document.getElementById('launchIssueReview').hidden = kind !== 'review';
+}
+
+function toggleLaunchLog(button) {
+  const box = document.getElementById('logBox');
+  box.hidden = !box.hidden;
+  button.textContent = box.hidden ? '展开' : '收起';
+  button.setAttribute('aria-expanded', String(!box.hidden));
+  if (!box.hidden) pollLog();
+}
+
+const setLaunchState = (state, text) => {
+  document.getElementById('detailState').textContent = state;
+  document.getElementById('logState').textContent = text || state;
+  const waiting = state === '排队中';
+  const active = ['排队中', '启动中', '上架中'].includes(state);
+  if (active) launchIssue.hidden = true;
+  const health = document.getElementById('launchHealth');
+  if (health && state !== '上架中') health.hidden = true;
+  launchButton.disabled = active;
+  const previousListing = ['已发布（下架）', '已上架', '发布待核对'].includes(state);
+  launchButton.textContent = active ? state : previousListing ? '再次加入上架队列' : '加入上架队列';
+  stopButton.hidden = !active;
+  stopButton.disabled = state === '启动中';
+  stopButton.textContent = waiting ? '取消排队' : '停止上架';
+  if (!active && logTimer) { clearTimeout(logTimer); logTimer = null; }
+  return active;
+};
+
+async function launch(){
+  if (!confirm('加入上架队列？校验通过后将创建商品并以「下架」状态发布。')) return;
+  const previousState = document.getElementById('detailState').textContent.trim();
+  ++logRequest;
+  launchButton.disabled = true;
+  launchButton.textContent = '提交中…';
+  try {
+    const response = await fetch('/p/{{ p.id }}/launch', {method:'POST'});
+    const data = await response.json();
+    if (!data.ok && data.stage) {
+      setLaunchState(previousState, data.stage);
+      showLaunchIssue('failed', data.stage, data.msg);
+      document.getElementById('logBox').textContent = data.msg;
+      return;
+    }
+    if (!data.ok) throw new Error(data.msg || '提交失败');
+    document.getElementById('logWrap').classList.remove('hidden');
+    document.getElementById('logBox').textContent = '';
+    setLaunchState(data.queued ? '排队中' : '启动中');
+    if (logTimer) clearTimeout(logTimer);
+    pollLog();
+  } catch (error) {
+    setLaunchState(previousState);
+    showLaunchIssue('submit', '', error.message);
+  }
+}
+
+async function stopLaunch(){
+  if (!confirm(stopButton.textContent === '取消排队' ? '取消此需求的排队？' : '停止当前上架任务？')) return;
+  stopButton.disabled = true;
+  try {
+    const response = await fetch('/p/{{ p.id }}/stop-launch', {method:'POST'});
+    const data = await response.json();
+    if (!data.ok) throw new Error(data.msg || '停止失败');
+    setLaunchState(data.status || '待上架', data.msg);
+  } catch (error) { toast(error.message, false); }
+  finally { await pollLog(); }
+}
+
+async function pollLog(){
+  if (logTimer) { clearTimeout(logTimer); logTimer = null; }
+  const requestId = ++logRequest;
+  try {
+    const status = await (await fetch('/p/{{ p.id }}/launch-status', {cache:'no-store'})).json();
+    if (requestId !== logRequest || !status.ok) return;
+    const kind = status.queue_state || (status.status === '发布待核对' ? 'review' : status.failed ? 'failed' : '');
+    const active = setLaunchState(status.status, status.stage);
+    if (!active) showLaunchIssue(kind, status.stage, kind === 'canceled' ? '' : status.error);
+    const box = document.getElementById('logBox');
+    if (status.queued) box.textContent = '等待本次任务启动…';
+    if (!box.hidden && !status.queued && (status.running || status.last || status.failed || status.done)) {
+      const logs = await (await fetch('/p/{{ p.id }}/launch-log?tail=120', {cache:'no-store'})).json();
+      if (requestId !== logRequest) return;
+      if (logs.exists) {
+        document.getElementById('logWrap').classList.remove('hidden');
+        box.textContent = (logs.lines || []).join('\n');
+        box.scrollTop = box.scrollHeight;
+      }
+    }
+    if (active) logTimer = setTimeout(pollLog, 3000);
+  } catch { if (requestId === logRequest) logTimer = setTimeout(pollLog, 4000); }
+}
+
+async function genInfo(){
+  const box = document.getElementById('genMsg');
+  box.className='text-xs mt-2 text-indigo-600'; box.textContent='大模型读图中，约 20-60 秒…';
+  try{
+    const r = await fetch('/p/{{ p.id }}/gen-info', {method:'POST'});
+    const d = await r.json();
+    if(d.ok){
+      box.className='text-xs mt-2 text-emerald-600';
+      box.innerHTML = `送图 ${d.images} 张 / ${d.kb} KB｜尺码表 ${d.chart_found ? '第'+d.chart_idx+'张，'+d.chart_cols.length+' 列 × '+d.chart_rows+' 码' : '未识别到'}
+        <div class="mt-1 font-mono text-[11px] break-all space-y-0.5">
+          <div>① ${d.ai}</div><div>② ${d.text}</div><div>③ ${d.base}</div>
+        </div>`;
+      toast('三张表已生成'); setTimeout(()=>location.reload(), 1800);
+    } else { box.className='text-xs mt-2 text-rose-600'; box.textContent = d.msg || '生成失败'; toast('失败：' + (d.msg||''), false); }
+  }catch(e){ box.className='text-xs mt-2 text-rose-600'; box.textContent='请求失败 ' + e; }
+}
+{% if has_run or queuing.state in ['queued', 'launching', 'running'] %}
+document.getElementById('logWrap').classList.remove('hidden');
+{% endif %}
+pollLog();
+// 工作台复用已打开的详情页。切回该页时同步从清单发起的新一轮任务。
+if (window.frameElement && window.IntersectionObserver) {
+  let wasHidden = false;
+  new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (wasHidden && entry.isIntersecting && !logTimer && !launchButton.disabled) pollLog();
+      wasHidden = !entry.isIntersecting;
+    }
+  }).observe(document.documentElement);
+}
+</script>
+{% endblock %}

@@ -1,0 +1,276 @@
+{% extends "base.html" %}
+{% set active = 'new' if not p else 'list' %}
+{% block title %}{{ '编辑 #' ~ p.id if p else '新建登记' }}{% endblock %}
+
+{% block content %}
+<div class="flex items-center gap-3 mb-5">
+  <h1 class="text-xl font-bold text-slate-800">{{ '编辑需求 #' ~ p.id if p else '新建登记' }}</h1>
+  {% if p %}<a href="/p/{{ p.id }}" onclick="return openInTab('/p/{{ p.id }}','详情 #{{ p.id }}',event)"
+     class="text-sm text-slate-500 hover:underline">返回详情</a>{% endif %}
+</div>
+
+<form method="post" action="{{ '/p/' ~ p.id ~ '/edit' if p else '/new' }}" class="space-y-4">
+
+  <!-- 1 素材目录 -->
+  <div class="card p-5">
+    <div class="text-sm font-semibold text-slate-700 mb-3">1. 素材目录 <span class="text-rose-500">*</span></div>
+    <div class="flex gap-2">
+      <input id="path_raw" name="path_raw" required
+             value="{{ p.path_raw if p else '' }}"
+             placeholder="G:\3.PS模板\AI模板\输出\观朗\26611"
+             class="flex-1 border border-slate-300 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-blue-400">
+      <button type="button" id="btnParse"
+              class="bg-slate-800 text-white text-sm px-4 py-2 rounded hover:bg-slate-700 whitespace-nowrap">解析</button>
+    </div>
+    <div class="text-xs text-slate-400 mt-2">粘贴路径 → 自动解析档口名 + 款号（<code>9860-1</code> 自动去 <code>-1</code>），并扫描目录里的素材与颜色。</div>
+    <div id="parseMsg" class="text-xs mt-2"></div>
+    <div id="scanBox" class="mt-3 hidden">
+      <div class="flex flex-wrap gap-2 text-xs" id="scanStats"></div>
+    </div>
+  </div>
+
+  <!-- 2 档口 / 款号 / 前缀 -->
+  <div class="card p-5">
+    <div class="text-sm font-semibold text-slate-700 mb-3">2. 档口 与 款号</div>
+    <div class="grid grid-cols-4 gap-3">
+      <div>
+        <label class="text-xs text-slate-500">档口名</label>
+        <input id="stall" name="stall" value="{{ p.stall if p else '' }}" required
+               class="w-full border border-slate-300 rounded px-3 py-2 text-sm">
+      </div>
+      <div>
+        <label class="text-xs text-slate-500">款号</label>
+        <input id="style_no" name="style_no" value="{{ p.style_no if p else '' }}" required
+               class="w-full border border-slate-300 rounded px-3 py-2 text-sm">
+      </div>
+      <div>
+        <label class="text-xs text-slate-500">类目（决定读哪些属性字段）</label>
+        <select name="category" required class="w-full border border-slate-300 rounded px-3 py-2 text-sm">
+          {% set cur = p.category if p else '' %}
+          <option value="" disabled {{ 'selected' if cur not in categories else '' }}>请选择类目</option>
+          {% for c in categories %}
+          <option value="{{ c }}" {{ 'selected' if cur == c else '' }}>{{ c }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label class="text-xs text-slate-500">编码前缀（字母）</label>
+        <input id="pref" name="pref" value="{{ p.pref if p else '' }}" placeholder="ZG"
+               class="w-full border border-slate-300 rounded px-3 py-2 text-sm uppercase">
+      </div>
+    </div>
+
+    <!-- 编码类型：通用编码 / 班尼路（班尼路按款式编码查 product_code） -->
+    <div class="grid grid-cols-3 gap-3 mt-3">
+      <div>
+        <label class="text-xs text-slate-500">编码类型</label>
+        <select id="code_type" name="code_type" class="w-full border border-slate-300 rounded px-3 py-2 text-sm">
+          <option value="通用编码" {% if not p or not p.code_type or p.code_type == '通用编码' %}selected{% endif %}>通用编码</option>
+          <option value="班尼路" {% if p and p.code_type in ['班尼路','班尼路编码'] %}selected{% endif %}>班尼路编码</option>
+        </select>
+      </div>
+      <div id="balenoStyleField">
+        <label class="text-xs text-slate-500">班尼路款式编码</label>
+        <textarea id="baleno_style_code" name="baleno_style_code" rows="2"
+                  placeholder="如 9826315M1860 或 SK26314M2346"
+                  class="w-full border border-slate-300 rounded px-3 py-2 text-sm">{{ p.baleno_style_code if p else '' }}</textarea>
+      </div>
+      <div id="balenoLookupField" class="flex items-end">
+        <button type="button" id="btnBaleno"
+                class="w-full border border-blue-500 text-blue-600 rounded px-3 py-2 text-sm hover:bg-blue-50">
+          查询班尼路编码
+        </button>
+      </div>
+    </div>
+    <div id="balenoInfo" class="text-xs mt-2 text-slate-400"></div>
+  </div>
+
+  <!-- 3 成本价 -->
+  <div class="card p-5">
+    <div class="text-sm font-semibold text-slate-700 mb-3">3. 成本价（元）</div>
+    <div class="grid grid-cols-2 gap-3">
+      <div>
+        <label class="text-xs text-slate-500">常规成本</label>
+        <input name="cost_normal" type="number" step="0.01" value="{{ p.cost_normal if p else '' }}"
+               class="w-full border border-slate-300 rounded px-3 py-2 text-sm" placeholder="36">
+        <div class="text-xs mt-1 text-slate-400" id="pvNormal">上架价 —</div>
+      </div>
+      <div>
+        <label class="text-xs text-slate-500">加绒成本</label>
+        <input name="cost_fleece" type="number" step="0.01" value="{{ p.cost_fleece if p else '' }}"
+               class="w-full border border-slate-300 rounded px-3 py-2 text-sm" placeholder="44">
+        <div class="text-xs mt-1 text-slate-400" id="pvFleece">上架价 —</div>
+      </div>
+    </div>
+    <div class="text-xs text-slate-400 mt-2">上架价按「成本→上架价」分档表自动换算（35-41→139，42-48→149 …）</div>
+  </div>
+
+  <!-- 4 颜色 -->
+  <div class="card p-5">
+    <div class="text-sm font-semibold text-slate-700 mb-3">4. 颜色 <span class="text-rose-500">*</span></div>
+    <div class="text-xs text-slate-400 mb-3">点「解析」会从素材目录扫描颜色文件名；勾「加绒」标记。保存时自动排成「加绒在前、常规在后」。</div>
+    <div id="colorBox" class="space-y-2"></div>
+    <button type="button" id="addColor" class="mt-3 text-sm text-blue-600 hover:underline">+ 手动加一行</button>
+  </div>
+
+  <!-- 5 尺码 -->
+  <div class="card p-5">
+    <div class="text-sm font-semibold text-slate-700 mb-3">5. 尺码</div>
+    <div class="flex flex-wrap gap-3">
+      {% for s in default_sizes %}
+      <label class="flex items-center gap-1.5 text-sm">
+        <input type="checkbox" name="size" value="{{ s }}"
+               {% if (p and s in p.sizes) or (not p) %}checked{% endif %}
+               class="rounded border-slate-300">
+        {{ s }}
+      </label>
+      {% endfor %}
+    </div>
+  </div>
+
+  <!-- 6 备注 -->
+  <div class="card p-5">
+    <div class="text-sm font-semibold text-slate-700 mb-3">6. 备注（可选）</div>
+    <textarea name="note" rows="2" class="w-full border border-slate-300 rounded px-3 py-2 text-sm"
+              placeholder="比如：详情页无尺码表，走兜底；或某颜色缺图">{{ p.note if p else '' }}</textarea>
+  </div>
+
+  <div class="flex gap-3">
+    <button class="bg-blue-600 text-white px-6 py-2.5 rounded hover:bg-blue-500 font-medium">保存</button>
+    <a href="/" class="px-5 py-2.5 rounded border border-slate-300 text-sm text-slate-600 hover:bg-slate-100">取消</a>
+  </div>
+</form>
+{% endblock %}
+
+{% block script %}
+<script>
+const TIERS = [[13,20,109],[21,27,119],[28,34,129],[35,41,139],[42,48,149],[49,55,159],[56,62,169],[63,69,179],[70,76,189],[77,83,199],[84,90,209],[91,97,219],[98,104,229],[105,111,369],[112,118,379],[119,125,389],[126,132,399],[133,139,409],[140,146,419],[147,153,429],[154,160,439],[161,167,449],[168,174,459]];
+function priceOf(v){
+  if(v===''||v===null) return null;
+  const c = parseFloat(v); if(isNaN(c)) return null;
+  for(const [lo,hi,p] of TIERS){ if(c>=lo&&c<=hi) return p; }
+  return c < TIERS[0][0] ? TIERS[0][2] : TIERS[TIERS.length-1][2];
+}
+function refreshPrice(){
+  const n = priceOf(document.querySelector('[name=cost_normal]').value);
+  const f = priceOf(document.querySelector('[name=cost_fleece]').value);
+  document.getElementById('pvNormal').textContent = '上架价 ' + (n || '—');
+  document.getElementById('pvFleece').textContent = '上架价 ' + (f || '—');
+}
+document.querySelectorAll('[name=cost_normal],[name=cost_fleece]').forEach(e=>e.addEventListener('input', refreshPrice));
+
+// 班尼路编码查询：按款式编码调接口，显示前几行做核对
+document.getElementById('btnBaleno')?.addEventListener('click', async () => {
+  const style = (document.getElementById('baleno_style_code').value || '').trim();
+  const info = document.getElementById('balenoInfo');
+  if (!style) { info.textContent = '请先填班尼路款式编码'; info.className = 'text-xs mt-2 text-rose-500'; return; }
+  info.textContent = '查询中…'; info.className = 'text-xs mt-2 text-slate-400';
+  try {
+    const d = await (await fetch('/api/baleno?style=' + encodeURIComponent(style))).json();
+    if (!d.ok) { info.textContent = '查询失败：' + (d.msg || '未知'); info.className = 'text-xs mt-2 text-rose-500'; return; }
+    const counts = d.groups.map(g => `${[g.label, g.family].filter(Boolean).join(' ') || '款式'} ${g.style} 查到 ${g.total} 行`).join('，');
+    const head = d.rows.slice(0, 3).map(r => `${r.label ? r.label + ' ' : ''}${r.color}/${r.size}=${r.code}`).join('，');
+    info.textContent = head ? `${counts}。示例 ${head}` : counts;
+    info.className = d.groups.some(g => !g.total) ? 'text-xs mt-2 text-rose-500' : 'text-xs mt-2 text-emerald-600';
+  } catch (e) {
+    info.textContent = '网络错误'; info.className = 'text-xs mt-2 text-rose-500';
+  }
+});
+
+function showCodeFields() {
+  const active = document.getElementById('code_type').value === '班尼路';
+  document.getElementById('balenoStyleField').style.display = active ? '' : 'none';
+  document.getElementById('balenoLookupField').style.display = active ? '' : 'none';
+  const code = document.getElementById('baleno_style_code');
+  code.required = active;
+  const info = document.getElementById('balenoInfo');
+  info.hidden = !active;
+  info.textContent = active ? '可直接粘贴表格里的编码，支持单个编码以及带「常规 / 加绒」或「薄 / 厚」标注的多行内容。' : '';
+  info.className = 'text-xs mt-2 text-slate-500';
+}
+document.getElementById('code_type').addEventListener('change', showCodeFields);
+showCodeFields();
+refreshPrice();
+
+// ---------- 颜色行 ----------
+function addColorRow(name='', fleece=false){
+  const box = document.getElementById('colorBox');
+  const div = document.createElement('div');
+  div.className = 'flex items-center gap-2 color-row';
+  div.innerHTML = `
+    <input name="color_name" value="${name.replace(/"/g,'&quot;')}" placeholder="如 米灰色加绒"
+           class="flex-1 border border-slate-300 rounded px-3 py-1.5 text-sm">
+    <label class="flex items-center gap-1 text-xs text-slate-600 whitespace-nowrap">
+      <input type="checkbox" name="color_fleece" value="${name.replace(/"/g,'&quot;')}" ${fleece?'checked':''}
+             class="rounded border-slate-300"> 加绒
+    </label>
+    <button type="button" class="text-xs text-rose-500 hover:underline rm">删除</button>`;
+  div.querySelector('.rm').onclick = ()=>div.remove();
+  // 名称改动时同步 checkbox 的 value
+  const nameInp = div.querySelector('[name=color_name]');
+  const cb = div.querySelector('[name=color_fleece]');
+  nameInp.addEventListener('input', ()=>{ cb.value = nameInp.value; });
+  box.appendChild(div);
+}
+document.getElementById('addColor').onclick = ()=>addColorRow();
+
+{% if p %}
+{% for c in p.colors %}
+addColorRow({{ c.name | tojson }}, {{ 'true' if c.fleece else 'false' }});
+{% endfor %}
+{% endif %}
+
+// ---------- 解析 ----------
+document.getElementById('btnParse').onclick = async ()=>{
+  const raw = document.getElementById('path_raw').value.trim();
+  const msg = document.getElementById('parseMsg');
+  if(!raw){ msg.className='text-xs mt-2 text-rose-600'; msg.textContent='先填素材目录'; return; }
+  msg.className='text-xs mt-2 text-slate-500'; msg.textContent='解析中…';
+  try{
+    const r = await fetch('/api/parse', {
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({path: raw, project_id: {{ p.id if p else 'null' }}})
+    });
+    const d = await r.json();
+    if(!d.ok){ msg.className='text-xs mt-2 text-rose-600'; msg.textContent = d.msg || '解析失败'; return; }
+    document.getElementById('stall').value = d.stall;
+    document.getElementById('style_no').value = d.style_no;
+    if(d.pref) document.getElementById('pref').value = d.pref;
+
+    const s = d.scan || {};
+    const sizeLabels = {pending:'待生成资料时识图', not_detected:'识图未定位到尺码图', unmapped:'已识别尺码数据，原图待核对', missing:'无可扫描的详情图'};
+    const sizeLabel = s.size_img ? ((s.size_img_state === 'named' ? '文件名候选 · ' : '') + s.size_imgs.join('、')) :
+      (sizeLabels[s.size_img_state] || '待生成资料时识图');
+    const stats = [
+      ['目录', s.error_kind && s.error_kind !== 'not_found' ? '✗ 无法访问' : (s.exists ? '✓ 存在' : '✗ 不存在'), s.exists && !s.error_kind],
+      ['主图', (s.main||0)+' 张', (s.main||0)>=5],
+      ['3:4', (s.t34||0)+' 张', (s.t34||0)>=5],
+      ['详情图', (s.detail||0)+' 张', (s.detail||0)>0],
+      ['吊牌图', s.tag?'✓':'✗', s.tag],
+      ['白底图', s.white?'✓':'✗', s.white],
+      ['视频', s.video?'✓':'✗', s.video],
+      ['尺码图', sizeLabel, s.size_img_state === 'recognized' ? true :
+        (s.size_img_state === 'missing' ? false : null)],
+    ];
+    document.getElementById('scanStats').replaceChildren(...stats.map(([label,value,ok]) => {
+      const badge = document.createElement('span');
+      badge.className = 'px-2 py-1 rounded ' + (ok === null ? 'bg-slate-100 text-slate-600' :
+        ok ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700');
+      badge.textContent = label + ' · ' + value;
+      return badge;
+    }));
+    document.getElementById('scanBox').classList.remove('hidden');
+
+    // 颜色：先清空再填
+    document.getElementById('colorBox').innerHTML = '';
+    (d.colors||[]).forEach(c=>addColorRow(c.name, c.fleece));
+
+    const missing = (s.errors||[]);
+    msg.className = 'text-xs mt-2 ' + (missing.length?'text-amber-600':'text-emerald-600');
+    msg.textContent = missing.length ? ('⚠ ' + missing.join('；')) : '解析成功，颜色已列出';
+  }catch(e){
+    msg.className='text-xs mt-2 text-rose-600'; msg.textContent='请求失败 ' + e;
+  }
+};
+</script>
+{% endblock %}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "source": "用户于2026-10-30直接给定并确认；属于本工作流选词规则，不代表纺织品性能的普遍结论",
+  "high_content_threshold_percent": 50,
+  "high_content_comparison": ">",
+  "pure_cotton_percent": 100,
+  "knit_overrides_high_cotton": true,
+  "concepts": [
+    {"id": "pure_cotton", "terms": ["纯棉", "全棉", "100%棉", "100%cotton", "purecotton", "allcotton"], "requires": "100%棉", "restriction": "pure_cotton"},
+    {"id": "smooth_drape", "terms": ["垂顺", "顺垂"], "requires": "垂顺", "restriction": "high_cotton"},
+    {"id": "drape", "terms": ["垂感", "垂坠", "垂落"], "requires": "垂感", "restriction": "high_cotton"},
+    {"id": "wrinkle_resistant", "terms": ["抗皱", "防皱", "不易皱", "不易起皱", "不易褶皱", "不易折皱", "wrinkleresistant"], "requires": "抗皱", "restriction": "high_cotton"},
+    {"id": "non_iron", "terms": ["免烫", "免熨", "noniron"], "requires": "免烫", "restriction": "high_cotton"},
+    {"id": "abrasion", "terms": ["耐磨", "耐摩擦", "abrasionresistant"], "requires": "耐磨", "restriction": "knit"}
+  ],
+  "composition_aliases": {
+    "cotton": "棉", "棉纤维": "棉", "lyocell": "莱赛尔", "莱赛尔纤维": "莱赛尔",
+    "polyester": "涤纶", "聚酯纤维": "涤纶", "nylon": "锦纶", "聚酰胺纤维": "锦纶",
+    "spandex": "氨纶", "elastane": "氨纶", "wool": "羊毛", "linen": "亚麻"
+  },
+  "construction_aliases": {"knit": "针织", "knitted": "针织", "woven": "梭织", "unknown": "未知"}
+}

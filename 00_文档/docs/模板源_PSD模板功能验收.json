@@ -1,0 +1,908 @@
+{
+  "documents": [
+    {
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-18\\psd-5\\outputs\\01_3507_双面吊牌模板.psd",
+      "width": 460,
+      "height": 460,
+      "ppi": 72,
+      "reopened": true,
+      "photoWindows": [],
+      "visibleText": [
+        {
+          "name": "30",
+          "text": "30",
+          "font": "SimSun",
+          "fontSizePt": 9,
+          "bounds": [
+            54,
+            285,
+            61,
+            291
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "P",
+          "text": "P",
+          "font": "ArialMT",
+          "fontSizePt": 10.6680002212524,
+          "bounds": [
+            180,
+            283,
+            186,
+            290
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "L码",
+          "text": "型号：L码(170/76A)",
+          "font": "SimSun",
+          "fontSizePt": 20.0025005340576,
+          "bounds": [
+            43,
+            171,
+            165,
+            184
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "面料成份_可编辑",
+          "text": "面料成份：58.7%莱赛尔1.8%氨纶\r39.5%聚酯纤维",
+          "font": "SimSun",
+          "fontSizePt": 11.9976501464844,
+          "bounds": [
+            42,
+            313,
+            193,
+            340
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "质检员：03",
+          "text": "质检员：03",
+          "font": "SimSun",
+          "fontSizePt": 10.6680002212524,
+          "bounds": [
+            45,
+            299,
+            82,
+            307
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "洗涤方法：",
+          "text": "洗涤方法：",
+          "font": "SimSun",
+          "fontSizePt": 14.6684999465942,
+          "bounds": [
+            43,
+            263,
+            86,
+            273
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "质量等级：合格品",
+          "text": "质量等级：合格品",
+          "font": "SimSun",
+          "fontSizePt": 14.6684999465942,
+          "bounds": [
+            43,
+            246,
+            122,
+            256
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "安全技术类别：GB 18401-2010 B类",
+          "text": "安全技术类别：GB 18401-2010 B类",
+          "font": "SimSun",
+          "fontSizePt": 14.6684999465942,
+          "bounds": [
+            43,
+            228,
+            200,
+            238
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "颜色：黑色",
+          "text": "颜色：黑色",
+          "font": "SimSun",
+          "fontSizePt": 20.0025005340576,
+          "bounds": [
+            43,
+            190,
+            111,
+            203
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "执行标准：FZ/T 81006-2022",
+          "text": "执行标准：FZ/T 81006-2022",
+          "font": "SimSun",
+          "fontSizePt": 14.6684999465942,
+          "bounds": [
+            43,
+            211,
+            170,
+            221
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "品名：休闲裤",
+          "text": "品名：休闲裤",
+          "font": "SimSun",
+          "fontSizePt": 20.0025005340576,
+          "bounds": [
+            44,
+            134,
+            124,
+            147
+          ],
+          "tracking": 10
+        },
+        {
+          "name": "款号_可编辑_3507",
+          "text": "款号：3507#",
+          "font": "SimSun",
+          "fontSizePt": 20.0025005340576,
+          "bounds": [
+            43,
+            153,
+            119,
+            166
+          ],
+          "tracking": 10
+        }
+      ],
+      "staticTextAndShapeBoundsUnchanged": true,
+      "changedStaticLayers": [],
+      "pixelsChangedOutsidePhotoWindows": 0,
+      "maximumDifferenceOutsidePhotoWindows": 0,
+      "passed": true
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-18\\psd-5\\outputs\\02_3507_宽松版型模板.psd",
+      "width": 750,
+      "height": 1000,
+      "ppi": 72,
+      "reopened": true,
+      "photoWindows": [
+        {
+          "name": "03_模特主图_固定画布窗口",
+          "rect": [
+            0,
+            0,
+            750,
+            1000
+          ],
+          "embedded": true,
+          "smartObjectName": "双击替换_完整模特照片_原广告已分层修复"
+        }
+      ],
+      "visibleText": [
+        {
+          "name": "EVERY POINT IS TO ATTRACT THE ATTENTION OF OTHERS",
+          "text": "EVERY POINT IS TO ATTRACT THE\rATTENTION OF OTHERS",
+          "font": "NotoSansSC-Regular",
+          "fontSizePt": 7.19692993164062,
+          "bounds": [
+            521,
+            399,
+            671,
+            415
+          ],
+          "tracking": 200
+        },
+        {
+          "name": "不挑身材",
+          "text": "不挑身材",
+          "font": "NotoSansSC-Bold",
+          "fontSizePt": 41.4292602539062,
+          "bounds": [
+            499,
+            312,
+            692,
+            357
+          ],
+          "tracking": 85
+        },
+        {
+          "name": "宽松版型",
+          "text": "宽松版型",
+          "font": "NotoSansSC-Bold",
+          "fontSizePt": 41.4292602539062,
+          "bounds": [
+            499,
+            258,
+            692,
+            303
+          ],
+          "tracking": 85
+        },
+        {
+          "name": "无论哪种腿型都 能轻松驾驭",
+          "text": "无论哪种腿型都\r能轻松驾驭",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 12.0417098999023,
+          "bounds": [
+            516,
+            563,
+            671,
+            611
+          ],
+          "tracking": 135
+        }
+      ],
+      "staticTextAndShapeBoundsUnchanged": true,
+      "changedStaticLayers": [],
+      "pixelsChangedOutsidePhotoWindows": 0,
+      "maximumDifferenceOutsidePhotoWindows": 0,
+      "passed": true
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-18\\psd-5\\outputs\\03_3507_品质细节四宫格模板.psd",
+      "width": 750,
+      "height": 1000,
+      "ppi": 72,
+      "reopened": true,
+      "photoWindows": [
+        {
+          "name": "01_松紧口袋细节_固定窗口",
+          "rect": [
+            13,
+            174,
+            369,
+            574
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_01_松紧口袋细节"
+        },
+        {
+          "name": "02_金属纽扣细节_固定窗口",
+          "rect": [
+            384,
+            174,
+            740,
+            574
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_02_金属纽扣细节"
+        },
+        {
+          "name": "03_裤脚走线细节_固定窗口",
+          "rect": [
+            13,
+            585,
+            369,
+            986
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_03_裤脚走线细节"
+        },
+        {
+          "name": "04_后袋细节_固定窗口",
+          "rect": [
+            384,
+            585,
+            740,
+            986
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_04_后袋细节"
+        }
+      ],
+      "visibleText": [
+        {
+          "name": "ORIGINALITY PROCESS EACH VERY FASTIDIOUS",
+          "text": "ORIGINALITY PROCESS EACH VERY FASTIDIOUS",
+          "font": "TimesNewRomanPSMT",
+          "fontSizePt": 15,
+          "bounds": [
+            174,
+            115,
+            577,
+            125
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "精湛工艺 品质细节",
+          "text": "精湛工艺 品质细节",
+          "font": "NotoSansSC-Bold",
+          "fontSizePt": 44,
+          "bounds": [
+            164,
+            57,
+            585,
+            98
+          ],
+          "tracking": 200
+        }
+      ],
+      "staticTextAndShapeBoundsUnchanged": true,
+      "changedStaticLayers": [],
+      "pixelsChangedOutsidePhotoWindows": 0,
+      "maximumDifferenceOutsidePhotoWindows": 0,
+      "passed": true
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-18\\psd-5\\outputs\\04_3507_三种颜色模板.psd",
+      "width": 750,
+      "height": 1000,
+      "ppi": 72,
+      "reopened": true,
+      "photoWindows": [
+        {
+          "name": "01_黑色模特_固定窗口",
+          "rect": [
+            11,
+            13,
+            363,
+            486
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_01_黑色模特"
+        },
+        {
+          "name": "02_烟灰模特_固定窗口",
+          "rect": [
+            383,
+            13,
+            735,
+            486
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_02_烟灰模特"
+        },
+        {
+          "name": "03_咖色模特_固定窗口",
+          "rect": [
+            11,
+            511,
+            363,
+            984
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_03_咖色模特"
+        }
+      ],
+      "visibleText": [
+        {
+          "name": "COLOR SELECTION",
+          "text": "COLOR SELECTION",
+          "font": "NotoSansSC-Light",
+          "fontSizePt": 25,
+          "bounds": [
+            414,
+            748,
+            712,
+            769
+          ],
+          "tracking": 204
+        },
+        {
+          "name": "EASILY MEET DAILY WEAR, LOVE TIDE, IT CHOSE ME",
+          "text": "EASILY MEET DAILY WEAR,\rLOVE TIDE, IT CHOSE ME",
+          "font": "Arial-BoldMT",
+          "fontSizePt": 12,
+          "bounds": [
+            456,
+            869,
+            662,
+            903
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "轻松满足日常出行穿搭",
+          "text": "轻松满足日常出行穿搭",
+          "font": "NotoSansSC-Regular",
+          "fontSizePt": 35,
+          "bounds": [
+            403,
+            806,
+            720,
+            834
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "三种颜色",
+          "text": "三种颜色",
+          "font": "NotoSansSC-Black",
+          "fontSizePt": 35,
+          "bounds": [
+            455,
+            575,
+            670,
+            624
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "多重搭配",
+          "text": "多重搭配",
+          "font": "NotoSansSC-Regular",
+          "fontSizePt": 35,
+          "bounds": [
+            448,
+            642,
+            674,
+            693
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "色名_可编辑_烟灰",
+          "text": "烟灰",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 35,
+          "bounds": [
+            656,
+            443,
+            712,
+            470
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "色名_可编辑_咖色",
+          "text": "咖色",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 35,
+          "bounds": [
+            281,
+            943,
+            337,
+            970
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "色名_可编辑_黑色",
+          "text": "黑色",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 35,
+          "bounds": [
+            281,
+            443,
+            338,
+            470
+          ],
+          "tracking": 100
+        }
+      ],
+      "staticTextAndShapeBoundsUnchanged": true,
+      "changedStaticLayers": [],
+      "pixelsChangedOutsidePhotoWindows": 0,
+      "maximumDifferenceOutsidePhotoWindows": 0,
+      "passed": true
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-18\\psd-5\\outputs\\05_8688_经典两色模板.psd",
+      "width": 750,
+      "height": 1000,
+      "ppi": 72,
+      "reopened": true,
+      "photoWindows": [
+        {
+          "name": "蓝灰色_完整原图_固定窗口",
+          "rect": [
+            376,
+            162,
+            729,
+            908
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_02_蓝灰色模特"
+        },
+        {
+          "name": "复古蓝色_完整原图_固定窗口",
+          "rect": [
+            21,
+            162,
+            373,
+            908
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_01_复古蓝色模特"
+        }
+      ],
+      "visibleText": [
+        {
+          "name": "体验不一样的颜色穿搭效果",
+          "text": "体验不一样的颜色穿搭效果",
+          "font": "NotoSansSC-Regular",
+          "fontSizePt": 5.39872980117798,
+          "bounds": [
+            242,
+            112,
+            520,
+            133
+          ],
+          "tracking": 60
+        },
+        {
+          "name": "经典两色 帅气搭配",
+          "text": "经典两色 帅气搭配",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 11.4033298492432,
+          "bounds": [
+            176,
+            44,
+            581,
+            89
+          ],
+          "tracking": 60
+        },
+        {
+          "name": "色名_蓝灰色",
+          "text": "蓝灰色",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 8.83428955078125,
+          "bounds": [
+            483,
+            925,
+            637,
+            961
+          ],
+          "tracking": 600
+        },
+        {
+          "name": "色名_复古蓝色",
+          "text": "复古蓝色",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 8.83428955078125,
+          "bounds": [
+            98,
+            925,
+            309,
+            961
+          ],
+          "tracking": 600
+        }
+      ],
+      "staticTextAndShapeBoundsUnchanged": true,
+      "changedStaticLayers": [],
+      "pixelsChangedOutsidePhotoWindows": 0,
+      "maximumDifferenceOutsidePhotoWindows": 0,
+      "passed": true
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-18\\psd-5\\outputs\\06_8025_四种颜色模板.psd",
+      "width": 750,
+      "height": 1000,
+      "ppi": 72,
+      "reopened": true,
+      "photoWindows": [
+        {
+          "name": "01_复古蓝色模特_固定窗口",
+          "rect": [
+            11,
+            13,
+            243,
+            486
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_01_复古蓝色模特"
+        },
+        {
+          "name": "02_藏青色模特_固定窗口",
+          "rect": [
+            259,
+            13,
+            491,
+            486
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_02_藏青色模特"
+        },
+        {
+          "name": "03_黑灰色模特_固定窗口",
+          "rect": [
+            507,
+            13,
+            739,
+            486
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_03_黑灰色模特"
+        },
+        {
+          "name": "04_黑色模特_固定窗口",
+          "rect": [
+            11,
+            513,
+            363,
+            986
+          ],
+          "embedded": true,
+          "smartObjectName": "双击编辑_独立照片PSD_内含完整原JPG_04_黑色模特"
+        }
+      ],
+      "visibleText": [
+        {
+          "name": "COLOR SELECTION",
+          "text": "COLOR SELECTION",
+          "font": "NotoSansSC-Light",
+          "fontSizePt": 25,
+          "bounds": [
+            414,
+            748,
+            710,
+            769
+          ],
+          "tracking": 200
+        },
+        {
+          "name": "EASILY MEET DAILY WEAR, LOVE TIDE, IT CHOSE ME",
+          "text": "EASILY MEET DAILY WEAR,\rLOVE TIDE, IT CHOSE ME",
+          "font": "Arial-BoldMT",
+          "fontSizePt": 12,
+          "bounds": [
+            454,
+            869,
+            661,
+            903
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "轻松满足日常出行穿搭",
+          "text": "轻松满足日常出行穿搭",
+          "font": "NotoSansSC-Regular",
+          "fontSizePt": 35,
+          "bounds": [
+            402,
+            806,
+            719,
+            834
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "四种颜色",
+          "text": "四种颜色",
+          "font": "NotoSansSC-Black",
+          "fontSizePt": 35,
+          "bounds": [
+            455,
+            574,
+            669,
+            623
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "多重搭配",
+          "text": "多重搭配",
+          "font": "NotoSansSC-Regular",
+          "fontSizePt": 35,
+          "bounds": [
+            447,
+            642,
+            673,
+            693
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "色名_可编辑_黑灰色",
+          "text": "黑灰色",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 35,
+          "bounds": [
+            629,
+            444,
+            715,
+            471
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "色名_可编辑_黑色",
+          "text": "黑色",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 35,
+          "bounds": [
+            282,
+            944,
+            338,
+            971
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "色名_可编辑_藏青色",
+          "text": "藏青色",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 35,
+          "bounds": [
+            383,
+            444,
+            470,
+            471
+          ],
+          "tracking": 100
+        },
+        {
+          "name": "色名_可编辑_复古蓝色",
+          "text": "复古蓝色",
+          "font": "NotoSansSC-Medium",
+          "fontSizePt": 35,
+          "bounds": [
+            106,
+            444,
+            223,
+            471
+          ],
+          "tracking": 100
+        }
+      ],
+      "staticTextAndShapeBoundsUnchanged": true,
+      "changedStaticLayers": [],
+      "pixelsChangedOutsidePhotoWindows": 0,
+      "maximumDifferenceOutsidePhotoWindows": 0,
+      "passed": true
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-18\\psd-5\\outputs\\07_8025_藏青色加绒_SKU模板.psd",
+      "width": 800,
+      "height": 800,
+      "ppi": 72,
+      "reopened": true,
+      "photoWindows": [
+        {
+          "name": "02 商品照片｜固定显示蒙版｜替换智能对象",
+          "rect": [
+            0,
+            0,
+            800,
+            693
+          ],
+          "embedded": true,
+          "smartObjectName": "干净主照片｜嵌套完整原JPG｜双击替换"
+        }
+      ],
+      "visibleText": [
+        {
+          "name": "加绒加厚｜可编辑文案",
+          "text": "加绒加厚",
+          "font": "MicrosoftYaHei-Bold",
+          "fontSizePt": 38,
+          "bounds": [
+            575,
+            630,
+            752,
+            683
+          ],
+          "tracking": 0
+        },
+        {
+          "name": "权益文案｜可编辑",
+          "text": "收藏加购即可获得闪电发货权益",
+          "font": "MicrosoftYaHei-Bold",
+          "fontSizePt": 27,
+          "bounds": [
+            243,
+            767,
+            566,
+            797
+          ],
+          "tracking": 0
+        },
+        {
+          "name": "颜色名称｜可编辑",
+          "text": "藏青色加绒",
+          "font": "MicrosoftYaHei-Bold",
+          "fontSizePt": 58,
+          "bounds": [
+            257,
+            696,
+            534,
+            759
+          ],
+          "tracking": 0
+        },
+        {
+          "name": "数量｜1件｜可编辑",
+          "text": "1件",
+          "font": "MicrosoftYaHei-Bold",
+          "fontSizePt": 73,
+          "bounds": [
+            10,
+            679,
+            125,
+            757
+          ],
+          "tracking": 0
+        }
+      ],
+      "staticTextAndShapeBoundsUnchanged": true,
+      "changedStaticLayers": [],
+      "pixelsChangedOutsidePhotoWindows": 0,
+      "maximumDifferenceOutsidePhotoWindows": 0,
+      "passed": true
+    },
+    {
+      "file": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-18\\psd-5\\outputs\\08_8025_藏青色_SKU模板.psd",
+      "width": 800,
+      "height": 800,
+      "ppi": 72,
+      "reopened": true,
+      "photoWindows": [
+        {
+          "name": "02 商品照片｜固定显示蒙版｜替换智能对象",
+          "rect": [
+            0,
+            0,
+            800,
+            693
+          ],
+          "embedded": true,
+          "smartObjectName": "干净主照片｜嵌套完整原JPG｜双击替换"
+        }
+      ],
+      "visibleText": [
+        {
+          "name": "权益文案｜可编辑",
+          "text": "收藏加购即可获得闪电发货权益",
+          "font": "MicrosoftYaHei-Bold",
+          "fontSizePt": 27,
+          "bounds": [
+            243,
+            767,
+            566,
+            797
+          ],
+          "tracking": 0
+        },
+        {
+          "name": "颜色名称｜可编辑",
+          "text": "藏青色",
+          "font": "MicrosoftYaHei-Bold",
+          "fontSizePt": 58,
+          "bounds": [
+            308,
+            696,
+            475,
+            759
+          ],
+          "tracking": 0
+        },
+        {
+          "name": "数量｜1件｜可编辑",
+          "text": "1件",
+          "font": "MicrosoftYaHei-Bold",
+          "fontSizePt": 73,
+          "bounds": [
+            10,
+            679,
+            125,
+            757
+          ],
+          "tracking": 0
+        }
+      ],
+      "staticTextAndShapeBoundsUnchanged": true,
+      "changedStaticLayers": [],
+      "pixelsChangedOutsidePhotoWindows": 0,
+      "maximumDifferenceOutsidePhotoWindows": 0,
+      "passed": true
+    }
+  ],
+  "mutation": "Each visible photo smart object scaled uniformly to 105 percent then moved +15,+7 pixels; original PSD files closed without saving.",
+  "passed": true,
+  "testedPhotoWindows": 16
+}

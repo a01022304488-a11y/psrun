@@ -1,0 +1,400 @@
+{
+ "canvas": [
+  750,
+  1000
+ ],
+ "ppi": 72.0,
+ "layers": [
+  {
+   "path": "组 19",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    130.0,
+    197.0,
+    287.0,
+    804.0
+   ]
+  },
+  {
+   "path": "图层 1",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "path": "已选",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    -90.0,
+    0.0,
+    910.0,
+    1000.0
+   ],
+   "soCanvas": "5000x5000",
+   "corners": "-90,0,910,0,910,1000,-90,1000"
+  },
+  {
+   "path": "背景",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    0.0,
+    0.0,
+    750.0,
+    1000.0
+   ]
+  },
+  {
+   "path": "组 19/+℃",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    168.0,
+    353.0,
+    248.0,
+    392.0
+   ],
+   "text": "+℃",
+   "font": "SourceHanSansCN-Bold",
+   "size": "22.12",
+   "track": "120",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "组 19/蓄热保暖",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    144.0,
+    404.0,
+    274.0,
+    433.0
+   ],
+   "text": "蓄热保暖",
+   "font": "SourceHanSansCN-Bold",
+   "size": "22.12",
+   "track": "120",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "组 19/矩形 1009",
+   "kind": "SOLIDFILL",
+   "visible": true,
+   "bounds": [
+    130.0,
+    398.0,
+    287.0,
+    440.0
+   ]
+  },
+  {
+   "path": "组 19/三角形 684 拷贝",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    138.0,
+    216.0,
+    282.0,
+    407.0
+   ]
+  },
+  {
+   "path": "组 19/三角形 684",
+   "kind": "NORMAL",
+   "visible": true,
+   "bounds": [
+    134.0,
+    197.0,
+    285.0,
+    403.0
+   ]
+  },
+  {
+   "path": "组 19/5字标题 上2下3",
+   "kind": "undefined",
+   "visible": false,
+   "bounds": [
+    139.0,
+    448.0,
+    282.0,
+    565.0
+   ]
+  },
+  {
+   "path": "组 19/4字标题 上2下2",
+   "kind": "undefined",
+   "visible": true,
+   "bounds": [
+    145.0,
+    449.0,
+    273.0,
+    580.0
+   ]
+  },
+  {
+   "path": "组 19/e454f94204c82c319ddd96c5cdbc89f475cbaf9f408d7-cNHp1x",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    135.0,
+    537.0,
+    286.0,
+    804.0
+   ],
+   "soCanvas": "393x696",
+   "corners": "135,537,286,537,286,805,135,805"
+  },
+  {
+   "path": "组 19/5字标题 上2下3/三防",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    149.0,
+    448.0,
+    272.0,
+    512.0
+   ],
+   "text": "三防",
+   "font": "SourceHanSansCN-Bold",
+   "size": "46.66",
+   "track": "100",
+   "just": "Justification.LEFT",
+   "color": "FE4201",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "组 19/5字标题 上2下3/暖貂绒",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    139.0,
+    514.0,
+    282.0,
+    565.0
+   ],
+   "text": "暖貂绒",
+   "font": "SourceHanSansCN-Bold",
+   "size": "46.66",
+   "track": "100",
+   "just": "Justification.LEFT",
+   "color": "FE4201",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "组 19/4字标题 上2下2/加绒 保暖",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    145.0,
+    449.0,
+    273.0,
+    580.0
+   ],
+   "text": "加绒\n保暖",
+   "font": "SourceHanSansCN-Bold",
+   "size": "46.66",
+   "track": "100",
+   "just": "Justification.LEFT",
+   "color": "FE4201",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "sets": [
+  {
+   "path": "组 19",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    130.0,
+    197.0,
+    287.0,
+    804.0
+   ]
+  },
+  {
+   "path": "组 19/5字标题 上2下3",
+   "kind": "SET",
+   "visible": false,
+   "bounds": [
+    139.0,
+    448.0,
+    282.0,
+    565.0
+   ]
+  },
+  {
+   "path": "组 19/4字标题 上2下2",
+   "kind": "SET",
+   "visible": true,
+   "bounds": [
+    145.0,
+    449.0,
+    273.0,
+    580.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "path": "组 19/+℃",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    168.0,
+    353.0,
+    248.0,
+    392.0
+   ],
+   "text": "+℃",
+   "font": "SourceHanSansCN-Bold",
+   "size": "22.12",
+   "track": "120",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "组 19/蓄热保暖",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    144.0,
+    404.0,
+    274.0,
+    433.0
+   ],
+   "text": "蓄热保暖",
+   "font": "SourceHanSansCN-Bold",
+   "size": "22.12",
+   "track": "120",
+   "just": "Justification.LEFT",
+   "color": "FFFFFF",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "组 19/5字标题 上2下3/三防",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    149.0,
+    448.0,
+    272.0,
+    512.0
+   ],
+   "text": "三防",
+   "font": "SourceHanSansCN-Bold",
+   "size": "46.66",
+   "track": "100",
+   "just": "Justification.LEFT",
+   "color": "FE4201",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "组 19/5字标题 上2下3/暖貂绒",
+   "kind": "TEXT",
+   "visible": false,
+   "bounds": [
+    139.0,
+    514.0,
+    282.0,
+    565.0
+   ],
+   "text": "暖貂绒",
+   "font": "SourceHanSansCN-Bold",
+   "size": "46.66",
+   "track": "100",
+   "just": "Justification.LEFT",
+   "color": "FE4201",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  },
+  {
+   "path": "组 19/4字标题 上2下2/加绒 保暖",
+   "kind": "TEXT",
+   "visible": true,
+   "bounds": [
+    145.0,
+    449.0,
+    273.0,
+    580.0
+   ],
+   "text": "加绒\n保暖",
+   "font": "SourceHanSansCN-Bold",
+   "size": "46.66",
+   "track": "100",
+   "just": "Justification.LEFT",
+   "color": "FE4201",
+   "fauxB": "false",
+   "fauxI": "false",
+   "hs": "100",
+   "vs": "100"
+  }
+ ],
+ "smart_objects": [
+  {
+   "path": "已选",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    -90.0,
+    0.0,
+    910.0,
+    1000.0
+   ],
+   "soCanvas": "5000x5000",
+   "corners": "-90,0,910,0,910,1000,-90,1000"
+  },
+  {
+   "path": "组 19/e454f94204c82c319ddd96c5cdbc89f475cbaf9f408d7-cNHp1x",
+   "kind": "SMARTOBJECT",
+   "visible": true,
+   "bounds": [
+    135.0,
+    537.0,
+    286.0,
+    804.0
+   ],
+   "soCanvas": "393x696",
+   "corners": "135,537,286,537,286,805,135,805"
+  }
+ ],
+ "doc_name": "M77_3比4.psd",
+ "master": "C:/ceshi/psd/psd母版/主图1/M77_3比4.psd"
+}

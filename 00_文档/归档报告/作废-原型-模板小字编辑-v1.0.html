@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>模板小字后台可编辑 · 原型 v1.0</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:14px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2329;background:#f5f6f7;height:100vh;display:flex;flex-direction:column;overflow:hidden}
+.top{height:52px;background:#fff;border-bottom:1px solid #e5e6eb;display:flex;align-items:center;padding:0 18px;gap:14px;flex-shrink:0}
+.logo{font-weight:600;font-size:15px}
+.tag{font-size:12px;color:#646a73;background:#f2f3f5;border-radius:10px;padding:2px 9px}
+.tag.blue{background:#eaf1fd;color:#1a56db}
+.spacer{flex:1}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;border-radius:12px;padding:3px 10px}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block}
+.ok{background:#e8f7ee;color:#0a7d33}.ok .dot{background:#0a7d33}
+.warn{background:#fff4e6;color:#b25e00}.warn .dot{background:#e08b00}
+.err{background:#fdecec;color:#c0392b}.err .dot{background:#c0392b}
+.body{display:flex;flex:1;min-height:0}
+.side{width:196px;background:#fff;border-right:1px solid #e5e6eb;padding:12px 8px;flex-shrink:0}
+.nav{padding:9px 12px;border-radius:6px;color:#4e5969;cursor:pointer;font-size:13px;display:flex;justify-content:space-between;align-items:center;margin-bottom:2px}
+.nav:hover{background:#f5f6f7}
+.nav.on{background:#eaf1fd;color:#1a56db;font-weight:500}
+.nav .badge{background:#fdecec;color:#c0392b;font-size:11px;border-radius:8px;padding:0 6px}
+.main{flex:1;overflow:auto;padding:18px 22px}
+.page{display:none}.page.on{display:block}
+h2{font-size:17px;font-weight:600;margin-bottom:4px}
+.sub{color:#8a8f99;font-size:12px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #e5e6eb;border-radius:8px;padding:14px 16px}
+.card .k{color:#8a8f99;font-size:12px}
+.card .v{font-size:23px;font-weight:600;margin-top:2px}
+.card .v small{font-size:12px;font-weight:400;color:#8a8f99;margin-left:4px}
+.panel{background:#fff;border:1px solid #e5e6eb;border-radius:8px;overflow:hidden}
+.phead{padding:11px 16px;border-bottom:1px solid #f0f1f2;display:flex;align-items:center;gap:10px}
+.phead b{font-size:14px;font-weight:500}
+.filters{display:flex;gap:6px;margin-left:auto}
+.chip{font-size:12px;padding:3px 11px;border:1px solid #e5e6eb;border-radius:12px;cursor:pointer;color:#4e5969;background:#fff}
+.chip.on{background:#1a56db;border-color:#1a56db;color:#fff}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-weight:500;color:#8a8f99;font-size:12px;padding:9px 12px;background:#fafbfc;border-bottom:1px solid #f0f1f2}
+td{padding:11px 12px;border-bottom:1px solid #f5f6f7;vertical-align:middle}
+tr:hover td{background:#fafbfc}
+.mono{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+.btn{font:inherit;font-size:12px;padding:4px 11px;border:1px solid #d0d3d9;background:#fff;border-radius:6px;cursor:pointer;color:#1f2329}
+.btn:hover{border-color:#1a56db;color:#1a56db}
+.btn.pri{background:#1a56db;border-color:#1a56db;color:#fff}
+.btn.pri:hover{background:#1749b8;color:#fff}
+.btn.sm{padding:2px 8px;font-size:11px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.alert{display:flex;gap:10px;padding:12px 14px;border-radius:8px;margin-bottom:14px;font-size:13px;align-items:flex-start}
+.alert.w{background:#fff8ec;border:1px solid #f7dfb5;color:#8a5a00}
+.alert.e{background:#fdecec;border:1px solid #f5c6c6;color:#a32d2d}
+.alert.i{background:#f2f7ff;border:1px solid #cfdffa;color:#1a4e9e}
+.alert .ic{font-weight:600}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:14px;align-items:start}
+.toolbar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#fff;border:1px solid #e5e6eb;border-radius:8px;margin-bottom:12px;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;background:#f2f3f5;border-radius:6px;padding:3px}
+.tab{font-size:12px;padding:4px 14px;border-radius:5px;cursor:pointer;color:#4e5969}
+.tab.on{background:#fff;color:#1a56db;font-weight:500;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.sw{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#4e5969;cursor:pointer;user-select:none}
+.sw i{width:30px;height:17px;border-radius:9px;background:#d0d3d9;position:relative;transition:.15s}
+.sw i:after{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:#fff;top:2px;left:2px;transition:.15s}
+.sw.on i{background:#1a56db}
+.sw.on i:after{left:15px}
+/* 画布 */
+.stage{background:#fff;border:1px solid #e5e6eb;border-radius:8px;padding:12px}
+.stagehead{display:flex;align-items:center;gap:8px;font-size:12px;color:#8a8f99;margin-bottom:8px}
+.cvwrap{position:relative;width:100%;background:#f7f8fa;border:1px solid #f0f1f2;border-radius:6px;overflow:hidden}
+.cvwrap .inner{position:relative;width:100%;transform-origin:top left}
+.cv{position:absolute;inset:0;background:linear-gradient(#fbfbfc,#f1f2f4)}
+.garment{position:absolute;left:14%;top:6%;width:46%;height:88%;opacity:.5}
+.mini{position:absolute;border:1.5px solid #333;background:#fff;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.mini span{font-size:9px;color:#c0c4cc;padding-bottom:2px}
+.tl{position:absolute;white-space:pre;line-height:1.05;cursor:default}
+.tl.title{font-weight:700;letter-spacing:1px}
+.tl.pill{background:#ffd400;color:#111;padding:1px 5px;border-radius:3px;line-height:1.2}
+.tl.en{letter-spacing:.5px;line-height:1.5}
+.tl.hover-out{outline:1px dashed #1a56db;outline-offset:2px}
+.tl.hidden{opacity:.22;filter:grayscale(1)}
+/* 右侧表单 */
+.lay{border:1px solid #e5e6eb;border-radius:8px;margin-bottom:10px;overflow:hidden}
+.lay.on{border-color:#b5d4f4;box-shadow:0 0 0 2px #eaf1fd}
+.lay .lh{padding:8px 12px;background:#fafbfc;border-bottom:1px solid #f0f1f2;display:flex;align-items:center;gap:8px;cursor:pointer}
+.lay .lh .nm{font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lay .lh .meta{font-size:11px;color:#8a8f99;margin-left:auto;white-space:nowrap}
+.lay .lb{padding:10px 12px}
+.lay .lb label{font-size:11px;color:#8a8f99;display:block;margin-bottom:3px}
+.inp{width:100%;font:inherit;font-size:13px;padding:5px 8px;border:1px solid #d0d3d9;border-radius:5px;outline:none}
+.inp:focus{border-color:#1a56db;box-shadow:0 0 0 2px #eaf1fd}
+.inp.bad{border-color:#c0392b;background:#fffafa}
+.cnt{font-size:11px;color:#8a8f99;margin-top:3px;display:flex;gap:8px}
+.cnt .r{color:#c0392b}
+.layfoot{display:flex;align-items:center;gap:8px;padding:8px 12px;border-top:1px solid #f0f1f2;background:#fcfcfd}
+.orig{font-size:11px;color:#8a8f99;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ro{padding:8px 12px;border-bottom:1px solid #f5f6f7;display:flex;align-items:center;gap:8px;font-size:12px;color:#4e5969}
+.ro .lk{color:#b0b4ba;font-size:11px}
+.ro .go{margin-left:auto;color:#1a56db;cursor:pointer;font-size:11px}
+.toast{position:fixed;left:50%;bottom:38px;transform:translateX(-50%) translateY(20px);background:#1f2329;color:#fff;font-size:13px;padding:9px 18px;border-radius:20px;opacity:0;transition:.25s;pointer-events:none;z-index:99}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.hist{font-size:12px}
+.hist .row{padding:10px 14px;border-bottom:1px solid #f5f6f7}
+.hist .row .t{color:#8a8f99;font-size:11px}
+.hist .diff{margin-top:5px;font-family:ui-monospace,Consolas,monospace;font-size:11px;line-height:1.7}
+.hist .diff .o{color:#8a8f99;text-decoration:line-through}
+.hist .diff .n{color:#0a7d33}
+.note{font-size:11px;color:#8a8f99;margin-top:8px}
+.kbd{font-family:ui-monospace,Consolas,monospace;background:#f2f3f5;border-radius:3px;padding:0 4px;font-size:11px}
+.stagehead b,.stagehead span{white-space:nowrap}
+.cnt{flex-wrap:wrap}
+@media (max-width:1240px){
+  .grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <span class="logo">主图工坊</span>
+  <span class="tag">原型 v1.0</span>
+  <span class="tag blue">模板小字后台可编辑</span>
+  <div class="spacer"></div>
+  <span class="pill ok"><i class="dot"></i>Photoshop 就绪</span>
+  <span class="pill ok"><i class="dot"></i>队列 2</span>
+  <span class="tag">美工A</span>
+</div>
+
+<div class="body">
+  <div class="side">
+    <div class="nav" data-go="s1">母版库预览</div>
+    <div class="nav on" data-go="s2">小字编辑器<span class="badge" id="navBadge">2</span></div>
+    <div class="nav" data-go="s3">变更记录</div>
+    <div class="nav" data-go="s4">设计说明</div>
+  </div>
+
+  <div class="main">
+
+    <!-- ══════════════ S1 总览 ══════════════ -->
+    <div class="page" id="s1">
+      <h2>母版库预览 · 小字覆盖总览</h2>
+      <div class="sub">入口挂在现有「母版库预览」页：每套模板多一个「小字」徽标，点进去就是编辑器。数字为实测口径（spec 扫描）。</div>
+
+      <div class="cards">
+        <div class="card"><div class="k">可编辑小字（全库）</div><div class="v">353<small>层</small></div></div>
+        <div class="card"><div class="k">已配置</div><div class="v" style="color:#1a56db">126<small>层</small></div></div>
+        <div class="card"><div class="k">超字数</div><div class="v" style="color:#c0392b">7<small>层</small></div></div>
+        <div class="card"><div class="k">仍走代码硬编码</div><div class="v" style="color:#b25e00">118<small>条</small></div></div>
+      </div>
+
+      <div class="panel">
+        <div class="phead">
+          <b>主图1 模板</b>
+          <div class="filters">
+            <span class="chip">全部</span>
+            <span class="chip on">有小字未配置</span>
+            <span class="chip">小字超字数</span>
+          </div>
+        </div>
+        <table>
+          <thead><tr>
+            <th style="width:90px">模板</th><th>名称（母版原文）</th><th style="width:120px">小字层</th>
+            <th style="width:90px">已配置</th><th style="width:100px">状态</th><th style="width:90px">影响面</th><th style="width:110px"></th>
+          </tr></thead>
+          <tbody id="ovBody"></tbody>
+        </table>
+        <div class="note" style="padding:10px 14px">
+          状态：<span class="g" style="color:#0a7d33">已配置</span> / <span style="color:#b25e00">部分未配置</span> /
+          <span style="color:#c0392b">超字数</span>。影响面 = 用该母版的待跑 + 在跑需求数（改动会波及它们）。
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════ S2 编辑器 ══════════════ -->
+    <div class="page on" id="s2">
+      <h2>小字编辑器 <span class="mono" style="font-size:13px;color:#8a8f99">M66</span></h2>
+      <div class="sub">除主标题外，模板上所有文字都在这里改。留空 = 保持母版原文；关「显示」= 该层从成品上去掉。</div>
+
+      <div class="toolbar">
+        <div class="tabs" id="ratioTabs">
+          <div class="tab on" data-r="1比1">1 : 1</div>
+          <div class="tab" data-r="3比4">3 : 4</div>
+          <div class="tab" data-r="2比3">2 : 3</div>
+        </div>
+        <label class="sw on" id="syncSw"><i></i>保存时按层名同步到另两个比例</label>
+        <div class="spacer" style="flex:1"></div>
+        <span class="pill warn" id="impactPill"><i class="dot"></i>影响 23 个待跑需求</span>
+        <button class="btn" onclick="resetAll()">全部恢复原文</button>
+        <button class="btn pri" onclick="save()">保存</button>
+      </div>
+
+      <div class="grid">
+        <!-- 预览 -->
+        <div class="stage">
+          <div class="stagehead">
+            <b style="color:#1f2329">画布预览</b>
+            <span id="cvMeta">800 × 800 · 1 : 1</span>
+            <span class="spacer" style="flex:1"></span>
+            <span>虚线框 = 该层的 bbox，输入即变宽</span>
+          </div>
+          <div class="cvwrap" id="cvwrap"><div class="cv" id="cv"></div></div>
+          <div class="note">
+            预览是<b>几何示意</b>（按 spec 的 bbox / 字号绝对定位），用来判断「会不会撑出块、会不会换行」；
+            最终像素以真出图为准 —— 编辑器里点「试出一张」会进 <span class="kbd">单张出图</span> 队列。
+          </div>
+        </div>
+
+        <!-- 表单 -->
+        <div>
+          <div class="panel" style="margin-bottom:12px">
+            <div class="phead"><b>可编辑小字</b><span class="tag" id="cntTag">2 层</span>
+              <span class="tag" style="margin-left:auto" id="editHint">改动未保存</span></div>
+            <div style="padding:12px" id="layList"></div>
+          </div>
+
+          <div class="panel">
+            <div class="phead"><b>只读层</b><span class="tag">不可改</span>
+              <span style="margin-left:auto;font-size:11px;color:#8a8f99">主标题走槽位编辑；A 类由规则自动填</span></div>
+            <div id="roList"></div>
+            <div class="note" style="padding:10px 14px">
+              灰色锁 = 由飞书文案 / 词池 / 火焰组件规则驱动（E81、E100、E108 那套），后台开了口子会和规则打架。
+              确需手改请走 <span class="kbd">规则库</span> 的模板级覆盖。
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════ S3 记录 ══════════════ -->
+    <div class="page" id="s3">
+      <h2>变更记录与回滚</h2>
+      <div class="sub">每次保存一条；一条保存里改了多层 → 只有一个版本号，可整条回滚。保留最近 50 版。</div>
+      <div class="panel">
+        <div class="phead"><b>M66</b><span class="tag">模板默认</span>
+          <div class="filters"><span class="chip on">全部比例</span><span class="chip">1:1</span><span class="chip">3:4</span><span class="chip">2:3</span></div>
+        </div>
+        <div class="hist" id="histList"></div>
+      </div>
+    </div>
+
+    <!-- ══════════════ S4 说明 ══════════════ -->
+    <div class="page" id="s4">
+      <h2>设计说明（给评审看的一页）</h2>
+      <div class="sub">为什么这么设计、边界在哪、验收怎么判。</div>
+
+      <div class="alert i"><span class="ic">①</span><div>
+        <b>为什么不是「再写一张硬编码表」。</b>
+        现在小字有三条去向：<span class="mono">LAYER_TEXT_FIX</span>（118 条 / 71 母版）、
+        <span class="mono">extra_layer_names()</span> 里的内联常量（胶囊英文 = QUALITY 之类）、
+        以及引擎压根不碰的层（M66「专柜品质-立体有型」就属这类，连删两个字都做不到）。
+        继续加表只会更难查。
+      </div></div>
+
+      <div class="alert w"><span class="ic">②</span><div>
+        <b>作用域只做「模板默认」。</b>
+        小字绝大多数是模板固定文案（专柜品质、EVERY DETAIL…），按模板改一次就够；
+        个别款要不一样 → 下一期做需求级覆盖，优先级排在模板默认之上。P0 不做款级，否则 353 层 × N 款没法管。
+      </div></div>
+
+      <div class="alert e"><span class="ic">③</span><div>
+        <b>字数只提示，不拦截。</b>
+        容量用 bbox 宽 / 字号估（CJK 除 1.0，英文除 0.55），一定会有误差；
+        真正把关放在出图后 QC：<b>E170 小字压号</b>（实测字号 &lt; 母版 × 0.9 判红）、
+        <b>E171 小字丢失</b>（配置要显示但成品没有）。估错只影响体验，不影响正确性。
+      </div></div>
+
+      <div class="panel">
+        <div class="phead"><b>四类层（自动判定，只读）</b></div>
+        <table>
+          <thead><tr><th style="width:96px">类</th><th>判定</th><th style="width:200px">M66 实测</th><th style="width:100px">全库</th></tr></thead>
+          <tbody>
+            <tr><td><b>T 主标题</b></td><td>中文 ≤6 字 且（字号 ≥55 或层名含「文案N」且 ≤2 字）</td><td>美式 / 复古</td><td>321 层</td></tr>
+            <tr><td><b>A 托管</b></td><td>层名含 英文/卖点/标签/细节/常规/加绒，或在火焰组内</td><td>（3:4 的 6 个隐藏常规加绒层）</td><td>282 层</td></tr>
+            <tr><td><b>U 可编辑</b></td><td>其余可见文字层</td><td>专柜品质-立体有型 / EVERY DETAIL…</td><td><b>353 层</b></td></tr>
+            <tr><td><b>X 排除</b></td><td>不可见 / 使用说明 / 注释 / 规范</td><td>使用说明</td><td>1059 层</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel" style="margin-top:12px">
+        <div class="phead"><b>验收：拿 M66 走一遍</b></div>
+        <div style="padding:14px 16px;font-size:13px;line-height:2">
+          1. 把「专柜品质-立体有型」改成「专柜品质-立裁有型」→ 保存 → 三比例出图全变，不重启 PS。<br>
+          2. 英文小字改成 2 行 17 / 9 字符 → 成品仍 2 行，字号 11.17pt 不变。<br>
+          3. 输入 14 字（容量 8）→ 输入框红、保存二次确认、出图日志 WARN、QC 出 E170。<br>
+          4. 关掉英文层「显示」→ 成品没有这行字；打开 → 复原。<br>
+          5. 回滚到上一版 → 重出与旧版逐张一致。<br>
+          6. 抽 10 个历史需求重出，与改造前像素 diff = 0（迁移不产生任何视觉变化）。
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ─── 真实数据：扫 D:/psrun/07_运行区/psrun/specs/M66*.json 得到 ─── */
+const DATA = {
+  '1比1': {
+    canvas:[800,800],
+    layers:[
+      {layer:'美式（可编辑）', kind:'T', text:'美式', size:103.06, b:    [528,141,732,242], lines:1, type:'title'},
+      {layer:'复古（可编辑）', kind:'T', text:'复古', size:104.27, b:    [525,258,727,358], lines:1, type:'title'},
+      {layer:'专柜品质-立体有型（可编辑）', kind:'U', orig:'专柜品质-立体有型', size:22.49, b:[523,390,712,412], lines:1, type:'pill'},
+      {layer:'EVERY DETAIL DRA（可编辑）', kind:'U', orig:'EVERY DETAIL DRAWS\nATTENTION', size:11.17, b:[572,432,694,453], lines:2, type:'en'}
+    ]
+  },
+  '3比4': {
+    canvas:[750,1000],
+    layers:[
+      {layer:'美式（可编辑）', kind:'T', text:'美式', size:103.07, b:[482,244,686,345], lines:1, type:'title'},
+      {layer:'复古（可编辑）', kind:'T', text:'复古', size:106.39, b:[477,362,686,465], lines:1, type:'title'},
+      {layer:'专柜品质-立体有型（可编辑）', kind:'U', orig:'专柜品质 - 立体有型', size:24.49, b:[474,490,694,514], lines:1, type:'pill'},
+      {layer:'EVERY DETAIL DRA（可编辑）', kind:'U', orig:'EVERY DETAIL DRAWS\nATTENTION', size:11.7, b:[534,533,662,555], lines:2, type:'en'}
+    ]
+  },
+  '2比3': {
+    canvas:[800,1200],
+    layers:[
+      {layer:'美式（可编辑）', kind:'T', text:'美式', size:113.3, b:[522,341,746,451], lines:1, type:'title'},
+      {layer:'复古（可编辑）', kind:'T', text:'复古', size:105.33, b:[525,470,742,578], lines:1, type:'title'},
+      {layer:'专柜品质-立体有型（可编辑）', kind:'U', orig:'专柜品质 - 立体有型', size:24.49, b:[527,607,747,631], lines:1, type:'pill'},
+      {layer:'EVERY DETAIL DRA（可编辑）', kind:'U', orig:'EVERY DETAIL DRAWS\nATTENTION', size:12.77, b:[584,651,724,675], lines:2, type:'en'}
+    ]
+  }
+};
+/* 初始值 = 现状：英文层被硬编码成 EVERY STITCH SHOWS，中文层保持原文 */
+const VALUES = {};
+const VIS = {};
+Object.keys(DATA).forEach(r=>{
+  VALUES[r] = {}; VIS[r] = {};
+  DATA[r].layers.forEach(l=>{
+    VALUES[r][l.layer] = l.kind==='U'
+      ? (l.type==='en' ? 'EVERY STITCH SHOWS\nATTENTION' : l.orig) : '';
+    VIS[r][l.layer] = 1;
+  });
+});
+let ratio = '1比1';
+let sync = true;
+let dirty = false;
+let hoverLayer = null;
+
+/* ─── 容量：以母版原文为标尺自校准（原文宽度 ≡ bbox 宽），只作提示 ─── */
+const TOL = 1.05;                         // 5% 容差：母版本身就贴着块边，别一进页面就报警
+function charEm(ch){ return /[\u4e00-\u9fa5\u3000-\u303f\uff00-\uffef]/.test(ch) ? 1.0 : 0.52 }
+function estW(s, size){ return [...String(s||'')].reduce((a,c)=>a+charEm(c), 0) * size }
+function linesOf(v){ return String(v||'').length ? String(v).split('\n') : []; }
+/** 该层第 i 行的「像素标尺」：原文刚好等于 bbox 宽，新值按同一比例换算 */
+function ruler(l, i){
+  const w = l.b[2]-l.b[0];
+  const ol = String(l.orig).split('\n');
+  const o = ol[Math.min(i, ol.length-1)] || ol[0] || '';
+  const base = estW(o, l.size) || l.size;
+  const f = w/base;
+  return {w, f, px:(s)=>Math.round(estW(s, l.size)*f)};
+}
+function isOver(l, v){
+  return linesOf(v).some((s,i)=> ruler(l,i).px(s) > ruler(l,i).w*TOL);
+}
+function capOf(l){
+  const w = l.b[2]-l.b[0];
+  const ol = String(l.orig).split('\n');
+  return {w, cjk:Math.max(1,Math.floor(w/l.size)), ref: ol.reduce((a,s)=>Math.max(a,[...s].length),0),
+          per: l.type==='en' ? 0 : 0};
+}
+
+/* ─── 画布渲染 ─── */
+function renderCanvas(){
+  const d = DATA[ratio], wrap = document.getElementById('cvwrap'), cv = document.getElementById('cv');
+  const [cw, ch] = d.canvas;
+  const boxW = wrap.clientWidth || 520;
+  const scale = boxW/cw;
+  wrap.style.paddingTop = (ch*scale)+'px';
+  document.getElementById('cvMeta').textContent = cw+' × '+ch+' · '+ratio.replace('比',' : ');
+
+  const L = (x,y,w,h)=>[x*scale, y*scale, w*scale, h*scale];
+  let html = '';
+  // 裤型占位（不追像素，只给个位置感）
+  html += `<svg class="garment" viewBox="0 0 200 320" preserveAspectRatio="xMidYMin meet">
+    <path d="M62 24 L138 24 L152 300 L110 300 L100 150 L90 300 L48 300 Z" fill="#d7d9dd"/>
+    <path d="M62 24 L138 24 L140 52 L60 52 Z" fill="#c7cad0"/>
+    <circle cx="100" cy="24" r="0" fill="none"/>
+  </svg>`;
+  // 右下两块小图（截图里那两个方框）
+  const [m1x,m1y] = L(cw*0.62, ch*0.60, cw*0.15, ch*0.26);
+  const [m1w,m1h] = L(0,0,cw*0.15,ch*0.26).slice(2);
+  html += `<div class="mini" style="left:${m1x}px;top:${m1y}px;width:${m1w}px;height:${m1h}px"><span>缩略图</span></div>`;
+  const [m2x,m2y] = L(cw*0.79, ch*0.60, cw*0.15, ch*0.26);
+  html += `<div class="mini" style="left:${m2x}px;top:${m2y}px;width:${m1w}px;height:${m1h}px"><span>缩略图</span></div>`;
+
+  // 文字层
+  d.layers.forEach(l=>{
+    const v = VALUES[ratio][l.layer] || '';
+    const vis = VIS[ratio][l.layer];
+    const [x,y] = L(l.b[0], l.b[1], 0, 0);
+    const fs = l.size*scale;
+    if(l.kind!=='U'){                     // 只读标题层：按原文渲染
+      html += `<div class="tl title" style="left:${x}px;top:${y}px;font-size:${fs}px">${l.text}</div>`;
+      return;
+    }
+    if(!vis) return;                       // 关掉显示 → 画布上也不画
+    if(l.type==='pill'){
+      html += `<div class="tl pill" style="left:${x}px;top:${y}px;font-size:${fs}px">${esc(v)}</div>`;
+    }else{
+      const over = isOver(l,v);
+      html += `<div class="tl en" style="left:${x}px;top:${y}px;font-size:${fs}px;${over?'outline:1px dashed #c0392b;outline-offset:2px;':''}">${esc(v)}</div>`;
+    }
+  });
+  cv.innerHTML = html;
+}
+function esc(s){ return String(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+
+/* ─── 右侧表单 ─── */
+function renderList(){
+  const d = DATA[ratio];
+  const us = d.layers.filter(l=>l.kind==='U');
+  const ros = d.layers.filter(l=>l.kind!=='U');
+  document.getElementById('cntTag').textContent = us.length+' 层';
+  let html = '';
+  us.forEach(l=>{
+    const v = VALUES[ratio][l.layer];
+    const vis = VIS[ratio][l.layer];
+    const cap = capOf(l);
+    const ls = linesOf(v);
+    const over = isOver(l,v);
+    const same = v.replace(/\s/g,'') === String(l.orig).replace(/\s/g,'');
+    html += `<div class="lay ${hoverLayer===l.layer?'on':''}" data-lay="${l.layer}">
+      <div class="lh">
+        <span class="nm" title="${l.layer}">${l.layer.replace('（可编辑）','')}</span>
+        <span class="meta">${l.size.toFixed(2)}pt · ${l.lines} 行</span>
+      </div>
+      <div class="lb">`;
+    if(l.lines===1){
+      const r = ruler(l,0), px = r.px(v);
+      html += `<label>文案</label>
+        <input class="inp ${over?'bad':''}" value="${esc(v)}" data-inp="${l.layer}" data-line="0">
+        <div class="cnt"><span class="${over?'r':''}">≈ ${px} / 母版 ${r.w} px · 原文 ${cap.ref} 字</span>
+          ${over?`<span class="r">超出 ${px-r.w} px，会压字号</span>`:''}
+          ${same?'<span>与原文一致</span>':'<span style="color:#1a56db">已改</span>'}</div>`;
+    }else{
+      ls.forEach((s,i)=>{
+        const r = ruler(l,i), px = r.px(s), o = px > r.w*TOL;
+        html += `<label>第 ${i+1} 行</label>
+          <input class="inp ${o?'bad':''}" value="${esc(s)}" data-inp="${l.layer}" data-line="${i}" style="margin-bottom:6px">
+          <div class="cnt" style="margin-bottom:8px"><span class="${o?'r':''}">≈ ${px} / 母版 ${r.w} px</span>${o?`<span class="r">超出 ${px-r.w} px</span>`:''}</div>`;
+      });
+      if(ls.length<l.lines) html += `<div class="cnt r">母版是 ${l.lines} 行，当前只填了 ${ls.length} 行</div>`;
+    }
+    html += `</div>
+      <div class="layfoot">
+        <label class="sw ${vis?'on':''}" data-vis="${l.layer}"><i></i>显示</label>
+        <span class="orig" title="${esc(l.orig)}">原文：${esc(String(l.orig).replace(/\n/g,' / '))}</span>
+        <span style="margin-left:auto"><button class="btn sm" data-reset="${l.layer}">恢复原文</button></span>
+      </div>
+    </div>`;
+  });
+  document.getElementById('layList').innerHTML = html;
+
+  let ro = '';
+  ros.forEach(l=>{
+    ro += `<div class="ro">
+      <span class="lk">🔒</span>
+      <span class="mono" style="font-size:12px">${l.layer.replace('（可编辑）','')}</span>
+      <span class="lk">${l.size.toFixed(1)}pt ${l.kind==='T'?'· 主标题槽位':'· 规则自动填'}</span>
+      <span class="go">${l.kind==='T'?'去槽位编辑 →':''}</span>
+    </div>`;
+  });
+  document.getElementById('roList').innerHTML = ro;
+  document.getElementById('editHint').textContent = dirty ? '改动未保存' : '已保存';
+  document.getElementById('editHint').style.color = dirty ? '#b25e00' : '#8a8f99';
+}
+
+/* ─── 交互 ─── */
+document.addEventListener('input', e=>{
+  const inp = e.target.closest('[data-inp]');
+  if(!inp) return;
+  const lay = inp.dataset.inp, idx = +inp.dataset.line;
+  const L = DATA[ratio].layers.find(x=>x.layer===lay);
+  const lines = linesOf(VALUES[ratio][lay]);
+  while(lines.length < L.lines) lines.push('');
+  lines[idx] = inp.value;
+  VALUES[ratio][lay] = lines.join('\n');
+  dirty = true;
+  // 同步：按层名写其它比例（只做提示性同步，保存时才真正落盘）
+  if(sync && ratio==='1比1'){
+    ['3比4','2比3'].forEach(r=>{
+      const t = DATA[r].layers.find(x=>x.layer===lay);
+      if(!t) return;
+      const src = linesOf(inp.value.includes('\n')?inp.value:VALUES[ratio][lay]);
+      // 单行层直接抄；多行层按行位映射
+      VALUES[r][lay] = L.lines===1 ? inp.value : (()=>{ const a=linesOf(VALUES[r][lay]); a[idx]=inp.value; return a.join('\n'); })();
+    });
+  }
+  renderCanvas(); renderList();
+  const f = document.querySelector(`[data-inp="${CSS.escape(lay)}"][data-line="${idx}"]`);
+  if(f){ f.focus(); f.setSelectionRange(f.value.length,f.value.length); }
+});
+
+document.addEventListener('click', e=>{
+  const t = e.target;
+  const go = t.closest('[data-go]');
+  if(go){ show(go.dataset.go); return; }
+  const tab = t.closest('#ratioTabs .tab');
+  if(tab){
+    ratio = tab.dataset.r;
+    document.querySelectorAll('#ratioTabs .tab').forEach(x=>x.classList.toggle('on', x===tab));
+    renderCanvas(); renderList(); return;
+  }
+  const sw = t.closest('#syncSw');
+  if(sw){ sync=!sync; sw.classList.toggle('on',sync); return; }
+  const vis = t.closest('[data-vis]');
+  if(vis){
+    const lay = vis.dataset.vis;
+    VIS[ratio][lay] = VIS[ratio][lay]?0:1;
+    dirty = true; renderCanvas(); renderList(); return;
+  }
+  const rs = t.closest('[data-reset]');
+  if(rs){
+    const lay = rs.dataset.reset;
+    const L = DATA[ratio].layers.find(x=>x.layer===lay);
+    VALUES[ratio][lay] = L.orig; VIS[ratio][lay]=1;
+    dirty = true; renderCanvas(); renderList(); return;
+  }
+  const row = t.closest('[data-edit]');
+  if(row){ show('s2'); return; }
+});
+
+function resetAll(){
+  Object.keys(DATA).forEach(r=>DATA[r].layers.forEach(l=>{ if(l.kind==='U'){ VALUES[r][l.layer]=l.orig; VIS[r][l.layer]=1; } }));
+  dirty = true; renderCanvas(); renderList(); toast('已全部恢复为母版原文（未保存）');
+}
+
+/* ─── 保存 ─── */
+const HIST = [
+  {ts:'2026-11-24 11:20', who:'美工A', scope:'1:1', n:1, note:'v4 · 主推款换语气',
+   diff:[['专柜品质-立体有型（可编辑）','专柜品质-立体有型','专柜品质-立裁有型']]},
+  {ts:'2026-11-20 10:12', who:'运维', scope:'3 个比例', n:1, note:'v3 · 迁移导入，写回代码硬编码值',
+   diff:[['EVERY DETAIL DRA（可编辑）','EVERY DETAIL DRAWS / ATTENTION','EVERY STITCH SHOWS / ATTENTION']]},
+  {ts:'2026-11-18 16:40', who:'美工B', scope:'3 个比例', n:2, note:'v2 · 秋款换季文案',
+   diff:[['专柜品质-立体有型（可编辑）','专柜品质 立体剪裁','专柜品质-立体有型'],
+         ['EVERY DETAIL DRA（可编辑）','ATTENTION TO DETAIL','EVERY DETAIL DRAWS / ATTENTION']]},
+  {ts:'2026-11-12 09:05', who:'运维', scope:'3 个比例', n:0, note:'v1 · 首次扫 spec 建清单（未改动）', diff:[]}
+];
+function save(){
+  const bad = [];
+  Object.keys(DATA).forEach(r=>DATA[r].layers.forEach(l=>{
+    if(l.kind==='U' && isOver(l, VALUES[r][l.layer])) bad.push(r+' · '+l.layer.replace('（可编辑）',''));
+  }));
+  if(bad.length && !confirm(`${bad.length} 处超字数（${bad.slice(0,3).join('；')}${bad.length>3?' …':''}）\n出图会压字号，仍要保存吗？`)) return;
+  let n = 0;
+  const diff = [];
+  DATA[ratio].layers.forEach(l=>{
+    if(l.kind!=='U') return;
+    const v = VALUES[ratio][l.layer], o = String(l.orig);
+    if(v!==o){ n++; diff.push([l.layer, o.replace(/\n/g,' / '), v.replace(/\n/g,' / ')]); }
+  });
+  const now = new Date();
+  const ts = '2026-11-24 '+String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');
+  HIST.unshift({ts, who:'美工A', scope: sync?'3 个比例':ratio, n:Math.max(n,1), note:'编辑器保存', diff});
+  renderHist();
+  dirty = false;
+  toast(sync ? `已保存 · ${n} 层改动已同步到 3 个比例，重出即生效` : `已保存 ${ratio} 的 ${n} 层改动，重出即生效`);
+  renderList();
+}
+function renderHist(){
+  document.getElementById('histList').innerHTML = HIST.map(h=>`
+    <div class="row">
+      <div style="display:flex;align-items:center;gap:10px">
+        <b style="font-size:12px">${h.ts}</b>
+        <span class="tag">${h.who}</span>
+        <span class="tag blue">${h.scope}</span>
+        <span style="font-size:11px;color:#8a8f99">${h.n} 层 · ${h.note}</span>
+        <span style="margin-left:auto"><button class="btn sm" onclick="toast('已回滚到 ${h.ts} 之前（演示）')">回滚到此版本前</button></span>
+      </div>
+      <div class="diff">${(h.diff||[]).length
+        ? h.diff.map(d=>`<div>${d[0].replace('（可编辑）','')}：<span class="o">${esc(d[1])}</span> → <span class="n">${esc(d[2])}</span></div>`).join('')
+        : '<div style="color:#8a8f99">仅建立清单，文案与母版一致（无变化）</div>'}</div>
+    </div>`).join('');
+}
+
+/* ─── 总览表 ─── */
+const OV = [
+  {code:'M66', name:'美式复古 / 专柜品质-立体有型', u:2, done:1, st:'部分未配置', impact:23},
+  {code:'M73', name:'柔软舒适 / 直筒休闲', u:4, done:4, st:'已配置', impact:41},
+  {code:'M01', name:'简约百搭 / 英文三行', u:5, done:3, st:'超字数', impact:17},
+  {code:'M10', name:'英伦休闲 / 三行英文装饰', u:3, done:3, st:'已配置', impact:9},
+  {code:'M13', name:'纯棉直筒 / 左右英文说明', u:4, done:2, st:'部分未配置', impact:0},
+  {code:'M35', name:'美式街头 / 双层标题', u:2, done:0, st:'部分未配置', impact:5}
+];
+document.getElementById('ovBody').innerHTML = OV.map(o=>{
+  const color = o.st==='已配置'?'#0a7d33':o.st==='超字数'?'#c0392b':'#b25e00';
+  return `<tr>
+    <td><b class="mono">${o.code}</b></td>
+    <td>${o.name}</td>
+    <td>${o.u} 层</td>
+    <td>${o.done} / ${o.u}</td>
+    <td><span style="color:${color};font-size:12px">●</span> <span style="font-size:12px;color:${color}">${o.st}</span></td>
+    <td class="mono">${o.impact} 单</td>
+    <td><button class="btn sm" data-edit="1" onclick="show('s2')">编辑小字</button></td>
+  </tr>`;
+}).join('');
+
+/* ─── 页面切换 / toast ─── */
+function show(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on', p.id===id));
+  document.querySelectorAll('.nav').forEach(n=>n.classList.toggle('on', n.dataset.go===id));
+  if(id==='s2'){ setTimeout(()=>{ renderCanvas(); renderList(); },0); }
+}
+let tm;
+function toast(s){
+  const el = document.getElementById('toast');
+  el.textContent = s; el.classList.add('on');
+  clearTimeout(tm); tm = setTimeout(()=>el.classList.remove('on'), 2600);
+}
+window.addEventListener('resize', ()=>renderCanvas());
+
+renderCanvas(); renderList(); renderHist();
+</script>
+</body>
+</html>
