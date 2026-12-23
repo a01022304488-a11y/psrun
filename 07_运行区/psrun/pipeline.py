@@ -1296,6 +1296,18 @@ def guess_roles(spec):
             # 末段名字里**没有**任何关键词，只有父组带「配色」→ 改为匹配**完整路径**。
             roles["aux"].append(rec)
     roles["aux"].sort(key=lambda r: (r["bounds"][0], r["bounds"][1]))
+    # 2026-12-23 厅长（M15 怎么有 3 个小图上传框）：M15 三个比例母版里 `小图组件1/小图素材1`
+    # 位于右下火焰组（93_火焰加绒_4）覆盖区、不在任何可见小图边框内 —— 模板图实际只有 2 个小图框
+    # （小图组件3=左、小图组件2=右）。该槽不参与 aux：否则上传格多 1 个、引擎还会把小图2 填进
+    # 看不见的槽（右框错位）。只对 M15 生效，其它模板不动。
+    try:
+        _mb = os.path.splitext(os.path.basename(str(spec.get("master") or "")))[0]
+        _mb = _mb.split("_")[0].strip().upper()
+        if _mb == "M15":
+            roles["aux"] = [r for r in roles["aux"]
+                            if "小图组件1/小图素材1" not in str(r.get("path") or "")]
+    except Exception:  # noqa: BLE001
+        pass
     # 固定小图槽位（AUX_FIXED_SLOTS）：母版自带的固定图，**不参与替换**，也不算槽位数。
     try:
         _bn = os.path.splitext(os.path.basename(str(spec.get("master") or "")))[0]

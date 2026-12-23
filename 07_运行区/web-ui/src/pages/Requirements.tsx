@@ -17,6 +17,8 @@ import TitleSlots from '../components/TitleSlots'
 import MaterialRules, { CopyRules } from '../components/MaterialRules'
 import TplSelect from '../components/TplSelect'
 import SlotEditor, { Slots } from '../components/SlotEditor'
+import ImageSlotsUploader from '../components/ImageSlotsUploader'
+import MaterialZones from '../components/MaterialZones'
 import PathCopy from '../components/PathCopy'
 
 const { Text } = Typography
@@ -544,6 +546,7 @@ export default function Requirements() {
   const wV4Copy = Form.useWatch('copy_v4', ef)
   const wV5 = Form.useWatch('v5tpl', ef)
   const wV5Copy = Form.useWatch('copy_v5', ef)
+  const eColors = Form.useWatch('colors', ef)
   // 2026-11-23：编辑窗口的主图1模板以受控 state 为准。只靠 Form.useWatch 在
   // setFieldsValue 后取不到值，导致「主图文案」提示没模板、火焰组件显示「没有火焰组」。
   // 2026-12-03 修：原来 editTpls.master 优先，它是「打开抽屉时的旧值」→ 改主图1 模板后
@@ -1591,6 +1594,8 @@ export default function Requirements() {
             <div style={{ marginBottom: 14 }}>
               <TitleSlots master={editMaster} copy={eTitle || ''} editable
                 onChange={v => ef.setFieldValue('copy_title', v)} />
+              <ImageSlotsUploader code={editMaster} ratio="1:1" prefix="主图1"
+                mode="edit" need={editing?.need || ''} />
             </div>
           ) : (
             <Alert type="warning" showIcon style={{ marginBottom: 14 }}
@@ -1601,26 +1606,29 @@ export default function Requirements() {
             <Text strong style={{ fontSize: 13 }}>主图2–5（模板 / 文案 / 槽位）</Text>
             <div style={{ marginTop: 8 }}>
               <SlotEditor options={tplOpts} value={editSlots} onChange={setEditSlots} tplError={tplErr} onRetryTpl={loadTpls}
-                follow={editFollow} onFollowChange={setEditFollow} />
+                follow={editFollow} onFollowChange={setEditFollow}
+                uploadMode="edit" need={editing?.need || ''} />
             </div>
           </div>
 
           {/* 2026-11-26 厅长：主图2 空 + 视频图2 要套版时，在这里指定模板（E207） */}
                     <Form.Item label="视频图2模板" name="v2tpl"
-            extra="不勾「视频图2 跟随」时用它：留空 = 默认 M12；选了就用该模板的 3:4">
-            <TplSelect kind="v2" options={tplOpts} width={170} placeholder="留空 = M12（默认）" error={tplErr} onRetry={loadTpls} />
+            extra="不勾「视频图2 跟随」时用它：留空 = 视频图2 默认模板；选了就用该模板的 3:4">
+            <TplSelect kind="v2" options={tplOpts} width={170} placeholder="留空 = 视频图2 默认模板" error={tplErr} onRetry={loadTpls} />
           </Form.Item>
           <Form.Item name="copy_v2" hidden><Input /></Form.Item>
-          {wV2 ? (
-            <div style={{ marginBottom: 14 }}>
-              <TitleSlots master={wV2} copy={wV2Copy || ''} editable label="视频图2文案"
-                preferRatio="3比4"
-                onChange={v => ef.setFieldValue('copy_v2', v)} />
-            </div>
-          ) : (
-            <Alert type="warning" showIcon style={{ marginBottom: 14 }}
-              message="先选「视频图2模板」，才会显示视频图2 的文案输入框与标题槽位预览" />
-          )}
+          <div style={{ marginBottom: 14 }}>
+            {!wV2 && (
+              <Alert type="info" showIcon style={{ marginBottom: 6 }}
+                message="不选模板 = 视频图2 默认模板（视频图2默认模板.psd，大图 + 1 个圆形小图）；下方文案照常登记" />
+            )}
+            {/* 2026-12-23 厅长：视频图2 用默认模板时也要有登记文案的文案框 */}
+            <TitleSlots master={wV2 || '视频图2默认模板'} copy={wV2Copy || ''} editable label="视频图2文案"
+              preferRatio="3比4"
+              onChange={v => ef.setFieldValue('copy_v2', v)} />
+            <ImageSlotsUploader code={wV2 || '视频图2默认模板'} ratio="3:4" prefix="视频图2"
+              mode="edit" need={editing?.need || ''} />
+          </div>
 
           <Form.Item label="视频图3模板" name="v3tpl"
             extra="和视频图2 一样选母版（M01/M02/M03 是视频图3 的固定卡片，不在这里）；留空且不勾跟随 → 自动兜底 M03">
@@ -1628,16 +1636,19 @@ export default function Requirements() {
               width={220} placeholder="留空 = 兜底 M03" />
           </Form.Item>
           <Form.Item name="copy_v3" hidden><Input /></Form.Item>
-          {wV3 && !V3_CARDS.includes(wV3) ? (
-            <div style={{ marginBottom: 14 }}>
+          <div style={{ marginBottom: 14 }}>
+            {wV3 && !V3_CARDS.includes(wV3) && (
               <TitleSlots master={wV3} copy={wV3Copy || ''} editable label="视频图3文案"
                 preferRatio="3比4"
                 onChange={v => ef.setFieldValue('copy_v3', v)} />
-            </div>
-          ) : wV3 ? (
-            <Alert type="info" showIcon style={{ marginBottom: 14 }}
-              message={`视频图3 用卡片模板 ${wV3}：文案固定，不用填`} />
-          ) : null}
+            )}
+            {wV3 && V3_CARDS.includes(wV3) && (
+              <Alert type="info" showIcon style={{ marginBottom: 6 }}
+                message={`视频图3 用卡片模板 ${wV3}：文案固定，不用填`} />
+            )}
+            <ImageSlotsUploader code={wV3 && !V3_CARDS.includes(wV3) ? wV3 : ''} ratio="3:4" prefix="视频图3"
+              mode="edit" need={editing?.need || ''} />
+          </div>
 
           <Form.Item label="视频图4模板" name="v4tpl"
             extra="所有模板都能选；留空且不勾跟随 → 按颜色数拼图（兜底）">
@@ -1649,6 +1660,8 @@ export default function Requirements() {
               <TitleSlots master={wV4} copy={wV4Copy || ''} editable label="视频图4文案"
                 preferRatio="3比4"
                 onChange={v => ef.setFieldValue('copy_v4', v)} />
+              <ImageSlotsUploader code={wV4} ratio="3:4" prefix="视频图4"
+                mode="edit" need={editing?.need || ''} />
             </div>
           ) : null}
 
@@ -1662,8 +1675,18 @@ export default function Requirements() {
               <TitleSlots master={wV5} copy={wV5Copy || ''} editable label="视频图5文案"
                 preferRatio="3比4"
                 onChange={v => ef.setFieldValue('copy_v5', v)} />
+              <ImageSlotsUploader code={wV5} ratio="3:4" prefix="视频图5"
+                mode="edit" need={editing?.need || ''} />
             </div>
           ) : null}
+          {/* 2026-12-23 厅长：视频图5 细节图上传格放在「视频图5模板」正下方；
+              选了模板 → 换成模板的「大图 + 小图」上传框（上方 ImageSlotsUploader），4 张细节格隐藏 */}
+          {!wV5 && (
+            <div style={{ margin: '-6px 0 14px' }}>
+              <MaterialZones part="video5" mode="edit" need={editing?.need || ''}
+                colors={Array.isArray(eColors) ? eColors : []} />
+            </div>
+          )}
 
 
 
@@ -1690,6 +1713,12 @@ export default function Requirements() {
             extra="按「SKU模板」目录的数字编号显示（1–5 套，5 = 默认），点开选、悬停看大图。选「否」= 不出加绒图">
             <SkuFlameSelect />
           </Form.Item>
+
+          <div style={{ margin: '4px 0 14px' }}>
+            <Text strong style={{ fontSize: 13 }}>素材上传（按类别一一对应）</Text>
+            <MaterialZones part="rest" mode="edit" need={editing?.need || ''}
+              colors={Array.isArray(eColors) ? eColors : []} />
+          </div>
 
           <Form.Item label="素材路径" name="src"
             extra="G:/3.PS模板/AI模板/输入/<档口>/<款号>">

@@ -2,6 +2,7 @@ import React, { useState } from 'react'
 import { Space, Input, Typography, Tag, Checkbox, Tooltip } from 'antd'
 import TplSelect from './TplSelect'
 import TitleSlots from './TitleSlots'
+import ImageSlotsUploader, { NewUploadMap } from './ImageSlotsUploader'
 import { TemplateSlots } from '../api'
 
 const { Text } = Typography
@@ -20,7 +21,7 @@ const EMPTY: SlotVal = { tpl: '', title: '', sub: '' }
  * 只有勾了才用该主图的模板出视频图N；不勾则视频图N 用自己选的模板或默认模板。
  */
 export default function SlotEditor({ value, onChange, options, follow, onFollowChange,
-  tplError, onRetryTpl }: {
+  tplError, onRetryTpl, uploadMode, need, uploads, onUploadsChange }: {
   value?: Slots
   onChange?: (v: Slots) => void
   options: { value: string; label: string }[]
@@ -29,6 +30,11 @@ export default function SlotEditor({ value, onChange, options, follow, onFollowC
   onRetryTpl?: () => void
   follow?: number[]
   onFollowChange?: (v: number[]) => void
+  /** 2026-12-23：小图上传框（新建走 staging / 编辑直接落素材目录） */
+  uploadMode?: 'new' | 'edit'
+  need?: string
+  uploads?: NewUploadMap
+  onUploadsChange?: (v: NewUploadMap) => void
 }) {
   const slots = value || {}
   const fset = new Set(follow || [])
@@ -90,11 +96,12 @@ export default function SlotEditor({ value, onChange, options, follow, onFollowC
                 </Checkbox>
               </Tooltip>
             </Space>
-            {s.tpl && (
-              <div data-slot-preview={i} style={{ marginTop: 6, paddingLeft: 54 }}>
-                <TitleSlots master={s.tpl} copy={s.title} onData={d => onSlotsLoaded(i, d)} />
-              </div>
-            )}
+            {/* 2026-12-23 厅长：不选模板（原图直出 / 默认模板）也要有「主图N 大图」上传格 */}
+            <div data-slot-preview={i} style={{ marginTop: 6, paddingLeft: 54 }}>
+              {s.tpl && <TitleSlots master={s.tpl} copy={s.title} onData={d => onSlotsLoaded(i, d)} />}
+              <ImageSlotsUploader code={s.tpl} ratio="1:1" prefix={`主图${i}`}
+                mode={uploadMode || 'new'} need={need} uploads={uploads} onUploadsChange={onUploadsChange} />
+            </div>
           </div>
         )
       })}

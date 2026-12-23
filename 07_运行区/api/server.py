@@ -2697,6 +2697,451 @@ def stats_workload(request: Request, date_from: str = "", date_to: str = "",
     }
 
 
+# ─────────── 小图上传框功能（2026-12-23 厅长，需求文档：小图上传框功能）───────────
+MAT_IMAGE_EXTS = (".jpg", ".jpeg", ".jpe", ".jfif", ".png", ".webp", ".tif", ".tiff", ".bmp", ".gif")
+MAT_JUNK_NAMES = {"thumbs.db", "desktop.ini", ".ds_store"}
+_MAT_TMP_ROOT = appconfig.path("paths.tmp_root", "D:/psrun_work")
+MAT_STAGING = os.path.join(_MAT_TMP_ROOT, "material_staging")
+MAT_TRASH = os.path.join(_MAT_TMP_ROOT, "material_trash")
+# 2026-12-23 厅长：每个模板的大图 + 小图上传格都要「一一对应」，不能串素材；
+# 另有分类素材：视频图5 细节图 / SKU 颜色图 / 白底 / 透明 / 详情页图片。
+
+
+def _mat_ext(name):
+    return os.path.splitext(str(name or ""))[1].lower()
+
+
+def _mat_is_image_name(name):
+    base = os.path.basename(str(name or ""))
+    if not base or base.startswith(".") or base.lower() in MAT_JUNK_NAMES:
+        return False
+    return _mat_ext(base) in MAT_IMAGE_EXTS
+
+
+def _mat_slot_filename(slot_key, ext):
+    """图位键 → 落盘相对文件名。与引擎取素材口径一一对齐：
+      主图N:main → 主图N.ext；视频图N:main → 视频图N.ext（N=2..5）
+      主图N:K / 视频图N:K → 主图N-小图 (K).ext / 视频图N-小图 (K).ext
+      视频图5细节:K → 视频图5 (K).ext（四宫格细节图）
+      SKU:<颜色> → <颜色>.ext（SKU 按颜色，常规/加绒共用）
+      白底:main → 白底.ext；透明:main → 透明.ext
+      详情页:K → 详情页/详情图 (K).ext
+    """
+    s = str(slot_key or "").strip()
+    ext = str(ext or "").lower()
+    m = re.match(r"^(主图[1-5]|视频图[2-5]):(main|[1-9]\d?)$", s)
+    if m:
+        if m.group(2) == "main":
+            return "%s%s" % (m.group(1), ext)
+        return "%s-小图 (%d)%s" % (m.group(1), int(m.group(2)), ext)
+    m = re.match(r"^视频图5细节:([1-9]\d?)$", s)
+    if m:
+        return "视频图5 (%d)%s" % (int(m.group(1)), ext)
+    m = re.match(r"^SKU:(.+)$", s)
+    if m:
+        name = re.sub(r'[\\/:*?"<>|]', "", m.group(1)).strip()
+        if not name:
+            raise HTTPException(400, "SKU 颜色为空")
+        return "%s%s" % (name, ext)
+    m = re.match(r"^(白底|透明):main$", s)
+    if m:
+        return "%s%s" % (m.group(1), ext)
+    m = re.match(r"^详情页:([1-9]\d*)$", s)
+    if m:
+        # 2026-12-23 厅长：详情页素材放 790 子目录（上架详情页 790 宽）
+        return "790/详情图 (%d)%s" % (int(m.group(1)), ext)
+    raise HTTPException(400, "素材图位不合法：%s" % slot_key)
+
+
+def _mat_norm(name):
+    """与 suite.norm 同口径：去扩展名、去空格与 _-（）()[]【】"""
+    s = os.path.splitext(os.path.basename(str(name or "")))[0]
+    return re.sub(r"[\s_\-（）()\[\]【】]", "", s)
+
+
+def _mat_color_key(name):
+    """与 suite.color_key 同口径：归一后去尾部序号与「色」"""
+    s = re.sub(r"\d+$", "", _mat_norm(name))
+    return s[:-1] if s.endswith("色") else s
+
+
+def _mat_slot_of(fn):
+    """素材文件名 → (prefix, kind, index)。kind='main'/'aux'/'detail'；认不出返回 None。
+
+    兼容旧素材写法：`主图 (1).JPG` → (主图1, main, 0)、`主图 (1)-小图1.jpg` → (主图1, aux, 1)、
+    `视频图5 (1).jpg` → (视频图5, detail, 1)、`白底.jpg` → (白底, main, 0)、`透明.png` → (透明, main, 0)。
+    """
+    n = _mat_norm(fn)
+    m = re.match(r"^主图0?([1-5])$", n)
+    if m:
+        return "主图" + m.group(1), "main", 0
+    m = re.match(r"^视频图0?([2-5])$", n)
+    if m:
+        return "视频图" + m.group(1), "main", 0
+    m = re.match(r"^主图0?([1-5])小图(\d+)$", n)
+    if m:
+        return "主图" + m.group(1), "aux", int(m.group(2))
+    m = re.match(r"^视频图0?([2-5])小图(\d+)$", n)
+    if m:
+        return "视频图" + m.group(1), "aux", int(m.group(2))
+    m = re.match(r"^视频图0?5(\d+)$", n)
+    if m:
+        return "视频图5", "detail", int(m.group(1))
+    if n == "白底":
+        return "白底", "main", 0
+    if n == "透明":
+        return "透明", "main", 0
+    return None
+
+
+def _mat_trash_move(mdir, need, fn):
+    tdir = os.path.join(MAT_TRASH, str(need or "_"))
+    os.makedirs(tdir, exist_ok=True)
+    dst = os.path.join(tdir, time.strftime("%Y%m%d-%H%M%S") + "_" + fn)
+    if os.path.exists(dst):
+        dst = dst + "_" + uuid.uuid4().hex[:4]
+    shutil.move(os.path.join(mdir, fn), dst)
+
+
+def _mat_retire_same(mdir, need, keep_basename, slot_key):
+    """同一图位只保留一张：同归一名旧素材移到 material_trash，防引擎 pair_* 命中多张串素材。"""
+    moved = []
+    try:
+        names = list(os.listdir(mdir))
+    except OSError:
+        return moved
+    if str(slot_key or "").startswith("SKU:"):
+        # SKU 颜色素材：清理同色基色的旧图（不动带「加绒」的）
+        kc = _mat_color_key(keep_basename)
+        for fn in names:
+            if fn == keep_basename or not _mat_is_image_name(fn):
+                continue
+            if "加绒" in _mat_norm(fn) or _mat_slot_of(fn):
+                continue
+            if _mat_color_key(fn) != kc:
+                continue
+            try:
+                _mat_trash_move(mdir, need, fn)
+                moved.append(fn)
+            except Exception:  # noqa: BLE001
+                pass
+        return moved
+    if str(slot_key or "").startswith("详情页:"):
+        return moved
+    want = _mat_slot_of(keep_basename)
+    if not want:
+        return moved
+    for fn in names:
+        if fn == keep_basename or not _mat_is_image_name(fn):
+            continue
+        if _mat_slot_of(fn) != want:
+            continue
+        try:
+            _mat_trash_move(mdir, need, fn)
+            moved.append(fn)
+        except Exception:  # noqa: BLE001
+            pass
+    return moved
+
+
+def _mat_dir_of(r, create=False):
+    """需求素材目录：登记了 src 用它；没登记就按 输入/<档口>/<款号> 默认，
+    已存在且非空时自动加 -1、-2…（需求文档 §五）。"""
+    src = str((r or {}).get("src") or "").strip()
+    if not src:
+        base = os.path.join(os.path.dirname(OUT_ROOT), "输入")
+        style = str(r.get("style") or "").strip()
+        store = str(r.get("store") or "").strip()
+        cand = os.path.join(base, store, style)
+        n = 1
+        try:
+            while os.path.isdir(cand) and any(not x.startswith(".") for x in os.listdir(cand)):
+                cand = os.path.join(base, store, "%s-%d" % (style, n))
+                n += 1
+        except OSError:
+            pass
+        src = cand
+    src = src.replace("\\", "/")
+    if create:
+        os.makedirs(src, exist_ok=True)
+    return src
+
+
+def _mat_resolve(mdir, path):
+    """path 可以是绝对路径或相对素材目录的文件名；必须落在素材目录内。"""
+    p = str(path or "").strip()
+    if not p:
+        return ""
+    if not os.path.isabs(p):
+        rel = p.replace("\\", "/").lstrip("/")
+        p = os.path.join(mdir, *rel.split("/"))
+    rp = os.path.realpath(p)
+    root = os.path.realpath(mdir)
+    if not (rp == root or rp.startswith(root + os.sep)):
+        return ""
+    return rp
+
+
+def _mat_url(need, path):
+    return "/api/requirements/%s/material?path=%s" % (
+        urllib.parse.quote(str(need), safe=""),
+        urllib.parse.quote(str(path).replace("\\", "/"), safe=""))
+
+
+def _mat_key_info(slot_key):
+    """图位键 → (prefix, kind, index)。认不出返回 None。"""
+    s = str(slot_key or "").strip()
+    m = re.match(r"^(主图[1-5]|视频图[2-5]):(main|[1-9]\d?)$", s)
+    if m:
+        return m.group(1), ("main" if m.group(2) == "main" else "aux"), \
+            (0 if m.group(2) == "main" else int(m.group(2)))
+    m = re.match(r"^视频图5细节:([1-9]\d?)$", s)
+    if m:
+        return "视频图5", "detail", int(m.group(1))
+    m = re.match(r"^SKU:(.+)$", s)
+    if m:
+        return "SKU", "sku", 0
+    m = re.match(r"^(白底|透明):main$", s)
+    if m:
+        return m.group(1), "main", 0
+    m = re.match(r"^详情页:([1-9]\d*)$", s)
+    if m:
+        return "详情页", "detail", int(m.group(1))
+    return None
+
+
+def _mat_nat_key(s):
+    return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", str(s or ""))]
+
+
+def _apply_uploads(req, uploads):
+    """新建需求时把 staging 的大图 / 小图 / 分类素材按图位重命名搬进素材目录（同一图位旧素材移回收）。"""
+    results, errors = [], []
+    if not isinstance(uploads, dict) or not uploads:
+        return results, errors
+    need = str(req.get("need") or "")
+    mdir = _mat_dir_of(req, create=True)
+    for slot_key, token in uploads.items():
+        try:
+            if not _mat_key_info(slot_key):
+                raise ValueError("素材图位不合法")
+            token = os.path.basename(str(token or ""))
+            sp = os.path.join(MAT_STAGING, token)
+            if not token or not os.path.isfile(sp):
+                raise ValueError("临时文件已失效，请重新上传")
+            fname = _mat_slot_filename(slot_key, _mat_ext(token))
+            dest = os.path.join(mdir, fname)
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            tmp = dest + ".tmp"
+            shutil.copy2(sp, tmp)
+            os.replace(tmp, dest)
+            try:
+                os.remove(sp)
+            except OSError:
+                pass
+            _mat_retire_same(mdir, need, os.path.basename(fname), slot_key)
+            prefix, kind, idx = _mat_key_info(slot_key)
+            results.append({"slot": slot_key, "name": fname, "prefix": prefix, "kind": kind,
+                            "index": idx, "path": dest.replace("\\", "/")})
+        except Exception as exc:  # noqa: BLE001
+            errors.append({"slot": str(slot_key), "error": str(exc)[:160]})
+    if results and not str(req.get("src") or "").strip():
+        try:
+            db.update_requirement(need, {"src": mdir}, actor="system")
+        except Exception:  # noqa: BLE001
+            pass
+    return results, errors
+
+
+@app.get("/api/templates/{code}/image_slots")
+def template_image_slots(code: str, ratio: str = "1:1"):
+    """模板的小图槽位数量（前端据此生成小图上传格）。ratio: 1:1 / 3:4 / 2:3"""
+    code = re.sub(r"[\[\]'\" ]", "", str(code or "")).strip()
+    if not code:
+        raise HTTPException(400, "模板编号为空")
+    rk = str(ratio or "1:1").strip()
+    suf = {"1:1": "", "1比1": "", "3:4": "_3比4", "3比4": "_3比4",
+           "2:3": "_2比3", "2比3": "_2比3"}.get(rk)
+    if suf is None:
+        raise HTTPException(400, "ratio 只支持 1:1 / 3:4 / 2:3")
+    # 2026-12-23 厅长：视频图2 不选模板时的默认模板是 视频图2/视频图2默认模板.psd
+    # （minimal TPL v2_pants_default：大图整幅 cover + 1 个圆形小图槽）→ spec 名固定，不加比例后缀
+    master = code if code == "视频图2默认模板" else (code + suf)
+    sp = os.path.join(PSRUN, "specs", "%s.json" % master)
+    exists = os.path.exists(sp)
+    count = 0
+    if exists:
+        try:
+            spec = json.load(open(sp, encoding="utf-8", errors="replace"))
+            try:
+                import pipeline as _pl
+                count = len(_pl.guess_roles(spec).get("aux") or [])
+            except Exception:  # noqa: BLE001
+                count = sum(1 for o in spec.get("smart_objects") or []
+                            if o.get("visible", True) and o.get("soCanvas")
+                            and any(k in str(o.get("path") or "")
+                                    for k in ("配色", "小图", "细节", "辅助图", "圆图", "特写")))
+        except Exception:  # noqa: BLE001
+            count = 0
+    # 大图格：每个图位对应一张主素材（主图N / 视频图N）。SS 拼图模板按颜色取 SKU，不读单张大图。
+    has_main = bool(exists) and not re.match(r"^SS\d", code, re.I)
+    slots = ([{"index": 0, "kind": "main", "label": "大图"}] if has_main else []) + \
+            [{"index": i, "kind": "aux", "label": "小图%d" % i} for i in range(1, count + 1)]
+    return {"code": code, "ratio": rk, "master": master, "exists": exists, "count": count,
+            "main": has_main, "slots": slots}
+
+
+@app.post("/api/staging/upload")
+async def staging_upload(files: list[UploadFile] = File(...)):
+    """新建流程：先把小图传到临时区（staging），创建需求时再按图位重命名搬入素材目录。"""
+    os.makedirs(MAT_STAGING, exist_ok=True)
+    items, skipped = [], []
+    for f in files or []:
+        name = os.path.basename(str(f.filename or ""))
+        if not _mat_is_image_name(name):
+            skipped.append({"name": name or "(未命名)", "reason": "不是支持的图片或系统垃圾文件"})
+            continue
+        try:
+            data = await f.read()
+        except Exception as exc:  # noqa: BLE001
+            skipped.append({"name": name, "reason": "读取失败：%s" % str(exc)[:80]})
+            continue
+        if len(data) > 60 * 1024 * 1024:
+            skipped.append({"name": name, "reason": "文件超过 60MB"})
+            continue
+        ext = _mat_ext(name)
+        token = uuid.uuid4().hex + ext
+        with open(os.path.join(MAT_STAGING, token), "wb") as fh:
+            fh.write(data)
+        items.append({"token": token, "name": name, "ext": ext, "size": len(data)})
+    return {"ok": True, "items": items, "skipped": skipped}
+
+
+@app.get("/api/requirements/{need}/materials")
+def requirement_materials(need: str):
+    """编辑流程：列出素材目录里的大图/小图/分类素材，按文件名反推图位（一一对应）。
+    大图：主图N.ext → 主图N:main；小图：主图N-小图 (K).ext → 主图N:K；
+    视频图5 (K).ext → 视频图5细节:K；白底/透明 → 白底:main/透明:main；
+    颜色图 → SKU:<颜色>；详情页/详情图 (K).ext → 详情页:K。"""
+    r = db.get_requirement(need)
+    if not r:
+        raise HTTPException(404, "需求不存在：%s" % need)
+    mdir = _mat_dir_of(r, create=False)
+    slots, others = {}, []
+
+    def _add(fn, fp, prefix, kind, idx, key):
+        item = {"slot": key, "kind": kind, "index": idx, "prefix": prefix, "name": fn,
+                "path": fp.replace("\\", "/"), "size": os.path.getsize(fp),
+                "url": _mat_url(need, fp)}
+        prev = slots.get(key)
+        # 同槽多张（旧式 + 规范名并存）：规范名优先显示
+        if prev is None or (kind == "aux" and fn.startswith(prefix + "-小图 (")):
+            slots[key] = item
+
+    if os.path.isdir(mdir):
+        for fn in sorted(os.listdir(mdir)):
+            fp = os.path.join(mdir, fn)
+            if not os.path.isfile(fp) or not _mat_is_image_name(fn):
+                continue
+            got = _mat_slot_of(fn)
+            if got:
+                prefix, kind, idx = got
+                if kind == "detail":
+                    key = "%s细节:%d" % (prefix, idx)
+                elif kind == "main":
+                    key = "%s:main" % prefix
+                else:
+                    key = "%s:%d" % (prefix, idx)
+                _add(fn, fp, prefix, kind, idx, key)
+                continue
+            n = _mat_norm(fn)
+            if not re.match(r"^(主图|视频图|白底|透明|详情)", n):
+                # 颜色图（SKU 素材）：每个颜色一张，常规/加绒共用
+                stem = os.path.splitext(fn)[0]
+                _add(fn, fp, "SKU", "sku", 0, "SKU:%s" % stem)
+                continue
+            others.append({"name": fn, "path": fp.replace("\\", "/"),
+                           "url": _mat_url(need, fp)})
+    # 详情页素材目录：790（新口径）；兼容早期 详情页/
+    _dk = 0
+    for _dname in ("790", "详情页"):
+        dd = os.path.join(mdir, _dname)
+        if not os.path.isdir(dd):
+            continue
+        dfs = [x for x in os.listdir(dd) if _mat_is_image_name(x) and os.path.isfile(os.path.join(dd, x))]
+        for fn in sorted(dfs, key=_mat_nat_key):
+            _dk += 1
+            _add(fn, os.path.join(dd, fn), "详情页", "detail", _dk, "详情页:%d" % _dk)
+    return {"need": need, "src": mdir, "dir_exists": os.path.isdir(mdir),
+            "slots": slots, "files": list(slots.values()) + others}
+
+
+@app.get("/api/requirements/{need}/material")
+def requirement_material_file(need: str, path: str = Query(...)):
+    """读取需求素材文件（小图预览 / 缩略图）。"""
+    r = db.get_requirement(need)
+    if not r:
+        raise HTTPException(404, "需求不存在：%s" % need)
+    mdir = _mat_dir_of(r, create=False)
+    fp = _mat_resolve(mdir, path)
+    if not fp or not os.path.isfile(fp):
+        raise HTTPException(404, "素材文件不存在")
+    return FileResponse(fp)
+
+
+@app.post("/api/requirements/{need}/material")
+async def requirement_material_upload(need: str, slot: str = Query(...), file: UploadFile = File(...)):
+    """编辑流程：按图位直接写入素材目录（同名覆盖）。slot 例：主图1:main / 主图1:1 / 视频图2:main"""
+    r = db.get_requirement(need)
+    if not r:
+        raise HTTPException(404, "需求不存在：%s" % need)
+    name = os.path.basename(str(file.filename or ""))
+    if not _mat_is_image_name(name):
+        raise HTTPException(400, "只支持图片文件（jpg/png/webp/tif/bmp/gif）")
+    try:
+        fname = _mat_slot_filename(slot, _mat_ext(name))
+    except HTTPException:
+        raise
+    data = await file.read()
+    if len(data) > 60 * 1024 * 1024:
+        raise HTTPException(400, "文件超过 60MB")
+    mdir = _mat_dir_of(r, create=True)
+    dest = os.path.join(mdir, fname)
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    tmp = dest + ".tmp"
+    with open(tmp, "wb") as fh:
+        fh.write(data)
+    os.replace(tmp, dest)
+    _mat_retire_same(mdir, need, os.path.basename(fname), slot)
+    if not str(r.get("src") or "").strip():
+        try:
+            db.update_requirement(need, {"src": mdir}, actor="system")
+        except Exception:  # noqa: BLE001
+            pass
+    prefix, kind, idx = _mat_key_info(slot) or (str(slot).split(":")[0], "aux", 0)
+    return {"ok": True, "item": {"slot": slot, "name": fname, "prefix": prefix,
+                                 "kind": kind, "index": idx,
+                                 "path": dest.replace("\\", "/"), "size": len(data),
+                                 "url": _mat_url(need, dest)}}
+
+
+@app.delete("/api/requirements/{need}/material")
+def requirement_material_delete(need: str, path: str = Query(...)):
+    """编辑流程：移除素材 = 移到回收目录 material_trash/<need>/，不物理删除。"""
+    r = db.get_requirement(need)
+    if not r:
+        raise HTTPException(404, "需求不存在：%s" % need)
+    mdir = _mat_dir_of(r, create=False)
+    fp = _mat_resolve(mdir, path)
+    if not fp or not os.path.isfile(fp):
+        raise HTTPException(404, "素材文件不存在")
+    tdir = os.path.join(MAT_TRASH, str(need))
+    os.makedirs(tdir, exist_ok=True)
+    dest = os.path.join(tdir, time.strftime("%Y%m%d-%H%M%S") + "_" + os.path.basename(fp))
+    shutil.move(fp, dest)
+    return {"ok": True, "trash": dest.replace("\\", "/")}
+
+
 @app.get("/api/requirements/{need}")
 def requirement_get(need: str):
     r = db.get_requirement(need)
@@ -2714,10 +3159,16 @@ def requirements_create(request: Request, payload: dict = Body(...),
     _who = (_u.get("display_name") or _u.get("username") or "").strip()
     payload = dict(payload or {})
     payload["owner_id"] = str(_u.get("id") or "")
+    _uploads = payload.pop("uploads", None)
     try:
         r = db.create_requirement(payload, actor=_who or _actor(actor))
     except ValueError as exc:
         raise HTTPException(400, str(exc))
+    if isinstance(_uploads, dict) and _uploads:
+        _uploaded, _uerr = _apply_uploads(r, _uploads)
+        r = dict(r)
+        r["uploaded"] = _uploaded
+        r["upload_errors"] = _uerr
     return r
 
 
@@ -6838,7 +7289,10 @@ def template_slots(code: str, kind: str = ""):
                 "has_sell": False, "sell_layers": [], "no_title": True}
     ratios = []
     sell_layers = []
-    for ratio, master in (("1比1", code), ("3比4", code + "_3比4"), ("2比3", code + "_2比3")):
+    # 2026-12-23 厅长：视频图2 默认模板（非 M 编号）只有它自己的一个 spec，不加比例后缀
+    _pairs = ([("3比4", code)] if code == "视频图2默认模板"
+              else [("1比1", code), ("3比4", code + "_3比4"), ("2比3", code + "_2比3")])
+    for ratio, master in _pairs:
         sp = os.path.join(PSRUN, "specs", "%s.json" % master)
         if not os.path.exists(sp):
             continue

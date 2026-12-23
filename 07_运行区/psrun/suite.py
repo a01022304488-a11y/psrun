@@ -639,11 +639,18 @@ def pair_main(files, colors=None):
     # 原来这里拿**原始文件名**匹配 `主图0?1[-－]?小图` → 空格/括号挡掉 → 认不出小图素材，
     # 退回用「主图2/3」顶进小图槽位（用户：用错小图素材）。改用 norm() 归一后匹配，
     # 「主图1-小图 (1)」「主图 (1)-小图」「主图1小图」三种写法都认；视频图2-小图 不受影响。
+    # 2026-12-23（小图上传框）：只认「主图1-小图」这一组（主图2-小图…不能被卷进主图1），
+    # 兼容旧写法「主图 (1)-小图」→ norm 后都是 主图1小图…
     subs = sorted((f for f in rest
-                   if re.search(r"主图\d*小图", norm(f))),
+                   if re.search(r"^主图0?1小图", norm(f))),
                   key=natural_key)
     if subs:
         out["主图1-小图"] = subs
+    subs2 = sorted((f for f in rest
+                    if re.search(r"^主图0?2小图", norm(f))),
+                   key=natural_key)
+    if subs2:
+        out["主图2-小图"] = subs2
 
     # 3) 显式「主图N」
     # 2026-12-05 厅长：主图N 还允许**一组**多张素材（`主图4 (1).jpg` / `主图4 (2).jpg` …），
@@ -785,13 +792,14 @@ def pair_video(files):
         if len(hit) == 1:
             out["视频图%d" % i] = hit[0]
 
-    # 视频图2 模板的小图槽位素材（有就有、没有就没有，同主图1-小图，E21）
-    subs = sorted((f for f in files
-                   if re.search(r"视频图?0?2[-－]?小图",
-                                os.path.splitext(os.path.basename(f))[0])),
-                  key=natural_key)
-    if subs:
-        out["视频图2-小图"] = subs
+    # 视频图N 模板的小图槽位素材（2026-12-23 小图上传框：视频图2–5 都按 视频图N-小图 (K) 认）
+    for _vi in (2, 3, 4, 5):
+        subs = sorted((f for f in files
+                       if re.search(r"视频图?0?%d[-－]?小图" % _vi,
+                                    os.path.splitext(os.path.basename(f))[0])),
+                      key=natural_key)
+        if subs:
+            out["视频图%d-小图" % _vi] = subs
 
     for i in (4, 5):
         cells = []
@@ -808,6 +816,17 @@ def pair_video(files):
                 cells.append(sorted(hit)[0])
         if cells:
             out["视频图%d" % i] = cells
+    # 2026-12-23 厅长（视频图上传框一一对应）：视频图4/5 模板的「大图」上传 → `视频图4.ext` / `视频图5.ext`。
+    # 视频图4 单张直接作 vv["视频图4"]（自选模板/跟随主图4 的单张路线）；
+    # 视频图5 单张单独记 `视频图5-大图`（不跟 4 格细节 cells 混，cells 仍是四宫格用）。
+    for i in (4, 5):
+        hit = [f for f in files if re.search(r"视频图?0?%d$" % i, norm(f))]
+        if hit:
+            _one = sorted(hit)[0]
+            if i == 4:
+                out["视频图4"] = _one
+            else:
+                out["视频图5-大图"] = _one
     return out, warn
 
 
@@ -1921,6 +1940,12 @@ def aux_job(master, aux_paths, style):
 
 
 FIXED_AUX_NAMES = ("棉花",)
+
+# 2026-12-23 厅长（1000321 · Q8 0578 · M12）：主图1 素材 1440×1920（3:4）套 1:1 画布，
+# shift_extend 是**按宽 cover** 放大 1.33× → 上下各裁 200px（用户：素材扩大了）。
+# 指定需求的主图1 改走 pad_lr：**按高撑满画布（上下对齐）+ 左右边缘列延展补背景**，
+# 不放大、不裁切、不位移。
+NEED_PAD_LR_M1 = {"1000321"}
 
 
 
@@ -6956,6 +6981,7 @@ def make_pipeline_steps(plan, paths, only=None):
     # 2026-10-22 用户规定：左右移动多少像素一律按「绿线」（中段裤腿左右缘）算。
     # 主图1 不再用写死的 MASTER_SHIFT 常量；间隙 pad 按画布宽等比换算（750 基准 → 1200 画布 ×1.6）。
     _pad1 = v2_pad_for(ms) * (_cw / 750.0)
+    _m1_pad_lr = str(plan.get("need") or "") in NEED_PAD_LR_M1
     if str(ms).upper() in ("M61", "M86"):
         # 2026-12-15 厅长（1000202）：M61 主图1 = **上下对齐（按高撑满）+ 右侧补背景（靠左）**。
         # 素材 800×1200 竖图 → 按高 1200 得 800 宽 → 贴左占 0–800，右侧 400 用边缘列延展；
@@ -6998,6 +7024,10 @@ def make_pipeline_steps(plan, paths, only=None):
             m1_shift, m1_fill = _m1val, ("stretch" if _m1val >= 0 else "stretch_blur")
         else:
             m1_shift, m1_fill = 0, "mirror"
+        if _m1_pad_lr:
+            # 上下对齐 + 左右补背景：不放大、不位移（居中，左右用边缘列延展补）
+            m1_shift, m1_fill = 0, "stretch"
+            print("   主图1 指定 pad_lr（上下对齐 + 左右补背景）：位移 0")
         print("   主图1 按绿线算位移 %+d（版式最左 %.0f / 画布 %d / pad %.0f）"
               % (m1_shift, v2_bounds_left(ms, _cw)[0], _cw, _pad1))
     # 2026-12-21 厅长（1000279）：M78 新版母版带「绒毛-替换图片」窗口 → 主图1 填绒毛库图
@@ -7035,7 +7065,9 @@ def make_pipeline_steps(plan, paths, only=None):
                                     # 2026-12-11 厅长（1000157）：**空模板（M69）主图1** 走「上下贴边、
                                     # 左右补背景」—— 竖长素材按高撑满、左右用边缘列延展补，
                                     # 不放大不变形。非空模板仍用 shift_extend（位移补背景）。
-                                    "fit": ("pad_lr" if is_center_only(ms) else
+                                    # 2026-12-23 厅长（1000321）：NEED_PAD_LR_M1 里的需求主图1 也走
+                                    # pad_lr（上下对齐 + 左右补背景），不按宽 cover 放大。
+                                    "fit": ("pad_lr" if (is_center_only(ms) or _m1_pad_lr) else
                                             ("shift_extend" if (not is_flat_lay(src1)
                                                                and not _has_alpha(src1)) else None))},
                                    **hero_fit)),
@@ -7256,6 +7288,15 @@ def make_pipeline_steps(plan, paths, only=None):
             #（没有主商品 SO，整幅只有普通图层 `背景` → 主图素材整幅 cover + hide 原背景层；
             #  圆形小图槽放需求里的「小图」）。上衣不受影响（上衣走上面的 _V2_TOP_TPL）。
             _v2subs = v.get("视频图2-小图") or []
+            if not _v2subs:
+                try:
+                    _vd = os.path.dirname(v["视频图2"])
+                    _v2subs = sorted(
+                        [os.path.join(_vd, x) for x in os.listdir(_vd)
+                         if re.search(r"主图0?2[-－]?小图", os.path.splitext(x)[0])],
+                        key=natural_key)
+                except Exception:  # noqa: BLE001
+                    _v2subs = []
             # 主图素材先 cover 缩到画布尺寸再入册 —— 直接置入原图（3000×3000）会让
             # PSD 超过 2GB 存不下来（1000105 实测）。
             _v2bg = v["视频图2"]
@@ -8279,7 +8320,10 @@ def video_follow_step(plan, slot, master, src, out, t1, t2, sell):
                        if re.search(r"视频图0?%d[-－]?小图" % slot, s)], key=natural_key)
         _alt = sorted([f for f, s in zip(os.listdir(_d), _stems)
                        if re.search(r"主图0?%d[-－]?小图" % slot, s)], key=natural_key)
-        _pick = _own or _alt
+        # 2026-12-23（小图上传框）：跟随主图N → 复用 主图N-小图；自选模板 → 优先 视频图N-小图，再回退 主图N-小图
+        _follow_this = (str(slot) in [x.strip() for x in str(plan.get("v_follow") or "").split(",") if x.strip()]
+                        or str(_vm.get(slot) or _vm.get(str(slot)) or "").strip().lower() == "follow")
+        _pick = (_alt or _own) if _follow_this else (_own or _alt)
         if _pick:
             _vaux = [os.path.join(_d, f) for f in _pick]
             print("   视频图%d 小图：%s" % (slot, "、".join(_pick)))
@@ -9316,7 +9360,9 @@ def build_plan(num, src=None, out=None, master_override=None):
     # 2026-12-05 厅长：「视频图4 固定按照颜色来。」
     # 视频图4 的**图源只认颜色**（pair_v4：视频图4<色> / SKU），不接「主图4 (1)…」成组素材。
     # 只有主图4 是**单张**（str）时才允许 E203 跟随/自选单张；成组素材（list）→ 一律按颜色拼图。
-    _s4 = mm.get("主图4") or vv.get("视频图4")
+    # 2026-12-23：视频图4 上传的「大图」（视频图4.ext）优先于主图4
+    _s4 = vv.get("视频图4") if isinstance(vv.get("视频图4"), str) else None
+    _s4 = _s4 or mm.get("主图4") or vv.get("视频图4")
     if not isinstance(_s4, str):
         _s4 = None
     _want4 = (bool(_m4) if _auto_follow else (4 in _fset)) and _m4 and bool(_s4)
@@ -9331,7 +9377,8 @@ def build_plan(num, src=None, out=None, master_override=None):
         _follow_vs[4] = (_v4tpl_raw, _s4)
     # E204（2026-11-25 厅长，与 E203 同构）：视频图5 跟随主图5 → 单张 3:4；否则四宫格。
     _m5 = str((m_tpl or {}).get(5) or "").strip()
-    _s5 = mm.get("主图5") or (vv.get("视频图5") or [None])[0]
+    # 2026-12-23：视频图5 上传的「大图」（视频图5.ext）优先，其次主图5，再退 4 格细节首张
+    _s5 = vv.get("视频图5-大图") or mm.get("主图5") or (vv.get("视频图5") or [None])[0]
     _want5 = (bool(_m5) if _auto_follow else (5 in _fset)) and _m5
     if _want5 and _s5:
         # 2026-12-11 厅长（146）：主图5 是 **SS 拼图**时，视频图5 不能走「单张 3:4 跟随」
@@ -9395,7 +9442,7 @@ def build_plan(num, src=None, out=None, master_override=None):
         if k not in vv and int(k[-1]) not in _fv and int(k[-1]) not in _vsrc:
             add_missing(plan, "视频图素材：%s（主图素材里也没有可顶的 主图%s）"
                               % (k, k[-1]), ["%s.jpg" % k])
-    for k, n in (() if 5 in _fv else (("视频图5", 4),)):
+    for k, n in (() if (5 in _fv or _vmode.get(5) in ("self34", "follow")) else (("视频图5", 4),)):
         got = len(vv.get(k) or [])
         if got < n:
             add_missing(plan, "视频图素材：%s 需要 %d 张，只有 %d 张（主图也不足 4 张）"

@@ -82,27 +82,31 @@ function Cell({ ch, cap }: { ch: string; cap: number }) {
 }
 
 function RatioBlock({ r }: { r: RatioWithChars }) {
+  // 2026-12-23 厅长：槽位文案框改为**横向**排布（原来每层一行竖着堆，浪费高度）——
+  // 各层的字格 + 层名标签并排在一条自动换行的 flex 里。
   return (
-    <div style={{ marginBottom: 14 }}>
+    <div style={{ marginBottom: 8 }}>
       <Space size={6} wrap style={{ marginBottom: 6 }}>
         <Tag color="blue">{r.ratio}</Tag>
         <Text type="secondary" style={{ fontSize: 12 }}>
           {r.master} · {r.canvas.join('×')} · {r.lines} 行 · 共 {r.total} 字
         </Text>
       </Space>
-      {r.slots.map((s, i) => (
-        <div key={i} style={{ display: 'flex', alignItems: 'center', marginBottom: 4 }}>
-          <Space size={0}>
-            {Array.from({ length: s.cap }).map((_, k) => (
-              <Cell key={k} ch={s.chars?.[k] || ''} cap={s.cap} />
-            ))}
-          </Space>
-          <Text type="secondary" style={{ fontSize: 12, marginLeft: 8 }}>
-            {s.name} · {s.size}pt · {s.cap} 字
-            {s.chars && s.chars.length > s.cap ? <Text type="danger">（超出 {s.chars.length - s.cap}）</Text> : null}
-          </Text>
-        </div>
-      ))}
+      <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '6px 18px' }}>
+        {r.slots.map((s, i) => (
+          <div key={i} style={{ display: 'inline-flex', alignItems: 'center' }}>
+            <Space size={0}>
+              {Array.from({ length: s.cap }).map((_, k) => (
+                <Cell key={k} ch={s.chars?.[k] || ''} cap={s.cap} />
+              ))}
+            </Space>
+            <Text type="secondary" style={{ fontSize: 12, marginLeft: 6, whiteSpace: 'nowrap' }}>
+              {s.name} · {s.size}pt · {s.cap} 字
+              {s.chars && s.chars.length > s.cap ? <Text type="danger">（超出 {s.chars.length - s.cap}）</Text> : null}
+            </Text>
+          </div>
+        ))}
+      </div>
     </div>
   )
 }

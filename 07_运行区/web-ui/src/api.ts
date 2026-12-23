@@ -376,6 +376,59 @@ async function req<T>(path: string, init?: RequestInit, timeoutMs = 45000): Prom
   return r.json() as Promise<T>
 }
 
+/** 表单上传（小图上传）：不设 Content-Type，浏览器自动带 boundary；其余错误处理同 req */
+async function uploadReq<T>(path: string, fd: FormData, timeoutMs = 180000): Promise<T> {
+  const ctl = new AbortController()
+  const timer = setTimeout(() => ctl.abort(), timeoutMs)
+  let r: Response
+  try {
+    const headers: Record<string, string> = {}
+    const t = getToken()
+    if (t) headers.Authorization = `Bearer ${t}`
+    r = await fetch(BASE + path, { method: 'POST', body: fd, headers, signal: ctl.signal })
+  } catch (e: any) {
+    if (e?.name === 'AbortError') throw new Error(`上传超时：${path}`)
+    throw new Error('后台服务连不上 —— 请确认服务已启动')
+  } finally {
+    clearTimeout(timer)
+  }
+  if (r.status === 401) {
+    setToken('')
+    _onUnauthorized?.()
+    throw new Error('登录已过期，请重新登录')
+  }
+  if (!r.ok) {
+    const t = await r.text()
+    let msg = t
+    try {
+      const j = JSON.parse(t)
+      msg = j.detail || j.message || t
+      if (typeof msg !== 'string') msg = JSON.stringify(msg)
+    } catch { /* 原文 */ }
+    throw new Error(msg.slice(0, 300))
+  }
+  return r.json() as Promise<T>
+}
+
+export interface ImageSlotInfo {
+  code: string; ratio: string; master: string; exists: boolean; count: number
+  main: boolean
+  slots: { index: number; kind: 'main' | 'aux'; label: string }[]
+}
+export interface StagingUploadResp {
+  ok: boolean
+  items: { token: string; name: string; ext: string; size: number }[]
+  skipped: { name: string; reason: string }[]
+}
+export interface MaterialItem {
+  slot?: string; index?: number; prefix?: string; kind?: 'main' | 'aux' | 'detail' | 'sku'
+  name: string; path: string; size?: number; url: string
+}
+export interface MaterialsResp {
+  need: string; src: string; dir_exists: boolean
+  slots: Record<string, MaterialItem>; files: MaterialItem[]
+}
+
 export interface StoreRow {
   name: string
   code: string
@@ -752,6 +805,26 @@ export const api = {
   handbook: () => req<Handbook>('/api/handbook'),
   jobRow: (need: string) => req<JobRow>(`/api/jobs/${need}/row`),
   templateSlots: (code: string) => req<TemplateSlots>(`/api/templates/${encodeURIComponent(code)}/slots`),
+  // 2026-12-23：小图上传框（模板小图槽位数 / staging 上传 / 素材目录读写）
+  templateImageSlots: (code: string, ratio = '1:1') =>
+    req<ImageSlotInfo>(`/api/templates/${encodeURIComponent(code)}/image_slots?ratio=${encodeURIComponent(ratio)}`),
+  stagingUpload: (files: File[]) => {
+    const fd = new FormData()
+    files.forEach(f => fd.append('files', f))
+    return uploadReq<StagingUploadResp>('/api/staging/upload', fd)
+  },
+  reqMaterials: (need: string) =>
+    req<MaterialsResp>(`/api/requirements/${encodeURIComponent(need)}/materials`),
+  reqMaterialUpload: (need: string, slot: string, file: File) => {
+    const fd = new FormData()
+    fd.append('file', file)
+    return uploadReq<{ ok: boolean; item: MaterialItem }>(
+      `/api/requirements/${encodeURIComponent(need)}/material?slot=${encodeURIComponent(slot)}`, fd)
+  },
+  reqMaterialDelete: (need: string, path: string) =>
+    req<{ ok: boolean; trash: string }>(
+      `/api/requirements/${encodeURIComponent(need)}/material?path=${encodeURIComponent(path)}`,
+      { method: 'DELETE' }),
   preflight: (payload: { need?: string; row?: Record<string, any>; src?: string }) =>
     req<any>('/api/preflight', { method: 'POST', body: JSON.stringify(payload) }),
   // 档口编码（新建需求下拉用）

@@ -9,6 +9,8 @@ import { api, ProductName } from '../api'
 import TitleSlots from '../components/TitleSlots'
 import TplSelect from '../components/TplSelect'
 import SlotEditor, { Slots } from '../components/SlotEditor'
+import ImageSlotsUploader, { NewUploadMap } from '../components/ImageSlotsUploader'
+import MaterialZones from '../components/MaterialZones'
 import { FlameSelect, SkuFlameSelect, applySlots, slotsFromReq, PRODUCT_STD, SAFETY_CLASS, safetyClassFor } from './Requirements'
 
 const { Text } = Typography
@@ -26,6 +28,8 @@ export default function NewRequirement() {
   const { message } = AntApp.useApp()
   const [form] = Form.useForm()
   const [newSlots, setNewSlots] = useState<Slots>({})
+  // 2026-12-23：小图上传（新建模式先传 staging，创建时按图位落盘）
+  const [uploadsNew, setUploadsNew] = useState<NewUploadMap>({})
   // 2026-12-03 厅长：视频图2–5 跟随开关（勾了才用主图N 的模板）
   const [newFollow, setNewFollow] = useState<number[]>([])
   // 2026-12-10 厅长：自定义品名（品名/执行标准/安全类别），存后端，只加不删
@@ -119,7 +123,9 @@ export default function NewRequirement() {
     setSaving(true)
     try {
       const master = String(v.master || '').trim()
-      const body: any = { ...v, master, m1_tpl: master, colors }
+      const uploadsPayload: Record<string, string> = {}
+      Object.entries(uploadsNew || {}).forEach(([k, it]) => { if (it?.token) uploadsPayload[k] = it.token })
+      const body: any = { ...v, master, m1_tpl: master, colors, uploads: uploadsPayload }
       applySlots(body, newSlots)
       body.v_follow = (newFollow || []).join(',')     // '' = 都不跟随（新建默认）
       const last: any = await api.createReq(body)
@@ -213,6 +219,8 @@ export default function NewRequirement() {
             <div style={{ marginBottom: 14 }}>
               <TitleSlots master={newMaster} copy={wTitle || ''} editable
                 onChange={v => form.setFieldValue('copy_title', v)} />
+              <ImageSlotsUploader code={newMaster} ratio="1:1" prefix="主图1"
+                mode="new" uploads={uploadsNew} onUploadsChange={setUploadsNew} />
             </div>
           ) : (
             <Alert type="warning" showIcon style={{ marginBottom: 14 }}
@@ -223,25 +231,28 @@ export default function NewRequirement() {
             <Text strong style={{ fontSize: 13 }}>主图2–5（模板 / 文案 / 槽位）</Text>
             <div style={{ marginTop: 8 }}>
               <SlotEditor options={tplOpts} value={newSlots} onChange={setNewSlots} tplError={tplErr} onRetryTpl={loadTpls}
-                follow={newFollow} onFollowChange={setNewFollow} />
+                follow={newFollow} onFollowChange={setNewFollow}
+                uploadMode="new" uploads={uploadsNew} onUploadsChange={setUploadsNew} />
             </div>
           </div>
 
                     <Form.Item label="视频图2模板" name="v2tpl"
-            extra="不勾「视频图2 跟随」时用它：留空 = 默认 M12；选了就用该模板的 3:4">
-            <TplSelect kind="v2" options={tplOpts} width={170} placeholder="留空 = M12（默认）" error={tplErr} onRetry={loadTpls} />
+            extra="不勾「视频图2 跟随」时用它：留空 = 视频图2 默认模板；选了就用该模板的 3:4">
+            <TplSelect kind="v2" options={tplOpts} width={170} placeholder="留空 = 视频图2 默认模板" error={tplErr} onRetry={loadTpls} />
           </Form.Item>
           <Form.Item name="copy_v2" hidden><Input /></Form.Item>
-          {wV2 ? (
-            <div style={{ marginBottom: 14 }}>
-              <TitleSlots master={wV2} copy={wV2Copy || ''} editable label="视频图2文案"
-                preferRatio="3比4"
-                onChange={v => form.setFieldValue('copy_v2', v)} />
-            </div>
-          ) : (
-            <Alert type="warning" showIcon style={{ marginBottom: 14 }}
-              message="先选「视频图2模板」，才会显示视频图2 的文案输入框与标题槽位预览" />
-          )}
+          <div style={{ marginBottom: 14 }}>
+            {!wV2 && (
+              <Alert type="info" showIcon style={{ marginBottom: 6 }}
+                message="不选模板 = 视频图2 默认模板（视频图2默认模板.psd，大图 + 1 个圆形小图）；下方文案照常登记" />
+            )}
+            {/* 2026-12-23 厅长：视频图2 用默认模板时也要有登记文案的文案框 */}
+            <TitleSlots master={wV2 || '视频图2默认模板'} copy={wV2Copy || ''} editable label="视频图2文案"
+              preferRatio="3比4"
+              onChange={v => form.setFieldValue('copy_v2', v)} />
+            <ImageSlotsUploader code={wV2 || '视频图2默认模板'} ratio="3:4" prefix="视频图2"
+              mode="new" uploads={uploadsNew} onUploadsChange={setUploadsNew} />
+          </div>
 
           <Form.Item label="视频图3模板" name="v3tpl"
             extra="和视频图2 一样选母版（M01/M02/M03 是视频图3 的固定卡片，不在这里）；留空且不勾跟随 → 自动兜底 M03">
@@ -249,16 +260,19 @@ export default function NewRequirement() {
               width={220} placeholder="留空 = 兜底 M03" />
           </Form.Item>
           <Form.Item name="copy_v3" hidden><Input /></Form.Item>
-          {wV3 && !V3_CARDS.includes(wV3) ? (
-            <div style={{ marginBottom: 14 }}>
+          <div style={{ marginBottom: 14 }}>
+            {wV3 && !V3_CARDS.includes(wV3) && (
               <TitleSlots master={wV3} copy={wV3Copy || ''} editable label="视频图3文案"
                 preferRatio="3比4"
                 onChange={v => form.setFieldValue('copy_v3', v)} />
-            </div>
-          ) : wV3 ? (
-            <Alert type="info" showIcon style={{ marginBottom: 14 }}
-              message={`视频图3 用卡片模板 ${wV3}：文案固定，不用填`} />
-          ) : null}
+            )}
+            {wV3 && V3_CARDS.includes(wV3) && (
+              <Alert type="info" showIcon style={{ marginBottom: 6 }}
+                message={`视频图3 用卡片模板 ${wV3}：文案固定，不用填`} />
+            )}
+            <ImageSlotsUploader code={wV3 && !V3_CARDS.includes(wV3) ? wV3 : ''} ratio="3:4" prefix="视频图3"
+              mode="new" uploads={uploadsNew} onUploadsChange={setUploadsNew} />
+          </div>
 
           <Form.Item label="视频图4模板" name="v4tpl"
             extra="所有模板都能选；留空且不勾跟随 → 按颜色数拼图（兜底）">
@@ -270,6 +284,8 @@ export default function NewRequirement() {
               <TitleSlots master={wV4} copy={wV4Copy || ''} editable label="视频图4文案"
                 preferRatio="3比4"
                 onChange={v => form.setFieldValue('copy_v4', v)} />
+              <ImageSlotsUploader code={wV4} ratio="3:4" prefix="视频图4"
+                mode="new" uploads={uploadsNew} onUploadsChange={setUploadsNew} />
             </div>
           ) : null}
 
@@ -283,8 +299,18 @@ export default function NewRequirement() {
               <TitleSlots master={wV5} copy={wV5Copy || ''} editable label="视频图5文案"
                 preferRatio="3比4"
                 onChange={v => form.setFieldValue('copy_v5', v)} />
+              <ImageSlotsUploader code={wV5} ratio="3:4" prefix="视频图5"
+                mode="new" uploads={uploadsNew} onUploadsChange={setUploadsNew} />
             </div>
           ) : null}
+          {/* 2026-12-23 厅长：视频图5 细节图上传格放在「视频图5模板」正下方；
+              选了模板 → 换成模板的「大图 + 小图」上传框（上方 ImageSlotsUploader），4 张细节格隐藏 */}
+          {!wV5 && (
+            <div style={{ margin: '-6px 0 14px' }}>
+              <MaterialZones part="video5" mode="new" colors={Array.isArray(wColors) ? wColors : []}
+                uploads={uploadsNew} onUploadsChange={setUploadsNew} />
+            </div>
+          )}
 
 
 
@@ -310,6 +336,12 @@ export default function NewRequirement() {
             extra="按「SKU模板」目录的数字编号显示（1–5 套，5 = 默认），点开选、悬停看大图。选「否」= 不出加绒图">
             <SkuFlameSelect />
           </Form.Item>
+
+          <div style={{ margin: '4px 0 14px' }}>
+            <Text strong style={{ fontSize: 13 }}>素材上传（按类别一一对应）</Text>
+            <MaterialZones part="rest" mode="new" colors={Array.isArray(wColors) ? wColors : []}
+              uploads={uploadsNew} onUploadsChange={setUploadsNew} />
+          </div>
 
           <Form.Item label="素材路径" name="src">
             <Input placeholder="G:/3.PS模板/AI模板/输入/<档口>/<款号>" />

@@ -118,6 +118,9 @@ TEXT_MAP = {
         "S03": [("主标题_宽松", "s03_t1"), ("主标题_显瘦", "s03_t2"),
                 ("英文_宽松显瘦", "s03_en"), ("英文_原图标识", "s03_mark")],
         "S02": [("主标题_重磅", "s02_t1"), ("主标题_卫衣", "s02_t2")],
+        # 2026-12-23：S04 原来没有映射（主图文案永远进不去）
+        "S04": [("主标题_重磅", "s04_t1"), ("副标题_圆领卫衣", "s04_t2"),
+                ("图标说明_亲肤", "s04_i1"), ("图标说明_挺括", "s04_i2")],
         "S05": [("英文主标题", "s05_title"), ("英文说明", "s05_sub")],
         "S07": [("主标题_去哪", "s07_t1"), ("主标题_都能穿", "s07_t2")],
     },
@@ -1381,32 +1384,48 @@ def garment_for(plan, src_white):
 TOP_TPLS = ("S01", "S02", "S03", "S04", "S05", "S06", "S07")
 
 
-TITLE_SLOT_CAPS = {"S02": [2, 2], "S07": [2, 3]}
+# 2026-12-23 厅长：S01/S02/S03/S04/S05/S07 全部支持「主图文案」覆盖对应标题层。
+# caps = 两行标题槽位字数 [主标题, 副标题]（S05 是英文模板，单独处理）
+TITLE_SLOT_CAPS = {"S01": [2, 4], "S02": [2, 2], "S03": [2, 2],
+                   "S04": [2, 4], "S07": [2, 3]}
+TITLE_COPY_KEYS = {"S01": ("s01_t1", "s01_t2"), "S02": ("s02_t1", "s02_t2"),
+                   "S03": ("s03_t1", "s03_t2"), "S04": ("s04_t1", "s04_t2"),
+                   "S07": ("s07_t1", "s07_t2")}
 
 
 def row_title_copy(tpl1, copy_title):
-    """把需求里的「主图文案」拆成该模板两行标题的 key（2026-12-04 厅长）。
+    """把需求里的「主图文案」拆成该模板标题层的 key（2026-12-04 厅长；2026-12-23 扩到 S01–S05/S07）。
 
-    事故（1000019 / B7238 → S07）：top_suite 只读写死的 `COPY[款号]`，
-    B7238 只登记了 S02 的 `s02_t1/s02_t2`；换成 S07 后 `s07_t1/s07_t2` 不存在 →
-    `val is None` 跳过 → 成品保留母版原文「去哪 / 都能穿」，需求里改的「慵懒老钱风」没进去。
-    现在：需求有主图文案就按槽位字数拆（S07=2+3、S02=2+2），覆盖 COPY。
-    ≤4 字按单行放第 1 槽（877 的「松弛感」口径：只保留一行大字，第 2 槽隐藏）。
+    - S01/S04：主标题(2 字) + 副标题(4 字)；主图文案超首槽就拆，≤2 字放单行第一槽。
+    - S02/S03：两行 2+2；超 2 字按 2+2 拆。
+    - S07：两行 2+3；沿用 877 口径「≤4 字按单行放第 1 槽、第 2 槽隐藏」，5 字以上按 2+3 拆。
+    - S05（纯英文模板）：主图文案 → 英文主标题；有换行时余下行 → 英文说明。
     """
     s = re.sub(r"\s+", "", str(copy_title or ""))
+    _tp = str(tpl1 or "").upper()
+    if _tp == "S05":
+        raw = str(copy_title or "").strip()
+        if not raw:
+            return {}
+        lns = [x.strip() for x in re.split(r"[\r\n]+", raw) if x.strip()]
+        out = {"s05_title": lns[0]}
+        if len(lns) > 1:
+            out["s05_sub"] = "\n".join(lns[1:])
+        return out
     if not s:
         return {}
-    caps = TITLE_SLOT_CAPS.get(str(tpl1 or "").upper())
-    if not caps:
+    caps = TITLE_SLOT_CAPS.get(_tp)
+    kn = TITLE_COPY_KEYS.get(_tp)
+    if not caps or not kn:
         return {}
-    if str(tpl1).upper() == "S07":
-        k1, k2 = "s07_t1", "s07_t2"
-    else:
-        k1, k2 = "s02_t1", "s02_t2"
-    if len(s) <= 4:
+    k1, k2 = kn
+    if _tp == "S07":
+        if len(s) <= 4:
+            return {k1: s, k2: ""}
+        return {k1: s[:caps[0]], k2: s[caps[0]:]}
+    if len(s) <= caps[0]:
         return {k1: s, k2: ""}
     return {k1: s[:caps[0]], k2: s[caps[0]:]}
-
 
 def norm_tpl(tpl):
     """模板名归一：'blank'/'空'/'none'/'' → ''（空模板）；其余取 S0N 大写。
@@ -1806,11 +1825,26 @@ def build(num, src=None, out=None, tpl=None, v3tpl=None, v3img=None, all_psd=Fal
                                          "texts": _lines}]})
 
     # ---- 主图2–5 / 800白底 / 800透明（原图入册，E109）
+    # 2026-12-23 厅长（1000330 S18 主图2-5 没补背景）：上衣 plain 原来直接原图 contain 进方画布，
+    # 3:4 素材左右各留 200px 白边。和裤子 M61/M86 同口径：非方图先 pad_lr 预合成
+    # （按高撑满 + 左右边缘列延展补背景），plain 步用 1200×1200 合成图。
     for i in range(2, 6):
         p = mm.get("主图%d" % i)
         if p:
+            _sp = p
+            try:
+                from PIL import Image as _PIm
+                _w0, _h0 = _PIm.open(p).size
+                if _w0 > 0 and _h0 > 0 and abs(float(_w0) / float(_h0) - float(side) / float(side)) > 0.01:
+                    _sp = suite._pad_lr_pre(plan, p, side, side, align="center",
+                                            tag="主图%d" % i)
+                    print("   主图%d 非方图 %dx%d → pad_lr 预合成（上下对齐 + 左右补背景）：%s"
+                          % (i, _w0, _h0, os.path.basename(_sp)))
+            except Exception as _e:             # noqa: BLE001
+                print("   ! 主图%d pad_lr 预合成失败（用原图）：%s" % (i, str(_e)[:80]))
+                _sp = p
             plan["steps"].append({"kind": "plain", "label": "主图%d" % i,
-                                  "src": p, "w": side, "h": side})
+                                  "src": _sp, "w": side, "h": side})
     if mm.get("白底"):
         plan["steps"].append({"kind": "plain", "label": "800白底", "src": mm["白底"],
                               "w": 800, "h": 800})
@@ -2299,6 +2333,144 @@ def _edge_extend_bg(src, W, H, x0, x1, tag):
         return ""
 
 
+# ── 2026-12-23 厅长：S01/S02/S03/S04/S05/S07 主图组件不许遮住上衣 ──────────────
+# 和裤子一致：先量**上衣左右缘**，让服装边缘距模板边 20px、距组件 20px。
+TOP_FIT_TPLS = ("S01", "S02", "S03", "S04", "S05", "S07")
+TOP_FIT_PAD = 20.0
+_TOP_EDGE_MEMO = {}
+
+
+def _top_spec_file(key):
+    nm = str(key or "").lstrip("T_")
+    if nm.endswith("_1比1"):
+        nm = nm[:-len("_1比1")]
+    return os.path.join(HERE, "specs", nm + ".json")
+
+
+def _top_safe_x(key, W):
+    """该模板安全横向区 [xl, xr]：画布边缘 20px + 左右组件外缘 20px。"""
+    p = _top_spec_file(key)
+    if not os.path.exists(p):
+        return None
+    try:
+        d = jload(p)
+    except Exception:                       # noqa: BLE001
+        return None
+    left, right = [], []
+    for l in (d.get("layers") or []):
+        path = str(l.get("path") or "")
+        if not l.get("visible", True):
+            continue
+        if any(k in path for k in ("火焰", "99_", "制作规范", "原始JPG", "主图像", "隐藏")):
+            continue
+        b = l.get("bounds") or []
+        if len(b) < 4:
+            continue
+        x0, y0, x1, y1 = [float(v) for v in b[:4]]
+        if x1 - x0 <= 1 or y1 - y0 <= 1:
+            continue
+        if (x1 - x0) > W * 0.75:             # 整幅装饰不算组件
+            continue
+        if x1 <= W * 0.45:
+            left.append(x1)
+        elif x0 >= W * 0.55:
+            right.append(x0)
+    xl, xr = TOP_FIT_PAD, float(W) - TOP_FIT_PAD
+    if left:
+        xl = max(xl, max(left) + TOP_FIT_PAD)
+    if right:
+        xr = min(xr, min(right) - TOP_FIT_PAD)
+    if xr - xl < W * 0.18:
+        return None
+    return xl, xr
+
+
+def _measure_top_edges(src):
+    """量上衣在素材里的左右缘（+ 上下缘）：背景色差 bbox（与裤子同一路数：背景中位色 + 通道差）。"""
+    if src in _TOP_EDGE_MEMO:
+        return _TOP_EDGE_MEMO[src]
+    res = None
+    try:
+        from PIL import Image
+        import numpy as _np
+        im = Image.open(src).convert("RGB")
+        SW, SH = im.size
+        sc = min(1.0, 420.0 / float(max(SW, SH)))
+        nw, nh = max(8, int(round(SW * sc))), max(8, int(round(SH * sc)))
+        a = _np.asarray(im.resize((nw, nh), Image.BILINEAR)).astype(float)
+        ring = _np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]])
+        bg = _np.median(ring, axis=0)
+        flat = float((_np.abs(ring - bg).max(axis=1) <= 18).mean())
+        d = _np.abs(a - bg).max(axis=2)
+        m = d > (26.0 if flat >= 0.55 else 36.0)
+        cols = _np.where(m.sum(axis=0) >= max(2, int(round(nh * 0.02))))[0]
+        rows = _np.where(m.sum(axis=1) >= max(2, int(round(nw * 0.02))))[0]
+        if len(cols) and len(rows):
+            res = {
+                "left": float(cols.min()) / nw * SW,
+                "right": float(cols.max() + 1) / nw * SW,
+                "top": float(rows.min()) / nh * SH,
+                "bottom": float(rows.max() + 1) / nh * SH,
+                "sw": SW, "sh": SH,
+                "bg_flat": flat >= 0.55, "flat_ratio": flat,
+            }
+    except Exception as _e:                 # noqa: BLE001
+        print("   ! 上衣量缘失败：%s" % str(_e)[:80])
+    _TOP_EDGE_MEMO[src] = res
+    return res
+
+
+def _fit_top_hero(key, tpl_name, src, W, H, tag):
+    """S01–S05/S07：按上衣左右缘排进安全区（组件/画布各留 20px）。返回 dict 或 None。"""
+    if str(tpl_name or "").upper() not in TOP_FIT_TPLS:
+        return None
+    safe = _top_safe_x(key, W)
+    m = _measure_top_edges(src)
+    if not safe or not m:
+        print("   ! 上衣测缘不可用（%s）→ 回退原图直入" % tpl_name)
+        return None
+    if not m.get("bg_flat"):
+        # 复杂实景背景：边缘延展会花 → 保留原图直入
+        print("   · 上衣测缘：%s 背景非纯色（flat=%.2f）→ 保留原图直入"
+              % (os.path.basename(src), m.get("flat_ratio") or 0))
+        return None
+    xl, xr = safe
+    gl, gr, gt, gb = m["left"], m["right"], m["top"], m["bottom"]
+    gw, gh = max(1.0, gr - gl), max(1.0, gb - gt)
+    PAD = TOP_FIT_PAD
+    s_w = (xr - xl) / gw
+    s_h = (H - 2 * PAD) / gh
+    sc = min(s_w, s_h)
+    if sc <= 0.01:
+        return None
+    gx = xl + ((xr - xl) - gw * sc) / 2.0
+    gy = PAD + ((H - 2 * PAD) - gh * sc) / 2.0
+    ix, iy = gx - gl * sc, gy - gt * sc
+    nw, nh = m["sw"] * sc, m["sh"] * sc
+    box = [ix, iy, ix + nw, iy + nh]
+    # 缺口背景：按边缘像素延展（白底=白；棚拍灰墙=墙色），垫在底图下面
+    bgp = ""
+    try:
+        from PIL import Image
+        import numpy as _np
+        sw_i, sh_i = max(1, int(round(nw))), max(1, int(round(nh)))
+        arr = _np.asarray(Image.open(src).convert("RGB").resize((sw_i, sh_i), Image.LANCZOS))
+        xs = _np.clip((_np.arange(W) - ix).astype(int), 0, sw_i - 1)
+        ys = _np.clip((_np.arange(H) - iy).astype(int), 0, sh_i - 1)
+        canvas = arr[_np.ix_(ys, xs)]
+        d = os.path.join(HERE, "_top_tmp")
+        os.makedirs(d, exist_ok=True)
+        bgp = os.path.join(d, "%s_topbg.png" % tag).replace("\\", "/")
+        Image.fromarray(canvas).save(bgp)
+    except Exception as _e:                 # noqa: BLE001
+        print("   ! 上衣留白背景生成失败：%s" % str(_e)[:80])
+        bgp = ""
+    note = ("上衣测缘 %s：衣缘 %.0f..%.0f → 安全区 %.0f..%.0f（20px）缩放 %.3f → %.0f..%.0f"
+            % (os.path.basename(src)[:18], gl, gr, xl, xr, sc,
+               gx, gx + gw * sc))
+    return {"box": box, "bg": bgp, "note": note}
+
+
 def top_job(plan, key, kind, filename, canvas, hero_img, aux, psd=None, cover=False,
             no_main=False, tpl_name=""):
     """构造 minimal.render 的 job：主图 SO + 固定窗口 + 文案"""
@@ -2308,6 +2480,7 @@ def top_job(plan, key, kind, filename, canvas, hero_img, aux, psd=None, cover=Fa
     mains, slots = so_list(key)
     photos, texts = [], []
     _raw_gap = None
+    _fit_top_bg = None
     W, H = canvas
     sx, sy = W / float(rec["canvas"][0]), H / float(rec["canvas"][1])
 
@@ -2494,16 +2667,28 @@ def top_job(plan, key, kind, filename, canvas, hero_img, aux, psd=None, cover=Fa
         # 2026-12-10 厅长：主图1 / 视频图1 / 长图 = **原图直入**（不裁、不合成、不补背景）
         if (kind in ("主图1", "视频图1", "长图")
                 and hero_img and os.path.exists(hero_img)):
-            try:
-                _box3, _sh3, _note3 = _raw_cover_box(hero_img, W, H)
-                box_px = _box3
-                _raw_gap = (float(box_px[0]), float(box_px[2]))
-                mode = "cover"
+            _ft3 = _fit_top_hero(key, tpl_name, hero_img, W, H,
+                                 "%s_%s_%s" % (plan.get("num"), plan.get("style"),
+                                               filename.rsplit(".", 1)[0]))
+            if _ft3:
+                box_px = _ft3["box"]
+                mode = "contain"
                 off_y = 0
                 _offx = 0
-                print("   " + _note3)
-            except Exception as _e:  # noqa: BLE001
-                plan["warnings"].append("%s 原图直入失败（回落旧逻辑）：%s" % (kind, _e))
+                _raw_gap = None
+                _fit_top_bg = _ft3.get("bg") or ""
+                print("   " + _ft3["note"])
+            else:
+                try:
+                    _box3, _sh3, _note3 = _raw_cover_box(hero_img, W, H)
+                    box_px = _box3
+                    _raw_gap = (float(box_px[0]), float(box_px[2]))
+                    mode = "cover"
+                    off_y = 0
+                    _offx = 0
+                    print("   " + _note3)
+                except Exception as _e:  # noqa: BLE001
+                    plan["warnings"].append("%s 原图直入失败（回落旧逻辑）：%s" % (kind, _e))
         # 2026-12-11 厅长（1000142 截图：「对齐是靠补边补出来的，没有整体拉伸」）：
         # 视频图2 **不许走满幅入册**（hero_full_img 会 contain + 上下补素材边缘色，
         # 补出来的墙当成素材边 → 看着贴边其实没放大）。视频图2 直接用原素材 cover。
@@ -2674,9 +2859,12 @@ def top_job(plan, key, kind, filename, canvas, hero_img, aux, psd=None, cover=Fa
     # 文案
     cp = plan["copy"]
     hide_extra = []
-    rules = TEXT_MAP.get(kind, [])
-    if kind == "主图1":
-        rules = TEXT_MAP["主图1"].get(tpl_name, [])
+    # 2026-12-23 厅长：S 模板三张同母版族（主图1/视频图1/长图）→ 视频图1/长图也用主图1 的按模板映射
+    # （原来只列 S02/S07 → S01/S03/S04/S05 的视频图1/长图 文案不生效）
+    if kind in ("主图1", "视频图1", "长图"):
+        rules = TEXT_MAP["主图1"].get(tpl_name, []) or TEXT_MAP.get(kind, [])
+    else:
+        rules = TEXT_MAP.get(kind, [])
     for t in text_recs(key):
         base = t["path"].split("/")[-1]
         val = None
@@ -2800,8 +2988,14 @@ def top_job(plan, key, kind, filename, canvas, hero_img, aux, psd=None, cover=Fa
               % (_mk, plan.get("flame") or "空", _fnote))
     job = {"tag": "%s_%s" % (kind, plan["style"]), "file": filename,
            "photos": photos, "texts": texts, "hide": hide, "show": show}
+    # 2026-12-23：上衣测缘留白 → 边缘延展背景垫底（底图按安全区摆放，四周缺口同源补齐）
+    if _fit_top_bg:
+        job["bg_image"] = _fit_top_bg
+        job["bg_box"] = [0.0, 0.0, float(W), float(H)]
+        job["bg_mode"] = "cover"
+        print("   上衣测缘留白背景 → %s" % os.path.basename(_fit_top_bg))
     # 2026-12-10 厅长：位移后左右露白 → 用素材**边缘列**延展成背景图，垫在底图下面
-    if _raw_gap and (_raw_gap[0] > 0.5 or _raw_gap[1] < W - 0.5):
+    elif _raw_gap and (_raw_gap[0] > 0.5 or _raw_gap[1] < W - 0.5):
         _bgp = _edge_extend_bg(hero_img, W, H, _raw_gap[0], _raw_gap[1],
                                "%s_%s_%s" % (plan.get("num"), plan.get("style"),
                                              filename.rsplit(".", 1)[0]))
@@ -2899,6 +3093,13 @@ def run_step(ps, step, plan):
                else os.path.join(tmpd, "%s_%s.psd" % (plan["style"], step["label"])))
         psd = psd.replace("\\", "/")
         cmd = [PY_PS, os.path.join(HERE, "plain_psd.py"), src, psd, img, str(W), str(H)]
+        _pfit = str(step.get("fit") or "").strip().lower()
+        if _pfit == "cover":
+            cmd.append("--cover")
+        elif _pfit in ("height", "fit-h"):
+            cmd.append("--fit-h")
+        elif _pfit in ("stretch_w", "stretch-w"):
+            cmd.append("--stretch-w")
         r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600)
         return r.returncode == 0, (r.stdout or r.stderr)[-300:]
     return False, "未知步骤类型 %s" % kind

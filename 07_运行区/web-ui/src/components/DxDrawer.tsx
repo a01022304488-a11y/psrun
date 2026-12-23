@@ -62,10 +62,17 @@ export default function DxDrawer({ open, need, file, onClose, onChanged }: {
 
   const busy = submitting || !!runId
   return (
-    <Drawer open={open} onClose={busy ? undefined : onClose} closable={!busy} width={380}
+    // 2026-12-23 厅长：位移抽屉不遮挡整页（非模态）—— 打开/提交后页面照常可滚动可操作，
+    // 抽屉随时可关（关闭不取消后台任务，轮询仍在继续，跑完自动刷新）。
+    <Drawer open={open} onClose={onClose} closable width={380}
+      mask={false} maskClosable={false}
+      rootStyle={{ pointerEvents: 'none' }}
+      styles={{
+        content: { pointerEvents: 'auto', boxShadow: '-6px 0 16px rgba(0,0,0,.12)' },
+      }}
       title={<Space size={6}><DragOutlined /><span>位移 · {file}</span></Space>}
       footer={<Space style={{ display: 'flex', justifyContent: 'flex-end' }}>
-        <Button disabled={busy} onClick={onClose}>关闭</Button>
+        <Button onClick={onClose}>关闭</Button>
         <Button type="primary" loading={busy} disabled={!pixels} onClick={submit}>
           {mode === 'base' ? '移动底图' : '移动整体组件'}
         </Button>
@@ -84,8 +91,8 @@ export default function DxDrawer({ open, need, file, onClose, onChanged }: {
         </Space>
         <Typography.Text type="secondary">
           {mode === 'base'
-            ? '移动背景大图，露空处从背景边缘补齐。'
-            : '一起移动「整体组件」组里的文字、小图和装饰。'}
+            ? '移动背景大图，露空处从背景边缘补齐。提交后在后台跑，可关掉抽屉继续操作页面，跑完自动刷新。'
+            : '一起移动「整体组件」组里的文字、小图和装饰。提交后在后台跑，可关掉抽屉继续操作，跑完自动刷新。'}
         </Typography.Text>
       </Space>
     </Drawer>

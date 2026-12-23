@@ -278,7 +278,14 @@ export default function App() {
 
   const ps = health?.ps
   const perms = user?.perms || []
-  const menu = MENU.filter(m => !MENU_PERM[m.key] || perms.includes(MENU_PERM[m.key]))
+  // 2026-12-23 厅长：只在「管理员」角色（designer）隐藏「台账与逻辑」「规则库」；
+  // 超级管理员（admin）两个页面照常显示。
+  const hideLedger = user?.role === 'designer' || user?.roleLabel === '管理员'
+  const ADMIN_HIDDEN = new Set(['handbook', 'rules'])
+  const ADMIN_HIDDEN_PATHS = new Set(['/handbook', '/rules'])
+  const menu = MENU.filter(m => (!MENU_PERM[m.key] || perms.includes(MENU_PERM[m.key]))
+    && !(hideLedger && ADMIN_HIDDEN.has(m.key)))
+  const shownTabs = hideLedger ? tabs.filter(t => !ADMIN_HIDDEN_PATHS.has(t.key)) : tabs
 
   if (!authReady) {
     return <div style={{ height: '100vh', display: 'flex', alignItems: 'center',
@@ -333,7 +340,7 @@ export default function App() {
             activeKey={activePath}
             onChange={k => nav(k)}
             onEdit={(k, action) => { if (action === 'remove') closeTab(String(k)) }}
-            items={tabs.map((t, idx) => {
+            items={shownTabs.map((t, idx) => {
               const rightCloseable = tabs.slice(idx + 1).some(x => x.key !== PINNED && !x.pinned)
               const othersCloseable = tabs.some(x => x.key !== t.key && x.key !== PINNED && !x.pinned)
               const ctxItems = [
@@ -422,8 +429,8 @@ export default function App() {
                   <Route path="/qc" element={<Navigate to="/requirements" replace />} />
                   <Route path="/qc/:need" element={<QcRedirect />} />
                   <Route path="/templates" element={<Templates />} />
-                  <Route path="/handbook" element={<Handbook />} />
-            <Route path="/rules" element={<Rules />} />
+                  <Route path="/handbook" element={hideLedger ? <Navigate to="/requirements" replace /> : <Handbook />} />
+            <Route path="/rules" element={hideLedger ? <Navigate to="/requirements" replace /> : <Rules />} />
                   <Route path="/config" element={<Config />} />
                   <Route path="/system" element={<System health={health} onRefresh={load} />} />
                   <Route path="/perm" element={<Perm />} />
