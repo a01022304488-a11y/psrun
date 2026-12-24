@@ -1,6 +1,6 @@
 # psrun — 服装上架图自动出图引擎
 
-读飞书需求行 → 套 PSD 母版 → 出 19 张上架图（主图 / 视频图 / 长图 / SKU / 吊牌）→ 自动验收（E 判据）→ 回写结果。
+网页录入需求（本地 SQLite 为准）→ 套 PSD 母版 → 出 19 张上架图（主图 / 视频图 / 长图 / SKU / 吊牌）→ 自动验收（E 判据）→ 审核 / 上架。
 
 > 项目功能总览（简历版）见 [`00_文档/项目简历-功能描述.md`](00_文档/项目简历-功能描述.md)。
 
@@ -82,15 +82,13 @@ python D:\psrun\06_工具\asset_manifest.py verify
 copy D:\psrun\07_运行区\config\psrun.example.json D:\psrun\07_运行区\config\psrun.json
 ```
 
-打开 `psrun.json`，**必填 4 项 + 必须确认 1 项**（其余保持默认）：
+打开 `psrun.json`，**只需确认 1 项**（其余保持默认）：
 
 | 字段 | 填什么 |
 |---|---|
-| `feishu.base_token` | 需求清单所在飞书多维表格的 app_token（`QG4...` 开头），找业务方要 |
-| `feishu.table_id` | 需求清单的 table_id（`tbl...` 开头） |
-| `feishu.node` | 本机 `node.exe` 绝对路径，`where node` 查 |
-| `feishu.cli` | `@larksuite/cli` 的 `run.js` 绝对路径，即 `...\node_modules\@larksuite\cli\scripts\run.js` |
 | `paths.output` | **成品输出根目录，必须按你自己的盘改**，见下 |
+
+> `feishu.*` 4 个字段是旧版飞书通道遗留，**网页录入需求不需要填**，留空即可。
 
 > `psrun.json` 已在 `.gitignore`，**不要提交**。
 
@@ -110,16 +108,13 @@ copy D:\psrun\07_运行区\config\psrun.example.json D:\psrun\07_运行区\confi
 - 也可以用环境变量临时覆盖，优先级高于配置：`set PSRUN_OUT_ROOT=E:\出图输出`
 - 后台页面「配置 → 路径 → 成品输出根」也能改，效果一样。
 
-### 5. 配飞书通道（二选一）
+### 5. 需求数据（网页录入为准）
 
-**A. 在线（推荐）** —— 上一步 4 个字段填全，直接跑。
+**主方式：网页直接写库。** 启动后台（`启动服务.bat`）→ 浏览器打开 `http://127.0.0.1:8765` → 「需求清单 → 新建需求」，档口 / 款号 / 模板 / 颜色 / 文案 / 素材上传都在页面填，数据落在本地 `07_运行区/data/psrun.db`（之后以本地库为准）。
 
-**B. 离线** —— 没有飞书权限时，向同事要一份 `feishu_rows.jsonl`，放到
-`D:\psrun\07_运行区\psrun\feishu_rows.jsonl`，跑图前设：
+**首次启动可选导入**：本地库为空时，服务会尝试从企业微信《制图上架登记表》导入一次（`psrun/wecom_sheet.py`，需本机有 `wecom-cli`）；读不到不影响，直接在网页新建即可。
 
-```bat
-set PSRUN_OFFLINE=1
-```
+**旧飞书通道已废弃**：`feishu.*` 配置、`PSRUN_OFFLINE=1`、`feishu_rows.jsonl` 仅作历史兼容保留，正常使用不需要。
 
 ### 6. （可选）前端
 
@@ -175,7 +170,7 @@ D:\psrun\07_运行区\启动服务.bat
 | `D:/psrun/02_母版库/` | PSD 母版 11 GB | ❌ 共享盘 |
 | `D:/psrun/03_模板源/` | 模板源 PSD 2.9 GB | ❌ 共享盘 |
 | `paths.output`（默认 `D:/psrun/07_运行区/输出/`） | 成品，每单几百 MB，**路径按机器改** | ❌ |
-| `D:/psrun/07_运行区/config/psrun.json` | 本机配置（含飞书 token） | ❌ 只提 `psrun.example.json` |
+| `D:/psrun/07_运行区/config/psrun.json` | 本机配置（含本机路径 / 密钥） | ❌ 只提 `psrun.example.json` |
 | `D:/psrun/90_归档/` | 历史快照 / 回传包 | ❌ 只有 `RESTORE.md` |
 
 ---
@@ -195,7 +190,7 @@ D:\psrun\07_运行区\启动服务.bat
 |---|---|
 | `check` 报 psd_tools 导入失败 | 依赖没装，或 bat 用错了 Python。确认 `07_运行区\.venv` 存在且装全 `requirements.txt` |
 | 卡在「主体选择预热」，PS 空转 | PS 27.4 的选择主体不可用。`config/psrun.json` 设 `render.skip_warm = true`，位移改走缩略法（精度降，主图1 需人工复核） |
-| 读飞书失败 | 4 个 feishu 字段没填全，或机器没网。先 `set PSRUN_OFFLINE=1` 走本地 jsonl |
+| 需求清单为空 | 本地库还没数据：启动服务后在「需求清单 → 新建需求」网页录入；首次启动也会尝试从企微表导入（需 wecom-cli） |
 | 母版库显示 0 个 PSD | junction 没建，或层级不对（应是 `masters\主图1\*.psd`） |
 | 标题字体变成默认字体 | `SourceHanSansCN-Heavy.otf` 没装进 `C:\Windows\Fonts\` |
 | 后台页面 404 | 没跑 `npm run build`，`dist\` 缺失 |
