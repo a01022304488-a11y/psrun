@@ -531,7 +531,10 @@ export const api = {
   importCsv: (csv: string) =>
     req<{ created: number; skipped: any[]; errors: any[] }>('/api/requirements/import',
       { method: 'POST', body: JSON.stringify({ csv }) }, 60000),
-  exportCsv: () => req<{ csv: string }>('/api/req-export'),
+  exportCsv: (needs?: string[]) => {
+    const q = needs && needs.length ? `?needs=${encodeURIComponent(needs.join(','))}` : ''
+    return req<{ csv: string }>('/api/req-export' + q)
+  },
   audit: (target = '', limit = 100, actor = '', action = '') =>
     req<AuditRow[]>(`/api/audit?limit=${limit}`
       + (target ? `&target=${encodeURIComponent(target)}` : '')
@@ -625,7 +628,7 @@ export const api = {
     req<{ id: string; need: string; only: string; kind?: string; status: 'running' | 'ok' | 'failed'; log: string; t0: number; t1?: number; result?: any }>(
       `/api/tasks/${tid}`),
   confirmDelivery: (need: string, cleanPsd: boolean, manualOk?: boolean) =>
-    req<{ ok: boolean; moved: number; dest: string }>(`/api/jobs/${need}/confirm`,
+    req<{ ok: boolean; moved: number; dest: string; background?: boolean }>(`/api/jobs/${need}/confirm`,
       { method: 'POST', body: JSON.stringify({ clean_psd: cleanPsd, manual_ok: !!manualOk }) }, 60000),
   runStatus: (need: string) =>
     req<{ running: boolean; status?: string; position?: number; runId?: string;

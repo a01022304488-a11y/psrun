@@ -227,10 +227,14 @@ export default function JobDetail() {
       message.warning(`还有 ${skipped} 项「跳过」未核对，请先逐条看过再勾选`)
       return
     }
+    // 2026-12-24 厅长：点「确认交付」立即关弹窗，PSD 清理在后端后台跑，不再卡几十秒
+    const clean = cleanOnConfirm
+    setConfirmOpen(false)
     try {
-      const r = await api.confirmDelivery(need, cleanOnConfirm, skipped > 0 ? manualOk : false)
-      message.success(`已确认交付${r.moved ? `，${r.moved} 个 PSD 已移到 _回收站` : ''}`)
-      setConfirmOpen(false)
+      const r = await api.confirmDelivery(need, clean, skipped > 0 ? manualOk : false)
+      message.success(r.background
+        ? '已确认交付，PSD 正在后台移到 _回收站（可继续操作页面）'
+        : `已确认交付${r.moved ? `，${r.moved} 个 PSD 已移到 _回收站` : ''}`)
       await load()
     } catch (e: any) {
       message.error('确认失败：' + (e.message || e))

@@ -27,6 +27,7 @@ export const ACTION_CN: Record<string, string> = {
   'run.enqueue': '入队出图',
   'run.cancel': '撤销排队',
   'delivery.confirm': '确认交付',
+  'delivery.clean': '后台清理 PSD',
   'recycle.restore': '从回收站还原',
   'recycle.purge': '彻底删除',
   'store.upsert': '保存档口',

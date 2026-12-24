@@ -3449,13 +3449,20 @@ def requirements_import(request: Request, payload: dict = Body(...),
 
 @app.get("/api/req-export")   # 不能放在 /api/requirements/{need} 之后，否则 export 被当成需求号
 def requirements_export(request: Request, owner: str = "", date_from: str = "",
-                        date_to: str = "", date_field: str = "completed"):
+                        date_to: str = "", date_field: str = "completed",
+                        needs: str = ""):
+    """导出需求 CSV；needs=逗号分隔的需求号（2026-12-24：前端勾选若干行时只导出选中的）。
+    仍先过 _scope_rows 权限/归属过滤（只读自己可见的）。"""
     buf = io.StringIO()
     buf.write("\ufeff")
     w = csv.writer(buf)
     w.writerow(REQ_HEADERS)
-    for r in _scope_rows(request, db.list_requirements(), owner=owner, date_from=date_from,
-                         date_to=date_to, date_field=date_field):
+    _rows = _scope_rows(request, db.list_requirements(), owner=owner, date_from=date_from,
+                        date_to=date_to, date_field=date_field)
+    _want = {x.strip() for x in str(needs or "").split(",") if x.strip()}
+    if _want:
+        _rows = [r for r in _rows if str(r.get("need")) in _want]
+    for r in _rows:
         try:
             _sc2 = json.loads(r.get("slot_copy") or "{}")
         except Exception:  # noqa: BLE001
@@ -5850,28 +5857,72 @@ def confirm_delivery(need: str, payload: dict = Body(default=None), actor: str =
                 409, "本批有 %d 项「跳过」未经自动验证，必须先人工核对（%s%s）。"
                      "核对无误后在弹框里勾选「我已逐条核对」再交付。"
                      % (len(_skips), _names, "…" if len(_skips) > 4 else ""))
-    moved, dest = 0, ""
-    if body.get("clean_psd"):
-        out = _out
-        psds = glob.glob(os.path.join(out, "*.psd")) if out and os.path.isdir(out) else []
-        if psds:
-            dest = os.path.join(RUN, "_回收站", str(need),
-                                time.strftime("%Y%m%d_%H%M%S"))
+    # 2026-12-24 厅长：点「确认交付」后弹窗要立即关闭 —— 状态落库/审计立刻完成并返回，
+    # PSD 清理（G: 网络盘 → C: _回收站 跨盘复制 1GB+，实测几十秒）放后台线程，不阻塞请求。
+    db.update_requirement(need, {"status": "done"}, actor=_actor(actor))
+    with db.conn() as c:
+        c.execute("UPDATE requirements SET confirmed_at=?, confirmed_by=? WHERE need=?",
+                  (db.now(), _actor(actor), str(need)))
+    _bg = False
+    if body.get("clean_psd") and _out and os.path.isdir(_out):
+        try:
+            _bg = bool(_out_root_psds(_out))
+        except Exception:  # noqa: BLE001
+            _bg = False
+    db.audit(_actor(actor), "delivery.confirm", "requirement", need,
+             "确认交付 %s（%s）" % (need, "PSD 后台清理中" if _bg else "未清理"),
+             None, {"clean_psd": bool(body.get("clean_psd")), "background": _bg, "out": _out})
+    if _bg:
+        _start_psd_cleanup(need, _out, _actor(actor))
+    return {"ok": True, "moved": 0, "dest": "", "background": _bg}
+
+
+def _out_root_psds(out):
+    """2026-12-24 厅长：确认交付只清「当前需求输出目录」**根下一级**的 *.psd ——
+    不递归子目录（如 790/ psd/ 等），不碰其它需求/输入/母版目录。"""
+    try:
+        raw = str(out or "").strip()
+        if not raw or not os.path.isdir(raw):
+            return []
+        out_dir = os.path.realpath(raw)
+        if len(out_dir.rstrip("\\/")) <= 3:          # 盘根不碰
+            return []
+        res = []
+        for p in glob.glob(os.path.join(out_dir, "*.psd")):
+            rp = os.path.realpath(p)
+            if os.path.isfile(rp) and os.path.dirname(rp) == out_dir:
+                res.append(p)
+        return res
+    except Exception:  # noqa: BLE001
+        return []
+
+
+def _start_psd_cleanup(need, out, actor):
+    """后台把**当前输出目录根下**的 *.psd 移到 _回收站/<need>/<ts>/（不物理删除，可还原）。
+    只清一级 *.psd、不动子目录和其它文件夹；完成后补一条 delivery.clean 审计；失败只打日志不抛。"""
+    def _job():
+        try:
+            psds = _out_root_psds(out)
+            if not psds:
+                return
+            dest = os.path.join(RUN, "_回收站", str(need), time.strftime("%Y%m%d_%H%M%S"))
+            if os.path.exists(dest):
+                dest = dest + "_" + uuid.uuid4().hex[:4]
             os.makedirs(dest, exist_ok=True)
+            moved = 0
             for p in psds:
                 try:
                     shutil.move(p, os.path.join(dest, os.path.basename(p)))
                     moved += 1
                 except Exception as exc:  # noqa: BLE001
-                    print("  ! 移动 PSD 失败 %s：%s" % (p, exc))
-    db.update_requirement(need, {"status": "done"}, actor=_actor(actor))
-    with db.conn() as c:
-        c.execute("UPDATE requirements SET confirmed_at=?, confirmed_by=? WHERE need=?",
-                  (db.now(), _actor(actor), str(need)))
-    db.audit(_actor(actor), "delivery.confirm", "requirement", need,
-             "确认交付 %s（清理 PSD %d 个 → %s）" % (need, moved, dest or "未清理"),
-             None, {"clean_psd": bool(body.get("clean_psd")), "moved": moved, "dest": dest})
-    return {"ok": True, "moved": moved, "dest": dest}
+                    print("  ! 后台移动 PSD 失败 %s：%s" % (p, exc))
+            db.audit(actor or "system", "delivery.clean", "requirement", need,
+                     "确认交付 %s（清理 PSD %d 个 → %s）" % (need, moved, dest),
+                     None, {"moved": moved, "dest": dest})
+            print("[confirm] 后台清理 PSD 完成 need=%s moved=%d → %s" % (need, moved, dest))
+        except Exception as exc:  # noqa: BLE001
+            print("  ! 确认交付后台清理 PSD 失败 %s：%s" % (need, exc))
+    threading.Thread(target=_job, name="psd-clean-%s" % need, daemon=True).start()
 
 
 def _dir_size(path):

@@ -609,7 +609,11 @@ TPL = {
                 {"path": "图二/圆形_双击替换小图素材",
                  "box": [489, 565, 741, 817], "mode": "cover"},
             ],
-            "texts": [],
+            # 2026-12-24 厅长（1000338）：默认模板标题层「图二/阔腿 休闲裤」（原文 2+3 两行）
+            # 要换成需求登记的「视频图2文案」（copy_v2）；左对齐、最宽 216（3 字），超宽缩字号。
+            "texts": [
+                {"path": "图二/阔腿 休闲裤", "fit_w": 216, "anchor": "left"},
+            ],
             # 没有「视频图2-小图」素材时圆形槽保留母版图，不报错
             "photos_optional": True,
             "bg_replace": {"path": "背景", "box": [0, 0, 750, 1000], "mode": "cover"},
@@ -1464,9 +1468,100 @@ function wrapToWidth(L, text, wrapW){
   L.textItem.contents = lines.join('\r');
   return lines.length;
 }
+function amRuns(L){
+  /* 读文字层现有 StyleRun：[from,to,pt]（与 pipeline.JSX_SET_TEXT.amRuns 同实现） */
+  var out=[];
+  try{
+    app.activeDocument.activeLayer = L;
+    var r=new ActionReference(); r.putEnumerated(charIDToTypeID("Lyr "),charIDToTypeID("Ordn"),charIDToTypeID("Trgt"));
+    var desc0=executeActionGet(r);
+    var d=desc0.getObjectValue(stringIDToTypeID("textKey"));
+    var lst=d.getList(stringIDToTypeID("textStyleRange"));
+    for(var i=0;i<lst.count;i++){
+      var o=lst.getObjectValue(i);
+      var st=o.getObjectValue(stringIDToTypeID("textStyle"));
+      var siz=0;
+      try{ siz=st.getUnitDoubleValue(stringIDToTypeID("size")); }catch(e0){ siz=st.getDouble(stringIDToTypeID("size")); }
+      out.push([o.getInteger(stringIDToTypeID("from")), o.getInteger(stringIDToTypeID("to")), siz]);
+    }
+  }catch(e){}
+  return out;
+}
+function amSetRangeSize(L, from, to, pt){
+  /* 对文字层 [from,to) 字符设字号（仅改指定范围，不动其它行） */
+  app.activeDocument.activeLayer = L;
+  var d=new ActionDescriptor(); var r=new ActionReference();
+  r.putEnumerated(stringIDToTypeID("textLayer"),charIDToTypeID("Ordn"),charIDToTypeID("Trgt"));
+  d.putReference(charIDToTypeID("null"),r);
+  var d2=new ActionDescriptor();
+  d2.putInteger(stringIDToTypeID("from"),from); d2.putInteger(stringIDToTypeID("to"),to);
+  var st=new ActionDescriptor(); st.putUnitDouble(stringIDToTypeID("size"),charIDToTypeID("#Pnt"),pt);
+  var ls=new ActionList(); ls.putObject(stringIDToTypeID("textStyle"),st);
+  d2.putList(stringIDToTypeID("textStyle"),ls);
+  d.putObject(stringIDToTypeID("to"),stringIDToTypeID("textStyle"),d2);
+  executeAction(stringIDToTypeID("set"),d,DialogModes.NO);
+}
 function putText(L, text, fitW, anchor, wrapW){
   var b0 = bbOf(L);
-  L.textItem.contents = String(text).replace(/\r\n/g,'\r').replace(/\n/g,'\r');
+  /* 2026-12-24 厅长（1000338 视频图2 默认模板「上面两个字比模板小很多」）：
+     模板标题层「图二/阔腿 休闲裤」两行两套字号（上行 88.75 大 / 下行 56.94 小）。
+     PS 改 textItem.contents 会把整层压成单一字号（按末段样式）→ 大字行变小；
+     DOM 的 textItem.size 只能整层设，ActionManager 按字符设范围实测不生效（会整层变大）。
+     做法与 pipeline M78 同族：复制该文字层拆成两层，每层只放一行、各用母版该行字号；
+     第二层底边对齐母版原标题底边。拆完跳过 fit 缩字号，最后按联合 bbox 做锚点对齐。 */
+  var oldRaw = String(L.textItem.contents).replace(/\r\n/g,'\r').replace(/\n/g,'\r');
+  var oldRuns = amRuns(L);
+  var newRaw = String(text).replace(/\r\n/g,'\r').replace(/\n/g,'\r');
+  var mixed = false, L2 = null;
+  try {
+    var oldLns = oldRaw.split('\r'), newLns = newRaw.split('\r');
+    if (oldRuns.length >= 2 && oldLns.length >= 2 && newLns.length === oldLns.length && newLns.length === 2){
+      var offs = [], acc = 0, ii, kk;
+      for (ii = 0; ii < oldLns.length; ii++){ offs.push(acc); acc += oldLns[ii].length + 1; }
+      var lsz = [], dist = {};
+      for (ii = 0; ii < oldLns.length; ii++){
+        var hit = null;
+        for (kk = 0; kk < oldRuns.length; kk++){
+          if (offs[ii] >= oldRuns[kk][0] && offs[ii] < oldRuns[kk][1]){ hit = oldRuns[kk][2]; break; }
+        }
+        if (hit === null) hit = oldRuns[oldRuns.length-1][2];
+        lsz.push(hit); dist[Math.round(hit*10)] = 1;
+      }
+      var nd = 0; for (var dk in dist) if (dist.hasOwnProperty(dk)) nd++;
+      if (nd >= 2){
+        var oBot = b0[3], oNM = String(L.name);
+        app.activeDocument.activeLayer = L;
+        L2 = L.duplicate();
+        app.activeDocument.activeLayer = L;
+        L.textItem.contents = newLns[0];
+        /* 文字层常带固定缩放：DOM 设 size 会乘系数（实测输入 88.75 落库 74.31 = ×0.837）。
+           先探一次系数，输入除以它才能落到母版原字号（同 pipeline M78 的 fac 做法）。 */
+        var facS = 1;
+        try {
+          var curS = L.textItem.size.as('pt');
+          L.textItem.size = new UnitValue(1000, 'pt');
+          var gotS = L.textItem.size.as('pt');
+          L.textItem.size = new UnitValue(curS, 'pt');
+          if (gotS > 50) facS = gotS / 1000.0;
+        } catch(eFac){}
+        if (!(facS > 0.2 && facS < 5)) facS = 1;
+        L.textItem.size = new UnitValue(lsz[0] / facS, 'pt');
+        app.activeDocument.activeLayer = L2;
+        L2.textItem.contents = newLns[1];
+        L2.textItem.size = new UnitValue(lsz[1] / facS, 'pt');
+        try { L2.name = oNM + '__line2'; } catch(eN2){}
+        var b2t = L2.bounds;
+        L2.translate(0, oBot - b2t[3].as('px'));
+        mixed = true;
+      }
+    }
+  } catch(eMx){
+    mixed = false;
+    try { if (L2) { L2.remove(); } } catch(eRm){}
+  }
+  if (!mixed){
+    L.textItem.contents = newRaw;
+  }
   var f0 = String(L.textItem.font);
   if (f0.indexOf('JhengHei') >= 0){
     try {
@@ -1479,7 +1574,7 @@ function putText(L, text, fitW, anchor, wrapW){
     /* 换行模式：字号锁死，写满一行再换行（面料成份规则） */
     wrapToWidth(L, text, wrapW);
   }
-  else if (fitW > 0){
+  else if (fitW > 0 && !mixed){
     for (var p = 0; p < 4; p++){
       var b = bbOf(L), w = b[2]-b[0];
       if (w <= fitW + 0.5) break;
@@ -1487,7 +1582,6 @@ function putText(L, text, fitW, anchor, wrapW){
       var ns = cur * (fitW/w);
       if (ns < 4 || ns >= cur - 0.1) break;
       L.textItem.size = new UnitValue(ns, 'pt');
-      /* 文字层常带组缩放：setter 的入参会被乘一个系数，读回值能看出偏差，再修正一次 */
       var got = L.textItem.size.as('pt');
       if (got > 0.1 && Math.abs(got - ns) > 0.05){
         try { L.textItem.size = new UnitValue(ns * ns / got, 'pt'); } catch(e){}
@@ -1495,11 +1589,17 @@ function putText(L, text, fitW, anchor, wrapW){
     }
   }
   var b1 = bbOf(L);
+  if (mixed && L2){
+    var b2m = bbOf(L2);
+    b1 = [Math.min(b1[0], b2m[0]), Math.min(b1[1], b2m[1]),
+          Math.max(b1[2], b2m[2]), Math.max(b1[3], b2m[3])];
+  }
   var dx;
   if (anchor === 'left')       dx = b0[0] - b1[0];
   else if (anchor === 'right') dx = b0[2] - b1[2];
   else                         dx = (b0[0]+b0[2])/2 - (b1[0]+b1[2])/2;
   if (Math.abs(dx) > 0.5) PSB.moveLayer(L, dx, 0);
+  if (mixed && L2 && Math.abs(dx) > 0.5) { try { L2.translate(dx, 0); } catch(eM2){} }
   return [b1[0], b1[1], b1[2], b1[3], dx, b0[2]-b0[0]];
 }
 """

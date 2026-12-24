@@ -816,13 +816,21 @@ export default function Requirements() {
   }
 
   const doExport = async () => {
-    const r = await api.exportCsv()
-    const blob = new Blob([r.csv], { type: 'text/csv;charset=utf-8' })
-    const a = document.createElement('a')
-    a.href = URL.createObjectURL(blob)
-    a.download = `需求清单_${new Date().toISOString().slice(0, 10)}.csv`
-    a.click()
-    URL.revokeObjectURL(a.href)
+    // 2026-12-24 厅长：勾选了行 → 只导出选中的几条；没勾选 → 导出全部（原行为）
+    const picked = batchSel.map(String)
+    try {
+      const r = await api.exportCsv(picked.length ? picked : undefined)
+      const blob = new Blob([r.csv], { type: 'text/csv;charset=utf-8' })
+      const a = document.createElement('a')
+      a.href = URL.createObjectURL(blob)
+      const day = new Date().toISOString().slice(0, 10)
+      a.download = picked.length ? `需求清单_选中${picked.length}条_${day}.csv` : `需求清单_${day}.csv`
+      a.click()
+      URL.revokeObjectURL(a.href)
+      message.success(picked.length ? `已导出选中的 ${picked.length} 条` : '已导出全部需求')
+    } catch (e: any) {
+      message.error('导出失败：' + (e?.message || e))
+    }
   }
 
   /** 打开投料弹窗（可带需求编号预填） */
@@ -1394,7 +1402,13 @@ export default function Requirements() {
               </Text>
             )}
             <Button size="small" icon={<ReloadOutlined />} onClick={load} loading={loading}>刷新</Button>
-            <Button size="small" icon={<DownloadOutlined />} onClick={doExport}>导出 CSV</Button>
+            <Tooltip title={batchSel.length
+              ? `只导出已勾选的 ${batchSel.length} 条`
+              : '未勾选时导出全部；勾选行后只导出选中的几条'}>
+              <Button size="small" icon={<DownloadOutlined />} onClick={doExport}>
+                导出 CSV{batchSel.length ? `（选中 ${batchSel.length}）` : ''}
+              </Button>
+            </Tooltip>
             <Button size="small" icon={<UploadOutlined />}>
               <label style={{ cursor: 'pointer' }}>
                 导入 CSV

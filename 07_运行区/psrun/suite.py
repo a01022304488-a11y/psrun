@@ -1823,7 +1823,9 @@ def fur_for_pile(plan):
 
 
 def _master_has_pile(name):
-    """spec 里（除 sku火焰 组外）有「绒毛/绒面」SO 槽位 → 这套模板要填绒毛窗口。"""
+    """spec 里（除 sku火焰 组外）有**真正的绒毛库 pile 槽**（非小图框）。
+    2026-12-24 厅长：M78 的「绒毛-替换图片」和其它小图框一样是素材小图槽（guess_roles 已归 aux）
+    → 这里同步把「替换图片」及 aux 关键词排除，M78 不再走 pile，小图统一从 aux 进。"""
     try:
         sp = os.path.join(SPEC_DIR, "%s.json" % str(name))
         if not os.path.exists(sp):
@@ -1834,8 +1836,11 @@ def _master_has_pile(name):
             pth = str(so.get("path") or "")
             if "sku火焰" in pth or "火焰" in pth:
                 continue
-            if "绒毛" in pth or "绒面" in pth:
-                return True
+            if "绒毛" not in pth and "绒面" not in pth:
+                continue
+            if re.search(r"配色|小图|小框|细节|辅助图|面料|圆图|圆窗|辅图|替换图片", pth):
+                continue
+            return True
     except Exception:  # noqa: BLE001
         pass
     return False
@@ -7312,13 +7317,30 @@ def make_pipeline_steps(plan, paths, only=None):
                 _v2bg = _d2.replace("\\", "/")
             except Exception as _e_v2:      # noqa: BLE001
                 plan["warnings"].append("视频图2 主图素材缩放失败（按原图入册）：%s" % _e_v2)
+            # 2026-12-24 厅长（1000338）：默认模板也要写登记的「视频图2文案」（copy_v2）。
+            # 标题层 `图二/阔腿 休闲裤` 原文 2+3 两行：≤5 字按 2+(余) 拆行；超 5 字取前 5 字并告警。
+            _v2tx = []
+            _v2raw = str((plan.get("texts") or {}).get("视频图2文案") or "").strip()
+            if _v2raw:
+                if "\n" in _v2raw or "\r" in _v2raw:
+                    _v2line = re.sub(r"[ \t]*\r?\n[ \t]*", "\r", _v2raw).strip()
+                else:
+                    _v2ch = [c for c in re.sub(r"\s+", "", _v2raw)]
+                    if len(_v2ch) > 5:
+                        plan["warnings"].append(
+                            "视频图2文案「%s」%d 字 > 默认模板标题 5 字 → 取前 5 字（%s）"
+                            % (_v2raw, len(_v2ch), "".join(_v2ch[:5])))
+                        _v2ch = _v2ch[:5]
+                    _v2line = "".join(_v2ch[:2]) + (("\r" + "".join(_v2ch[2:])) if len(_v2ch) > 2 else "")
+                _v2tx = [_v2line]
+                print("   视频图2 默认模板文案：%s" % _v2raw)
             plan["steps"].append({
                 "kind": "minimal", "tpl": "v2_pants_default",
                 "master": "视频图2默认模板",
                 "label": "视频图2（裤子默认模板）",
                 "items": [{"tag": "v2", "file": "视频图2.jpg",
                            "photos": [_v2subs[0]] if _v2subs else [],
-                           "texts": [],
+                           "texts": _v2tx,
                            "bg_image": _v2bg,
                            "hide": []}],
             })
@@ -8154,7 +8176,24 @@ def extra_main_step(plan, slot, master, src, out, t1, t2, sell):
             key=natural_key)
     except Exception:  # noqa: BLE001
         _aux_paths = []
-    base = {"aux": aux_job(master, _aux_paths, plan.get("style")) if _aux_paths else [],
+    # 2026-12-24 厅长（1000342 主图2 没换小图）：主图2–5 套**带绒毛窗口**的模板（M78 等，
+    # `绒毛-替换图片` 属 pile 槽而非 aux）与主图1 同一口径 —— 窗口里放本图位素材小图
+    # `主图N-小图`（没有才退回绒毛库按色挑），否则一直留母版示例绒。
+    _pile_n = None
+    if _master_has_pile(master):
+        if _aux_paths:
+            _fp, _fw = _aux_paths[0], "素材小图「%s」" % os.path.basename(_aux_paths[0])
+        else:
+            _fp, _fw = fur_for_pile(plan)
+        if _fp:
+            _pile_n = {"src": _fp}
+            print("   主图%d 绒毛窗口 ← %s ｜ %s" % (slot, os.path.basename(_fp), _fw))
+            plan.setdefault("fur_used", []).append(
+                {"slot": "主图%d" % slot, "file": os.path.basename(_fp), "why": _fw})
+        else:
+            plan["warnings"].append("主图%d 绒毛窗口没选到素材小图（保持母版原样）" % slot)
+    _nslot = aux_slot_count(master)
+    base = {"aux": aux_job(master, _aux_paths, plan.get("style")) if (_aux_paths and _nslot) else [],
             "texts": texts_cfg, "aux_original": False,
             # E217（2026-12-04 扩充到上衣 S18）：空模板只替换底图层，不排文案/不加 01T
             "center_only": is_center_only(master),
@@ -8194,7 +8233,7 @@ def extra_main_step(plan, slot, master, src, out, t1, t2, sell):
         "kind": "pipeline",
         "label": ("主图%d（%s 空模板 · 原图入册）" % (slot, master) if is_center_only(master)
                   else "主图%d（%s 套模板）" % (slot, master)),
-        "job": dict(base, master=master,
+        "job": dict(base, master=master, pile=_pile_n,
                     shift_layers=SHIFT_LAYERS.get(str(plan.get("style")), {}).get("主图%d" % slot),
                     out_psd=os.path.join(out, "主图%d_%s_1比1.psd" % (slot, master)).replace("\\", "/"),
                     out_jpg=os.path.join(out, "主图%d.jpg" % slot).replace("\\", "/"),
@@ -8329,13 +8368,26 @@ def video_follow_step(plan, slot, master, src, out, t1, t2, sell):
             print("   视频图%d 小图：%s" % (slot, "、".join(_pick)))
     except Exception:  # noqa: BLE001
         _vaux = []
+    # 2026-12-24 厅长（1000342）：视频图N 跟随/自选带绒毛窗口的模板（M78 3:4 等）也要填 pile ——
+    # 用本步已经选好的 `_vaux[0]`（视频图N-小图 或 主图N-小图），没有才退回绒毛库按色挑。
+    _vf_pile = None
+    if _master_has_pile(rname):
+        if _vaux:
+            _fpv, _fwv = _vaux[0], "素材小图「%s」" % os.path.basename(_vaux[0])
+        else:
+            _fpv, _fwv = fur_for_pile(plan)
+        if _fpv:
+            _vf_pile = {"src": _fpv}
+            print("   视频图%d 绒毛窗口 ← %s ｜ %s" % (slot, os.path.basename(_fpv), _fwv))
+            plan.setdefault("fur_used", []).append(
+                {"slot": "视频图%d" % slot, "file": os.path.basename(_fpv), "why": _fwv})
     return {
         "kind": "pipeline", "label": "视频图%d（%s 的 3:4）" % (slot, master),
-        "job": dict({"aux": aux_job(rname, _vaux, plan.get("style")) if _vaux else [],
+        "job": dict({"aux": aux_job(rname, _vaux, plan.get("style")) if (_vaux and aux_slot_count(rname)) else [],
                      "texts": texts_cfg, "skip_text_paths": _skip,
                      "center_only": is_center_only(rname),
                      "multiply_layers": multiply_layers(rname), "center_texts": True},
-                    master=rname, master_psd=rpsd, **_fkv,
+                    master=rname, master_psd=rpsd, pile=_vf_pile, **_fkv,
                     out_psd=os.path.join(out, "视频图%d_%s_3比4.psd" % (slot, rname)).replace("\\", "/"),
                     out_jpg=os.path.join(out, "视频图%d.jpg" % slot).replace("\\", "/"),
                     canvas=[W, H],
