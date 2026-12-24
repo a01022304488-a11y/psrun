@@ -16,7 +16,7 @@
     2. 安全闸：staged 文件 > 10MB、命中 .env/.db/.psd/.venv/node_modules、疑似密钥 → 中止
     3. git commit -m "<更新说明>"
     4. 打标签（版本号自动取下一个）
-    5. 推送分支 + 标签（环境里有 HTTPS_PROXY 时自动同步给 git，失败重试 3 次）
+    5. 推送分支 + 标签（优先直连；直连失败回退环境变量 HTTPS_PROXY；每个通道重试 3 次）
 """
 from __future__ import annotations
 
@@ -55,12 +55,14 @@ def git(args, check=True, text=True):
 
 
 def proxy_args():
-    """环境里有 HTTPS_PROXY 就同步给仓库配置并用于本次推送（代理端口每次会话可能变）。"""
+    """直连参数：显式清空代理。本机环境代理经常握手失败，直连反而通。"""
+    return ['-c', 'http.proxy=']
+
+
+def env_proxy_args():
+    """回退通道：环境里有 HTTPS_PROXY 时用它（只用于本次命令，不写进 git config）。"""
     px = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy')
-    if px:
-        git(['config', 'http.proxy', px], check=False)
-        return ['-c', f'http.proxy={px}']
-    return []
+    return ['-c', f'http.proxy={px}'] if px else []
 
 
 def next_version():
@@ -96,15 +98,22 @@ def security_gate():
 
 
 def push_retry(extra, attempts=3):
-    for i in range(1, attempts + 1):
-        p = subprocess.run(
-            ['git'] + proxy_args() + ['push'] + extra,
-            cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace',
-        )
-        if p.returncode == 0:
-            return True, (p.stdout or '') + (p.stderr or '')
-        last = (p.stderr or p.stdout or '').strip()
-        print(f'  push 第 {i} 次失败: {last.splitlines()[-1] if last else "未知错误"}')
+    variants = [proxy_args()]
+    fallback = env_proxy_args()
+    if fallback:
+        variants.append(fallback)
+    last = ''
+    for vi, v in enumerate(variants):
+        tag = '直连' if vi == 0 else '代理'
+        for i in range(1, attempts + 1):
+            p = subprocess.run(
+                ['git'] + v + ['push'] + extra,
+                cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace',
+            )
+            if p.returncode == 0:
+                return True, (p.stdout or '') + (p.stderr or '')
+            last = (p.stderr or p.stdout or '').strip()
+            print(f'  {tag} push 第 {i} 次失败: {last.splitlines()[-1] if last else "未知错误"}')
     return False, last
 
 
